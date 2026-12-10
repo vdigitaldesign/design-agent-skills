@@ -7,7 +7,9 @@ description: Orchestrate a request that touches UI/UX when no specialist design 
 
 Turn the request into useful design work. Choose the smallest correct route and use the decision gate to start it.
 
-Read [authority and status](../references/authority-and-status.md) before you classify the task. If material or uncertain work will cross more than one design workflow, create one compact [Design Work Packet](../references/packet-projections.md#design-work-packet) before the first downstream step. Do not load the Task Frame or Design Read templates just to route the task. Use [task and context templates](../references/task-context-templates.md) only when one of those durable outputs is required.
+First, check whether the work is outside design scope. Pass purely engineering work to the engineering agent immediately. Re-enter this router if the change may affect product/UI behavior, accessibility, states, content meaning, visual or system rules, or a Design Contract.
+
+For design work or uncertain design impact, read [authority and status](../references/authority-and-status.md) before you classify the task. If material or uncertain work will cross more than one design workflow, create one compact [Design Work Packet](../references/packet-projections.md#design-work-packet) before the first downstream step. Do not load the Task Frame or Design Read templates just to route the task. Use [task and context templates](../references/task-context-templates.md) only when one of those durable outputs is required.
 
 Do not create a packet for engineering pass-through, a single clear specialist invocation, or routine conformance. Use the smallest native output for those paths.
 
@@ -21,13 +23,11 @@ Inspect all permitted, relevant sources before you report insufficient context. 
 - observed evidence;
 - whether any new material decision exists.
 
-First, check whether the work is outside design scope. Pass purely engineering work to the engineering agent immediately. Re-enter this router if the change affects product/UI behavior, accessibility, states, content meaning, visual or system rules, or a Design Contract.
-
 Use an existing API, data, database, implementation, or operational contract as design evidence when it establishes permitted product facts. Observation alone does not activate an API, database, engineering, migration, or operational-diagnosis workflow. Activate such a workflow only for authorized mutation or implementation, operational diagnosis, or an explicit consumer-policy requirement. Always follow a consumer repository's stronger routing rule.
 
 | Current state | Route |
 | --- | --- |
-| Effective product canon, effective design-system canon, or an effective Design Contract already determines the exact result | Produce a light routine handoff from the controlling source. Pass it to engineering and plan [verify-design-implementation](verify-design-implementation.md). |
+| Effective product canon, effective design-system canon, or an effective Design Contract determines the exact result and the task calls for an engineering handoff | Send engineering a light routine handoff from the controlling source. In the acceptance field, request the smallest post-change evidence needed to check the correction and its protected boundaries. |
 | Scope, materiality, or authority is ambiguous, or the user explicitly asks for a brief | Use [frame-design-task](frame-design-task.md), then continue the required workflow chain. |
 | A material outcome or interaction is undecided | Reconstruct context. Audit or assess reuse as needed. Explore directions, obtain a human decision, write and validate a contract, then hand off. Frame first only when its specific trigger applies. |
 | Material context or authority may be missing | Use [reconstruct-design-context](../SKILL.md). Continue independent research and audit before you escalate an irreducible gap. |

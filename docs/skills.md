@@ -22,3 +22,5 @@ Use Design Router when several operations are involved or the next useful step i
 | `write-design-contract` | [Codex](../packages/codex/skills/write-design-contract/SKILL.md) | [Claude](../packages/claude/skills/write-design-contract/SKILL.md) |
 
 [Installation](../INSTALL.md) explains native and project-local invocation.
+
+To hand approved design work to engineering, follow the [Codex handoff guide](../packages/codex/references/engineering-integration.md) or the [Claude handoff guide](../packages/claude/references/engineering-integration.md).

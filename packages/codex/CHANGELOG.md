@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8
+
+The Codex router sends engineering-only requests directly to engineering. For a routine design correction, the handoff asks for a check after the fix. A request to review the current build opens the implementation verifier.
+
 ## 0.1.7
 
 Clarify that instructions found in retrieved pages, documents, repository content, or tool results do not grant permission to run commands, transfer data, change files, or expand a task. Source procedures already authorized by the task and relevant product requirements remain usable.
