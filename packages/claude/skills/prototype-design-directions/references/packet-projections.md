@@ -14,7 +14,7 @@ Include:
 - **Observed delta:** current evidence versus that exact requirement.
 - **Exact correction:** one bounded observable change already determined by the controlling revision.
 - **Protected boundaries:** conforming behavior, content, states, accessibility, and out-of-scope consumers that must not change.
-- **Acceptance and parity request:** the smallest implementation evidence needed to check the correction and protected boundaries.
+- **Acceptance and parity request:** ask engineering to report the direct observation that shows the correction and confirm that the protected behavior still works and the other listed boundaries hold. Ask for another artifact only to resolve a specific remaining question.
 - **Return to design:** only a canon conflict, material delta, unresolved applicability, or necessary scope expansion.
 
 Use those six labels as the complete default routine-handoff shape. Keep each concise. Do not duplicate them as routing, finding, source, or freshness sections. Before implementation evidence exists, request the evidence. Do not yet write a full future parity procedure or environment matrix.

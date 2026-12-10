@@ -32,14 +32,14 @@ SOURCES = tuple(sorted(
     + ["references/" + name + ".md" for name in REFERENCES]
 ))
 
-CLAUDE_RELEASE_TARGET_ID = "claude-0.1.7"
+CLAUDE_RELEASE_TARGET_ID = "claude-0.1.8"
 
 CLAUDE_RELEASE_TARGET_RECORD = {
     "client": "claude",
     "id": CLAUDE_RELEASE_TARGET_ID,
     "schema": "das-client-target-v1",
-    "selectedSourceMapSHA256": "b977729fbe959a4afde06928f5ac2b65434d52c7e5384342f5e97b97346c978c",
-    "sourceDigest": "42a0c38897b8ab97e806724a1d42ae930092be7430a5417c4d6b62c03cf43388",
+    "selectedSourceMapSHA256": "c4073fb4f2bc1a85a2138b228325cd8abdfd601e27969fc491c422727b64d97b",
+    "sourceDigest": "501b68f79342abb060bb6b68cb82e99b08f948ca88009bf3ec95ebc66871fd41",
     "sourceMapAlgorithm": "SHA-256 of UTF-8 json.dumps(files, sort_keys=True, separators=(',', ':'))",
 }
 

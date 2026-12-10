@@ -1,5 +1,5 @@
 {
-  "clientTarget": "claude-0.1.7",
+  "clientTarget": "claude-0.1.8",
   "entrypoint": "verify-design-implementation",
   "files": [
     {
@@ -15,12 +15,12 @@
     {
       "bytes": 369,
       "path": "TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -68,9 +68,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -175,12 +175,12 @@
     {
       "bytes": 20441,
       "path": "verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     }
   ],
   "kind": "skill",
   "schema": "das-portable-v1",
-  "sourceDigest": "42a0c38897b8ab97e806724a1d42ae930092be7430a5417c4d6b62c03cf43388",
+  "sourceDigest": "501b68f79342abb060bb6b68cb82e99b08f948ca88009bf3ec95ebc66871fd41",
   "sources": [
     {
       "exportPath": "references/audit-exploration-templates.md",
@@ -238,9 +238,9 @@
     },
     {
       "exportPath": "references/packet-projections.md",
-      "exportSHA256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712",
+      "exportSHA256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3",
       "sourcePath": "references/packet-projections.md",
-      "sourceSHA256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sourceSHA256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "exportPath": "references/product-profile-and-tools.md",
@@ -369,5 +369,5 @@
       "sourceSHA256": "30d38dc72e23f8da624b80b94082746981e61bbf7ab9f67735b3f91e37fd6beb"
     }
   ],
-  "version": "0.1.7"
+  "version": "0.1.8"
 }

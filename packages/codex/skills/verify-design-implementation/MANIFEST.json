@@ -1,5 +1,5 @@
 {
-  "clientTarget": "codex-0.1.7",
+  "clientTarget": "codex-0.1.8",
   "entrypoint": "verify-design-implementation",
   "files": [
     {
@@ -15,12 +15,12 @@
     {
       "bytes": 331,
       "path": "TARGET.json",
-      "sha256": "1d60efbce12d7134d512f20f6b8ce7b9ea452bd2caf7c349f627f06727c7d9ae"
+      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5913,
@@ -98,9 +98,9 @@
       "sha256": "c911c6bbba12333e81d2b1335214418441799a56bb08dc99315b9686c8bd860b"
     },
     {
-      "bytes": 8829,
+      "bytes": 8974,
       "path": "related/design-router.md",
-      "sha256": "538813fff8195e776029ab31cb38a0d7ba85247df6ca94662bb0dbb961169c97"
+      "sha256": "0f90b7bab32e6a07b907fb9d9f1a23aa92d6a0ad3ae12803f252e43ec1468560"
     },
     {
       "bytes": 7474,
@@ -160,12 +160,12 @@
     {
       "bytes": 19034,
       "path": "verify.py",
-      "sha256": "ed71d9ad759d7cf497c98e637019854d0ec5f1d14420f160af64feea5ac17931"
+      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
     }
   ],
   "kind": "skill",
   "schema": "das-portable-v1",
-  "sourceDigest": "d395a3c1c526081bbd0ae544b2a1d60f06f5c99fd4dcdbecf42bf7bb9a377617",
+  "sourceDigest": "e2fdd899c78ac11557d81b10a80d63e372b71228ae050da71cda55cfb8abee81",
   "sources": [
     {
       "exportPath": "references/audit-exploration-templates.md",
@@ -259,9 +259,9 @@
     },
     {
       "exportPath": "related/design-router.md",
-      "exportSHA256": "538813fff8195e776029ab31cb38a0d7ba85247df6ca94662bb0dbb961169c97",
+      "exportSHA256": "0f90b7bab32e6a07b907fb9d9f1a23aa92d6a0ad3ae12803f252e43ec1468560",
       "sourcePath": "skills/design-router/SKILL.md",
-      "sourceSHA256": "24acf839e9dc4ad13f4420bc6a0ea8a31bf7b91a3fc7a24893c25ef6b7407ebc"
+      "sourceSHA256": "c445e40a9925010be7c08fe30d6a1f6c13651d86d92b79166b6c9c2aff2a55fd"
     },
     {
       "exportPath": "related/develop-visual-direction.md",
@@ -336,5 +336,5 @@
       "sourceSHA256": "347c95b9edd2b6c091c2d9fa6ffda0880ed9d38223a4c0c4f7771823f21c83af"
     }
   ],
-  "version": "0.1.7"
+  "version": "0.1.8"
 }

@@ -1,5 +1,5 @@
 {
-  "clientTarget": "claude-0.1.7",
+  "clientTarget": "claude-0.1.8",
   "entrypoints": [
     "assess-design-reuse",
     "audit-design-surface",
@@ -27,7 +27,7 @@
     {
       "bytes": 648,
       "path": ".claude-plugin/plugin.json",
-      "sha256": "1d621690667e592f7bab93a5355054961f0515055f83617e30982152f77c4490"
+      "sha256": "6ffed8315ae6cce948b1beca8ccf4ecaeaa13a1afa40044208a45ac1fad0a7cf"
     },
     {
       "bytes": 56,
@@ -40,9 +40,9 @@
       "sha256": "ba35aebc2edd764859926716938b94992b5c31df690ac3ce273e39015059b27b"
     },
     {
-      "bytes": 1287,
+      "bytes": 1537,
       "path": "CHANGELOG.md",
-      "sha256": "0c273508ad8e8b63d4e18a52511f479be636536b86ac337be8d2412e3bb02182"
+      "sha256": "06023975dd7ce25c37579404c4ef37783e4420c2a7f0fa4e17a9597f74fed038"
     },
     {
       "bytes": 2522,
@@ -52,7 +52,7 @@
     {
       "bytes": 3958,
       "path": "INSTALL.md",
-      "sha256": "6d1853a5b9a26a2e92873bba45bc7d269d39c82dc240774fdb114c38e89db531"
+      "sha256": "dfebf69d03fe75fb33cb884427651a74b36b158f8642dc87c0c98e7e42ea11ea"
     },
     {
       "bytes": 1078,
@@ -60,14 +60,14 @@
       "sha256": "a65066d8f08756ebd09fa30790f3dbd2be2470a08553300606e15d98eb96c358"
     },
     {
-      "bytes": 3327,
+      "bytes": 3560,
       "path": "README.md",
-      "sha256": "f742f30f3d44b1cae0df44dadb67ec003c5ea3f8e23fa251cece658b4a188af2"
+      "sha256": "66053e020cc0ec2b4ea33c5b4cd149f1d364353df4c55fa2ccc6d1ed711670e1"
     },
     {
       "bytes": 900,
       "path": "SECURITY.md",
-      "sha256": "8cac2054df5dec8a63626f3dd907611ccb29215d3a0839478281da71af5a44bc"
+      "sha256": "65b5ff69252a8df1f61fdd52829ea3dd6fb0614fda3b5fa9b4b586485b0b467d"
     },
     {
       "bytes": 1334,
@@ -77,12 +77,12 @@
     {
       "bytes": 369,
       "path": "TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 43773,
@@ -102,7 +102,7 @@
     {
       "bytes": 2770,
       "path": "docs/advanced-installation.md",
-      "sha256": "a3c6258199ec119db337e88d01946b70fbed952f8b83aeeeffae30a547c8c1d6"
+      "sha256": "ddb60f8e0781fc8f17739703fc37f46ab938abda2cb8834ef441b4853ab393b8"
     },
     {
       "bytes": 1917,
@@ -165,9 +165,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -202,7 +202,7 @@
     {
       "bytes": 15770,
       "path": "skills/assess-design-reuse/MANIFEST.json",
-      "sha256": "d7980694165326d75a8a0666cd968e464bce304b7a8f8216cdf032dc579d02cb"
+      "sha256": "f3f84d6db913e085f7479880c872a11f0bce5e235b6c39ee3586df9d0ae38d40"
     },
     {
       "bytes": 4172,
@@ -212,12 +212,12 @@
     {
       "bytes": 369,
       "path": "skills/assess-design-reuse/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/assess-design-reuse/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -265,9 +265,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/assess-design-reuse/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -372,7 +372,7 @@
     {
       "bytes": 20441,
       "path": "skills/assess-design-reuse/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -382,7 +382,7 @@
     {
       "bytes": 15769,
       "path": "skills/audit-design-surface/MANIFEST.json",
-      "sha256": "0d4201b26b112adec13e3cff77b1f63837e90932bff349cffd5309e4b849d086"
+      "sha256": "fe0d28f9cbbcda55724e50a3c35bcc06d13d5b081f107bc9688ddbef4268bcfd"
     },
     {
       "bytes": 5828,
@@ -392,12 +392,12 @@
     {
       "bytes": 369,
       "path": "skills/audit-design-surface/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/audit-design-surface/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -445,9 +445,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/audit-design-surface/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -552,7 +552,7 @@
     {
       "bytes": 20441,
       "path": "skills/audit-design-surface/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -562,7 +562,7 @@
     {
       "bytes": 15770,
       "path": "skills/audit-design-system/MANIFEST.json",
-      "sha256": "3bf7104509d3b479ba0f34b98610f5b3f28a93f854c901bb7207920a7a6a8a37"
+      "sha256": "ef9aae3feb4fdf274dcf667fa8bd88eba08fae6a62f39f4b665fedc25aa39594"
     },
     {
       "bytes": 5784,
@@ -572,12 +572,12 @@
     {
       "bytes": 369,
       "path": "skills/audit-design-system/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/audit-design-system/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -625,9 +625,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/audit-design-system/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -732,7 +732,7 @@
     {
       "bytes": 20441,
       "path": "skills/audit-design-system/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -742,7 +742,7 @@
     {
       "bytes": 15776,
       "path": "skills/design-router/MANIFEST.json",
-      "sha256": "667bb3793621490a05f603ed93ebe3dd65f2a6aee969ad32e6a1d24e0adab91d"
+      "sha256": "564f0a82d00fedc5c247ce0cfb11e51063000571f194351fc0d18aecfe8bc6ef"
     },
     {
       "bytes": 10260,
@@ -752,12 +752,12 @@
     {
       "bytes": 369,
       "path": "skills/design-router/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/design-router/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -805,9 +805,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/design-router/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -912,7 +912,7 @@
     {
       "bytes": 20441,
       "path": "skills/design-router/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -922,7 +922,7 @@
     {
       "bytes": 15765,
       "path": "skills/develop-visual-direction/MANIFEST.json",
-      "sha256": "94bb5ef32c65fe8c89191c58d5cf0a98f45e4c734369fd5adb6ab92b3ce9f076"
+      "sha256": "9f6145024b27b249c468bf834bd7372227875f4d940485b355c7af89d29c2559"
     },
     {
       "bytes": 7482,
@@ -932,12 +932,12 @@
     {
       "bytes": 369,
       "path": "skills/develop-visual-direction/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/develop-visual-direction/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -985,9 +985,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/develop-visual-direction/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -1092,7 +1092,7 @@
     {
       "bytes": 20441,
       "path": "skills/develop-visual-direction/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -1102,7 +1102,7 @@
     {
       "bytes": 15769,
       "path": "skills/evolve-design-system/MANIFEST.json",
-      "sha256": "40be715e723e4b0bb02c65fe208dffc0c6cd522c0520953f2aae7bbae086ba8b"
+      "sha256": "77edefe1c5e03351c009d1bea07200ba18c78021f8ad851ed9e69879d11b2341"
     },
     {
       "bytes": 5578,
@@ -1112,12 +1112,12 @@
     {
       "bytes": 369,
       "path": "skills/evolve-design-system/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/evolve-design-system/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -1165,9 +1165,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/evolve-design-system/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -1272,7 +1272,7 @@
     {
       "bytes": 20441,
       "path": "skills/evolve-design-system/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -1282,7 +1282,7 @@
     {
       "bytes": 15764,
       "path": "skills/explore-design-directions/MANIFEST.json",
-      "sha256": "1aab05f525c3545716d37fe6e087e89913991d5595ebd99fca59014674ff6b39"
+      "sha256": "e4f2f1cae6ae4022ed47f6ce6e78dc3c2a198761cbfedab5e7266868041229b4"
     },
     {
       "bytes": 6151,
@@ -1292,12 +1292,12 @@
     {
       "bytes": 369,
       "path": "skills/explore-design-directions/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/explore-design-directions/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -1345,9 +1345,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/explore-design-directions/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -1452,7 +1452,7 @@
     {
       "bytes": 20441,
       "path": "skills/explore-design-directions/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -1462,7 +1462,7 @@
     {
       "bytes": 15772,
       "path": "skills/frame-design-task/MANIFEST.json",
-      "sha256": "5a7fddd491304928594f870f2123c5a20bda731442021a80dd087c3476b95e8b"
+      "sha256": "cfde14b3e9d2d4f5629f2d8e336daffff0dbffb2bc659fdbb7682181454b7466"
     },
     {
       "bytes": 4894,
@@ -1472,12 +1472,12 @@
     {
       "bytes": 369,
       "path": "skills/frame-design-task/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/frame-design-task/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -1525,9 +1525,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/frame-design-task/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -1632,7 +1632,7 @@
     {
       "bytes": 20441,
       "path": "skills/frame-design-task/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -1642,7 +1642,7 @@
     {
       "bytes": 15764,
       "path": "skills/maintain-design-knowledge/MANIFEST.json",
-      "sha256": "979a131d136c4afc5e3ae790216c92da11714850923929c5d2e79dbc181e1ae3"
+      "sha256": "c82dce5f16bdc677ed459cf3686a3789af7f27df2e99d3f93f27b7c347474882"
     },
     {
       "bytes": 4852,
@@ -1652,12 +1652,12 @@
     {
       "bytes": 369,
       "path": "skills/maintain-design-knowledge/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/maintain-design-knowledge/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -1705,9 +1705,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/maintain-design-knowledge/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -1812,7 +1812,7 @@
     {
       "bytes": 20441,
       "path": "skills/maintain-design-knowledge/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -1822,7 +1822,7 @@
     {
       "bytes": 15762,
       "path": "skills/prototype-design-directions/MANIFEST.json",
-      "sha256": "4cc344ceb8487e9ff83cc218b89893b3e4fe6b5bf7c12ac3684368e7463ff97f"
+      "sha256": "82a154582c98bc2d890f1dba67cbcf745870c34423aa555b35c43ad48d662113"
     },
     {
       "bytes": 7166,
@@ -1832,12 +1832,12 @@
     {
       "bytes": 369,
       "path": "skills/prototype-design-directions/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/prototype-design-directions/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -1885,9 +1885,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/prototype-design-directions/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -1992,7 +1992,7 @@
     {
       "bytes": 20441,
       "path": "skills/prototype-design-directions/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -2002,7 +2002,7 @@
     {
       "bytes": 15762,
       "path": "skills/publish-design-system-canon/MANIFEST.json",
-      "sha256": "33eca14dd20bc38dc73f7c98c575b94e8780528e9ca6a8771fd571df5f431ad7"
+      "sha256": "b07319c187b7dba37accfc7d8ec815165f46e5cdc94306e2c6e0bd483359906d"
     },
     {
       "bytes": 6851,
@@ -2012,12 +2012,12 @@
     {
       "bytes": 369,
       "path": "skills/publish-design-system-canon/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/publish-design-system-canon/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -2065,9 +2065,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/publish-design-system-canon/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -2172,7 +2172,7 @@
     {
       "bytes": 20441,
       "path": "skills/publish-design-system-canon/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -2182,7 +2182,7 @@
     {
       "bytes": 15763,
       "path": "skills/reconstruct-design-context/MANIFEST.json",
-      "sha256": "9c7eb842cf89038a8e12efb59d8767b216d9598f25741df53d48eab2bc693e7b"
+      "sha256": "9a71b58c373970204437b92d23462d7c167ff5b06d5dfd3c38f9a6177a5b7f02"
     },
     {
       "bytes": 5655,
@@ -2192,12 +2192,12 @@
     {
       "bytes": 369,
       "path": "skills/reconstruct-design-context/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/reconstruct-design-context/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -2245,9 +2245,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/reconstruct-design-context/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -2352,7 +2352,7 @@
     {
       "bytes": 20441,
       "path": "skills/reconstruct-design-context/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -2362,7 +2362,7 @@
     {
       "bytes": 15767,
       "path": "skills/record-design-decision/MANIFEST.json",
-      "sha256": "0792aba13147fd6fff9a5c688ab83c91359d3a8182221db2c89f6a7dee5c7aa5"
+      "sha256": "907b6cb53e04294254cc9514c8cbaff2568e5cd8627c3f4e641776c23124421d"
     },
     {
       "bytes": 3527,
@@ -2372,12 +2372,12 @@
     {
       "bytes": 369,
       "path": "skills/record-design-decision/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/record-design-decision/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -2425,9 +2425,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/record-design-decision/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -2532,7 +2532,7 @@
     {
       "bytes": 20441,
       "path": "skills/record-design-decision/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -2542,7 +2542,7 @@
     {
       "bytes": 15765,
       "path": "skills/validate-design-contract/MANIFEST.json",
-      "sha256": "bec11f3a16f86f15c3b388c144061a73dc4dcd5485dba385ecfc19a20c056c58"
+      "sha256": "de645b42a23aaba5ab5aeeb6e63e42f5259a5f476765efe57cc505dda780a83e"
     },
     {
       "bytes": 5405,
@@ -2552,12 +2552,12 @@
     {
       "bytes": 369,
       "path": "skills/validate-design-contract/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/validate-design-contract/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -2605,9 +2605,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/validate-design-contract/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -2712,7 +2712,7 @@
     {
       "bytes": 20441,
       "path": "skills/validate-design-contract/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -2722,7 +2722,7 @@
     {
       "bytes": 15761,
       "path": "skills/verify-design-implementation/MANIFEST.json",
-      "sha256": "98c6dad561b5c95bd7881cb0e49caf6ff94df20e6fc8de1030b95d9b244571fd"
+      "sha256": "470e72b2002612d55fb9745eca01311b5b3d8dbd85b0e3820e84bbe10f8fdf43"
     },
     {
       "bytes": 7015,
@@ -2732,12 +2732,12 @@
     {
       "bytes": 369,
       "path": "skills/verify-design-implementation/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/verify-design-implementation/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -2785,9 +2785,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/verify-design-implementation/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -2892,7 +2892,7 @@
     {
       "bytes": 20441,
       "path": "skills/verify-design-implementation/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 1078,
@@ -2902,7 +2902,7 @@
     {
       "bytes": 15708,
       "path": "skills/write-design-contract/MANIFEST.json",
-      "sha256": "f133c3c82541710a3242aa13f8ff01199fbb78859e3744b530af14591aed7a97"
+      "sha256": "de1f2b0937c7340c096dc50311c4292a1fd8b4aa855fcf1de40ef7184c0a5119"
     },
     {
       "bytes": 6877,
@@ -2912,12 +2912,12 @@
     {
       "bytes": 369,
       "path": "skills/write-design-contract/TARGET.json",
-      "sha256": "420e29e0d7c942f0713d34343dea64d97c47cbbebe6276b56197f574946f9dde"
+      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
     },
     {
       "bytes": 6,
       "path": "skills/write-design-contract/VERSION",
-      "sha256": "ba57e7c7f71876d645bcdd9fb070f2dea8e6db5ed284a7e3d85c6b7d2409fef1"
+      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
     },
     {
       "bytes": 5949,
@@ -2965,9 +2965,9 @@
       "sha256": "48e946e5e5a81673a02a26f332a5a6cb2e964742b3835e831f6372ded3347294"
     },
     {
-      "bytes": 19159,
+      "bytes": 19302,
       "path": "skills/write-design-contract/references/packet-projections.md",
-      "sha256": "13785436a1c52a86b805634b1fae9cb53a2cdbe5df06206e53c70af9add9c712"
+      "sha256": "63bfd97d35c37d5b1adf3d32ef778d1f55d8879666ff941fd87f696965c311b3"
     },
     {
       "bytes": 10017,
@@ -3072,22 +3072,22 @@
     {
       "bytes": 20441,
       "path": "skills/write-design-contract/verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     },
     {
       "bytes": 13858,
       "path": "tests/test_repository.py",
-      "sha256": "22aded317afdd435b8079dfbc7c99c80b82474b6d6a88efe6825601ad3069ffe"
+      "sha256": "2a846af1c04aa0e711500b406bcd4ff296c4452055a488ca5c4d223be13360a3"
     },
     {
       "bytes": 20441,
       "path": "verify.py",
-      "sha256": "b81ce24f73d26272de4ec599a38fc608731a2a6c140a0af389854b0b882af69b"
+      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
     }
   ],
   "kind": "bundle",
   "schema": "das-portable-v1",
-  "sourceDigest": "42a0c38897b8ab97e806724a1d42ae930092be7430a5417c4d6b62c03cf43388",
+  "sourceDigest": "501b68f79342abb060bb6b68cb82e99b08f948ca88009bf3ec95ebc66871fd41",
   "sourceFiles": [
     "references/audit-exploration-templates.md",
     "references/authority-and-status.md",
@@ -3121,5 +3121,5 @@
     "skills/write-design-contract/SKILL.md",
     "skills/write-design-contract/references/source-version-reading.md"
   ],
-  "version": "0.1.7"
+  "version": "0.1.8"
 }
