@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9
+
+When you approve an exception, Codex now checks which parts of the earlier rule still apply. If the next designer cannot open your sources, the decision record should include the relevant passages. Check exact wording before forwarding the record. Codex can still paraphrase a rule.
+
 ## 0.1.8
 
 The Codex router sends engineering-only requests directly to engineering. For a routine design correction, the handoff asks for a check after the fix. A request to review the current build opens the implementation verifier.

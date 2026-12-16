@@ -1,5 +1,5 @@
 {
-  "clientTarget": "claude-0.1.8",
+  "clientTarget": "claude-0.1.9",
   "entrypoint": "design-router",
   "files": [
     {
@@ -15,12 +15,12 @@
     {
       "bytes": 369,
       "path": "TARGET.json",
-      "sha256": "e155b3e83d9af170fbd663453bde35fe870d535ebcf6a5c3df333d9ed94eaadd"
+      "sha256": "2915484dfb46f73263651f8bc6158785763d8d0926891a9e21108d4f1208e4a4"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5949,
@@ -175,7 +175,7 @@
     {
       "bytes": 20441,
       "path": "verify.py",
-      "sha256": "e8903e4366f6cc92bffe3489626fbd3e97334be8069d66aa9a708104efe93427"
+      "sha256": "2abe99a80c1b32bb9572992b6eab6e59b6db9657f3d19efadeb580c69e46f94d"
     }
   ],
   "kind": "skill",
@@ -369,5 +369,5 @@
       "sourceSHA256": "30d38dc72e23f8da624b80b94082746981e61bbf7ab9f67735b3f91e37fd6beb"
     }
   ],
-  "version": "0.1.8"
+  "version": "0.1.9"
 }

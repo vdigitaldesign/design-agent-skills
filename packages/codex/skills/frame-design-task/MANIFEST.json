@@ -1,5 +1,5 @@
 {
-  "clientTarget": "codex-0.1.8",
+  "clientTarget": "codex-0.1.9",
   "entrypoint": "frame-design-task",
   "files": [
     {
@@ -15,12 +15,12 @@
     {
       "bytes": 331,
       "path": "TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -138,9 +138,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -160,12 +160,12 @@
     {
       "bytes": 19034,
       "path": "verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     }
   ],
   "kind": "skill",
   "schema": "das-portable-v1",
-  "sourceDigest": "e2fdd899c78ac11557d81b10a80d63e372b71228ae050da71cda55cfb8abee81",
+  "sourceDigest": "b9b0ba879ea33ff215985c910e6d4e435e4dbb543e2f7553cc35378995d2ab73",
   "sources": [
     {
       "exportPath": "references/audit-exploration-templates.md",
@@ -313,9 +313,9 @@
     },
     {
       "exportPath": "related/record-design-decision.md",
-      "exportSHA256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707",
+      "exportSHA256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54",
       "sourcePath": "skills/record-design-decision/SKILL.md",
-      "sourceSHA256": "23fa4997d22e59d3321046edeae162352c1920f4594ab10be2aef465a471a036"
+      "sourceSHA256": "de3f2ec7f5c2f6e1ba28c982db6d3ccd817d9b4c026799b2013172130c13752f"
     },
     {
       "exportPath": "related/validate-design-contract.md",
@@ -336,5 +336,5 @@
       "sourceSHA256": "347c95b9edd2b6c091c2d9fa6ffda0880ed9d38223a4c0c4f7771823f21c83af"
     }
   ],
-  "version": "0.1.8"
+  "version": "0.1.9"
 }

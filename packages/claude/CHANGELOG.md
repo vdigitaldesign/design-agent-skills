@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9
+
+The Claude Code package shares the new version number. Its skill instructions are unchanged.
+
 ## 0.1.8
 
 For a routine correction, Claude asks engineering for a direct observation or measurement of the change and confirmation that the behavior it protects still works. It may repeat the routing decision or add instructions for a later review.
