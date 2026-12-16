@@ -51,13 +51,13 @@ STABLE_EXTRA_FILES = ("docs/release-notes.md", "docs/worked-example.md", "assets
 
 LINK = re.compile(r'\]\(([^\s)]+)(?:\s+"[^"\n]*")?\)')
 
-CODEX_RELEASE_TARGET_ID = "codex-0.1.8"
+CODEX_RELEASE_TARGET_ID = "codex-0.1.9"
 
 CODEX_RELEASE_TARGET_RECORD = {'client': 'codex',
- 'id': 'codex-0.1.8',
+ 'id': 'codex-0.1.9',
  'schema': 'das-client-target-v1',
- 'selectedSourceMapSHA256': 'd7a4459d4d052e699de76190d04e55815b43b2d088fb5cf20a1000112f482984',
- 'sourceDigest': 'e2fdd899c78ac11557d81b10a80d63e372b71228ae050da71cda55cfb8abee81',
+ 'selectedSourceMapSHA256': 'ec6557d6bf22b7b42341a43b43825780f8528a0e9a44f6cb6ec7bc6e29b8c197',
+ 'sourceDigest': 'b9b0ba879ea33ff215985c910e6d4e435e4dbb543e2f7553cc35378995d2ab73',
  'sourceMapAlgorithm': 'sorted path + NUL + sourceSHA256 + LF'}
 
 CODEX_TARGETS = {CODEX_RELEASE_TARGET_ID: CODEX_RELEASE_TARGET_RECORD}

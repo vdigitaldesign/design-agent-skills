@@ -5,50 +5,55 @@ description: Turn an authorized human selection, combination, rejection, or requ
 
 # Record Design Decision
 
-Preserve the human’s material choice precisely enough that later specification cannot substitute the agent’s preference.
+Give the next designer enough evidence to apply the owner's choice and recognize where it stops.
 
 ## Packet mode
 
-- **Carried:** use and update the supplied valid Design Work Packet. Do not reconstruct its intake or reread pinned authority merely to confirm it.
-- **Direct single-skill:** when recording the decision is the complete requested outcome, return the Owner Decision Record without creating a packet.
-- **Direct expansion:** when direct decision recording becomes a material or uncertain multi-skill chain, create exactly one [Design Work Packet](../references/packet-projections.md#design-work-packet) before the first downstream handoff, using the [governed-view assembly](../references/packet-projections.md#governed-view-assembly) from the existing sources and native records.
+- With a valid **carried** Design Work Packet, update that packet. Avoid repeating intake or rereading pinned authority merely to confirm it.
+- For a **direct single-skill** request ending with the decision, return the Owner Decision Record without creating a packet.
+- **Direct expansion** applies when recording grows into a material or uncertain multi-skill chain. Before the first downstream handoff, create exactly one [Design Work Packet](../references/packet-projections.md#design-work-packet). Use [governed-view assembly](../references/packet-projections.md#governed-view-assembly) with the existing sources and native records.
 
 Refresh a carried packet only when a required field is missing, a source is stale or conflicting, scope or authority changes, or genuinely new evidence appears.
 
-Without a valid packet, read [authority and status](../references/authority-and-status.md). Use the [Owner Decision Record template](../references/audit-exploration-templates.md) for the native decision. Materialize a commissioned non-normative [Human Decision Brief](../references/packet-projections.md#governed-view-assembly) from that exact decision and its evidence; do not independently author its interpretation. When a packet exists, pin the brief to the same source packet revision. For a direct single-skill output, pin it to the exact native evidence/decision revisions.
+Without a valid packet, read [authority and status](../references/authority-and-status.md). Use the [Owner Decision Record template](../references/audit-exploration-templates.md#owner-decision-record) for the native decision.
 
 ## Workflow
 
-Author the decision meaning once in the Owner Decision Record: actual response, selection/modifications, scope, unresolved material questions and authority. Reuse supplied exact decision text where it already governs. Keep semantic classification here; the assembly step copies its values and locators into the required packet/brief without making another choice.
+Interpret the response once in the Owner Decision Record. Reuse any exact decision that already governs this scope. Required packets and briefs copy or locate the same decision and evidence.
 
-1. Verify the decision scope, authority source, options presented, and the exact human response. Follow stricter consumer policy. Otherwise, an explicit scoped selection from the user commissioning the current task is valid authority for that scope.
-2. Record whether the human selected one direction, combined named parts, rejected directions, or requested another round.
-3. Capture explicit modifications, rationale, accepted trade-offs, protected boundaries, and facts that remain unchanged.
-4. Preserve the exact human response, selected artifact/revision and explicit modifications, with evidence and authority scope. Include the selected normative text unchanged when self-contained delivery is needed. A concise rationale or summary is navigation, not a replacement rule. An ambiguous combination or modification remains a scoped question rather than a silently authored source. Preserve the single normative owner; do not request a new approval for an already exact, authorized selection.
-5. Mark the decision `approved`, `rejected`, or still `proposed` according to the actual response.
-6. Identify unresolved details and decide whether each is material or a downstream implementation freedom.
-7. Check that the Human Decision Brief and decision record cite the same option/artifact revisions and have no material addition or omission.
+Verify the scope, authority source, options actually shown and exact human response. Follow stricter consumer policy. Otherwise, accept the commissioning user's explicit selection within its stated scope.
+
+Preserve the response verbatim. Tie each selection, combination, rejection or request for another round to the artifact revisions the owner saw. Record explicit edits, stated reasons, accepted trade-offs, protected boundaries and unchanged facts.
+
+Mark each part `approved`, `rejected` or `proposed` according to the response. Distinguish an unselected alternative from an explicit rejection. Separate open material choices from implementation freedoms.
+
+### What the recipient can recover
+
+Resolve “keep the rest” against the original sources. Carry the selected text and the applicable rules it changes or leaves in force. Preserve each rule's owner, revision, exceptions and conditions for replacement. For an approved exception, identify its trigger and keep the earlier rule everywhere else.
+
+If the message must stand alone or the recipient lacks access, quote each necessary passage verbatim once. Otherwise, point to the controlling passage in the exact revision. Cut repeated explanations. If a source remains unavailable, identify the missing text and the work that depends on it. Keep settled choices intact.
+
+Where a condition matters, check both outcomes using only what the recipient receives.
+
+For example, receipt policy R3 says “Show prices except on gift receipts. Only Finance can change this rule.” The layout owner approves “Put prices beside item names.” On a regular receipt, each price moves beside its item. On a gift receipt, R3 still hides prices. A message giving only the new placement loses both the exception and Finance's authority.
 
 ## Ambiguous selections
 
-Do not convert “looks good,” a reaction, silence, vague approval, or an agent ranking into approval when the material scope is unclear. Explain the ambiguity and ask the smallest bounded question. Include the current findings, viable interpretations, recommendation, and trade-offs so the human can decide efficiently.
+When the scope is unclear, reactions, silence, vague praise and agent rankings cannot establish approval. Ask only about the unresolved material difference. Give the current findings, viable interpretations, recommendation and trade-offs. If keeping the current behavior remains an option, allow that answer.
 
-Do not fill missing interaction, content, state, or system decisions while recording a selection. If combining directions creates a new material direction, return it for explicit approval. Do not treat it as selected.
+Leave missing interaction, content, state and system decisions open. If combining or modifying options creates an undecided material choice, seek explicit approval for that part alone. Preserve exact authorized selections without asking again.
 
 ## Next step
 
-An approved decision authorizes its recorded material choice, not an entire architecture or implementation. Send it with lineage to [write-design-contract](write-design-contract.md) and continue the safe chain in the same turn. If the human requests another round, return to [explore-design-directions](../SKILL.md) with the feedback preserved.
+If commissioned, derive the non-normative [Human Decision Brief](../references/packet-projections.md#governed-view-assembly) from the exact decision and evidence. Pin it to the source packet revision or, without a packet, the exact decision and evidence revisions. For any such brief, check for matching artifact revisions and material additions or omissions against the record.
 
-In carried or direct-expansion mode, materialize the following packet updates from this native decision and actual workflow events. Preserve the packet's uniquely owned route/gate facts; do not rewrite its source context or create another decision interpretation:
+If the request ends with a decision message, make that message the complete record. Approval covers only the recorded choice. It grants no architecture or implementation authority.
 
+When specification is in scope, send the approved decision and lineage to [write-design-contract](write-design-contract.md). If the owner requests another round, return to [explore-design-directions](../SKILL.md) with the feedback preserved. Continue authorized work in the same turn.
 
-- the current step;
-- Owner Decision Record and Human Decision Brief locators and revisions;
-- selected/rejected evidence;
-- findings and trade-offs to preserve;
-- the resolved selection gate;
-- any new gate;
-- the active sequence;
-- the next step and stop.
+In carried or direct-expansion mode, update the packet from the native decision and actual workflow events. Preserve the packet's source context and authority over routing and gates.
 
-In direct single-skill mode, return the native decision output without a Design Work Packet.
+- Update the current step, active sequence, next step and stop.
+- Pin the Owner Decision Record and any Human Decision Brief by locator and revision.
+- Carry the selected and rejected evidence, findings and trade-offs.
+- Record any resolved selection gate and any new gate.

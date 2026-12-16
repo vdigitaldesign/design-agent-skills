@@ -4,15 +4,15 @@ The [installation guide](../INSTALL.md) covers the release-tagged plugin and pro
 
 ## Support and evidence
 
-This edition is for the Codex app and CLI, through the native plugin or project-local Skills CLI copies. [Claude Code has its own package](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.8/packages/claude).
+This edition is for the Codex app and CLI, through the native plugin or project-local Skills CLI copies. [Claude Code has its own package](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.9/packages/claude).
 
 | Configuration | Observed scope and limit |
 | --- | --- |
 | Codex on macOS | Design-contract, approval-chain, plugin, and copied-skill workflows have been observed. Other operating systems and every skill/model combination are not established by those samples. |
 | Model settings | Earlier contract and approval-chain checks used `gpt-6-astra` with `ultra` reasoning. Short resource-reading handoffs used `low`. These are observations, not a required effort setting for every task. |
-| Current package | Version 0.1.8 updates routing for engineering-only work and routine design corrections. Check the result against the product rule and the requested scope. |
+| Current package | Version 0.1.9 updates design decision records. Check quotations against the original sources. |
 
-The earlier design-contract and approval-chain checks preceded the router and writer changes in 0.1.4. Check source fidelity, approval scope, and the handoff before implementation.
+Earlier checks cover previous versions of the router and contract writer. Before implementation, compare the handoff with the original sources and confirm exactly what the owner approved.
 
 `VERSION` identifies the package. `TARGET.json` binds its selected instruction edition; the manifests and verifier check its files. [Release records](https://github.com/vdigitaldesign/design-agent-skills/releases) identify published versions and installation results. Tool integrations, authentication, and model access come from your environment.
 
@@ -36,7 +36,7 @@ Record the installed source, version, and scope before replacement. A locally bu
 4. For project-local skills, replace only the identified DAS folders and their lock entries. If another agent shares those folders or aliases, use a fresh project or plan that migration explicitly.
 5. Install from the desired release tag or verified archive. Check its identity and complete files, then start a new session and inspect the skill picker.
 
-Installed files do not change when a new DAS release is published. The plugin command in this guide pins its marketplace source to `v0.1.8`; use the replacement steps above to choose a newer release. For standalone skills, `npx skills update` is an explicit update: an installation from the default branch follows that branch, while a saved tag stays pinned to that tag. See the [Skills CLI update documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update).
+Installed files do not change when a new DAS release is published. The plugin command in this guide pins its marketplace source to `v0.1.9`; use the replacement steps above to choose a newer release. For standalone skills, `npx skills update` is an explicit update: an installation from the default branch follows that branch, while a saved tag stays pinned to that tag. See the [Skills CLI update documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update).
 
 Package versions identify released files and documentation. The target metadata pins the instruction contents. A package update can leave those instructions unchanged; the [changelog](../CHANGELOG.md) explains what changed.
 
@@ -56,14 +56,14 @@ Open or refresh the app's skill picker and confirm that the plugin entries have 
 
 ## Remove project-local skills
 
-Skills CLI 1.7.2's unscoped removal targets the selected names across **all agent directories in the current project**. It does not offer an agent-selection prompt. The `--global` flag changes the filesystem scope; omit it for the project-local route documented here.
+Skills CLI 1.7.4's unscoped removal targets the selected names across **all agent directories in the current project**. It does not offer an agent-selection prompt. The `--global` flag changes the filesystem scope; omit it for the project-local route documented here.
 
 ### Complete removal from an isolated project
 
 Use this route only when every DAS copy or alias in the project is intended for removal. Back up any customized files first, then run from the project's root:
 
 ```sh
-npx --yes skills@1.7.2 remove
+npx --yes skills@1.7.4 remove
 ```
 
 Select only the DAS names from the [catalog](skills.md), then confirm removal. Check that their `.agents/skills/` folders, other agent copies or aliases, and corresponding `skills-lock.json` entries are gone. Unrelated names and lock entries should remain.
@@ -100,4 +100,4 @@ Restore the saved package source and only the DAS paths and lock entries affecte
 
 ## Command references
 
-The native source/ref syntax is exposed by Codex CLI's `codex plugin marketplace add --help`. The tag URL used by the standalone command is supported by the [Skills CLI 1.7.2 source parser](https://github.com/vercel-labs/skills/blob/v1.7.2/src/source-parser.ts) and [Git checkout implementation](https://github.com/vercel-labs/skills/blob/v1.7.2/src/git.ts). Its [removal implementation](https://github.com/vercel-labs/skills/blob/v1.7.2/src/remove.ts#L219-L319) owns the all-agent default, canonical-folder retention, and lock cleanup described above. Actual installation from a published DAS source is a separate release observation.
+The native source/ref syntax is exposed by Codex CLI's `codex plugin marketplace add --help`. The tag URL used by the standalone command is supported by the [Skills CLI 1.7.4 source parser](https://github.com/vercel-labs/skills/blob/v1.7.4/src/source-parser.ts) and [Git checkout implementation](https://github.com/vercel-labs/skills/blob/v1.7.4/src/git.ts). Its [removal implementation](https://github.com/vercel-labs/skills/blob/v1.7.4/src/remove.ts#L200-L319) owns the all-agent default, canonical-folder retention, and lock cleanup described above.

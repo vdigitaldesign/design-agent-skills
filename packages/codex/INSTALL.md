@@ -1,15 +1,15 @@
-# Install DAS 0.1.8
+# Install DAS 0.1.9
 
 Choose the Codex plugin or project-local copied skills. Use one route in a project to avoid duplicate DAS entries.
 
-You need Codex with access to an available model. The plugin route also needs a Codex CLI that exposes `codex plugin`; check with `codex plugin --help`. The Skills CLI route needs Git, npm, and [Node.js 22.20.0 or later](https://github.com/vercel-labs/skills/blob/v1.7.2/package.json). Python 3.9 or later is needed only for the package verifier and maintenance commands.
+You need Codex with access to an available model. The plugin route also needs a Codex CLI that exposes `codex plugin`; check with `codex plugin --help`. The Skills CLI route needs Git, npm, and [Node.js 22.20.0 or later](https://github.com/vercel-labs/skills/blob/v1.7.4/package.json). Python 3.9 or later is needed only for the package verifier and maintenance commands.
 
-If an older DAS installation is present, read [replacement and rollback](docs/advanced-installation.md#replace-an-earlier-installation) before adding this version. The plugin and fixed-release commands below select tag `v0.1.8`.
+If an older DAS installation is present, read [replacement and rollback](docs/advanced-installation.md#replace-an-earlier-installation) before adding this version. The plugin and fixed-release commands below select tag `v0.1.9`.
 
 ## Codex plugin
 
 ```sh
-codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.1.8 &&
+codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.1.9 &&
 codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
@@ -23,12 +23,12 @@ Adding this repository as a marketplace source installs a Codex plugin from GitH
 Run this from the root of the project that will use DAS:
 
 ```sh
-npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.8/packages/codex --agent codex --skill '*' --copy --yes
+npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.9/packages/codex --agent codex --skill '*' --copy --yes
 ```
 
 This installs all sixteen Codex skills as independent project-local copies without selection prompts. The explicit package URL selects the instructions; the agent flag selects the destination.
 
-The explicit source URL selects the client package from the release tag. The shared `.agents/skills/` folder can also be discovered by other agents; this release’s supported workflows are for Codex. Before installing, check that the DAS names in the [catalog](docs/skills.md) are not already present or shared through symlinks. Keep each complete skill folder, including its `references/`, `related/`, and `TARGET.json` files.
+The shared `.agents/skills/` folder can also be discovered by other agents; this release’s supported workflows are for Codex. Before installing, check that the DAS names in the [catalog](docs/skills.md) are not already present or shared through symlinks. Keep each complete skill folder, including its `references/`, `related/`, and `TARGET.json` files.
 
 Start a new Codex session in that project. Project-local skills use names such as `$design-router` and `$audit-design-surface`, without the plugin prefix. The app may label them **Project** in its picker.
 
@@ -36,30 +36,30 @@ Start a new Codex session in that project. Project-local skills use names such a
 
 ### Install a fixed release
 
-The command above pins both DAS (`v0.1.8`) and Skills CLI (`1.7.4`). To choose a later version, change the release tag in the full package URL after reviewing its release notes. No background updater is created.
+The command above pins both DAS (`v0.1.9`) and Skills CLI (`1.7.4`). To choose a later version, change the release tag in the full package URL after reviewing its release notes. No background updater is created.
 
 ## Download and verify an archive
 
-Download `design-agent-skills-0.1.8.zip` and `design-agent-skills-0.1.8.sha256` from the [v0.1.8 release](https://github.com/vdigitaldesign/design-agent-skills/releases/tag/v0.1.8). Keep the package outside directories where Codex discovers skills.
+Download `design-agent-skills-0.1.9.zip` and `design-agent-skills-0.1.9.sha256` from the [v0.1.9 release](https://github.com/vdigitaldesign/design-agent-skills/releases/tag/v0.1.9). Keep the package outside directories where Codex discovers skills.
 
 On macOS, from the download directory:
 
 ```sh
 (
-  shasum -a 256 -c design-agent-skills-0.1.8.sha256 &&
-  das_extract_dir=$(mktemp -d "./das-0.1.8.XXXXXX") &&
-  unzip design-agent-skills-0.1.8.zip -d "$das_extract_dir" &&
-  python3 "$das_extract_dir/design-agent-skills-0.1.8/verify.py" --root "$das_extract_dir/design-agent-skills-0.1.8" &&
-  printf 'Verified package: %s\n' "$das_extract_dir/design-agent-skills-0.1.8"
+  shasum -a 256 -c design-agent-skills-0.1.9.sha256 &&
+  das_extract_dir=$(mktemp -d "./das-0.1.9.XXXXXX") &&
+  unzip design-agent-skills-0.1.9.zip -d "$das_extract_dir" &&
+  python3 "$das_extract_dir/design-agent-skills-0.1.9/verify.py" --root "$das_extract_dir/design-agent-skills-0.1.9" &&
+  printf 'Verified package: %s\n' "$das_extract_dir/design-agent-skills-0.1.9"
 )
 ```
 
-Copy the whole block, including the parentheses. It stops on failure and creates a fresh extraction directory only after the checksum passes. On systems with `sha256sum`, replace the first command inside the block with `sha256sum -c design-agent-skills-0.1.8.sha256`. Continue only when the verifier succeeds and the block prints the verified package path. Download the checksum from the same trusted release as the archive; the checksum alone does not authenticate a publisher.
+Copy the whole block, including the parentheses. It stops on failure and creates a fresh extraction directory only after the checksum passes. On systems with `sha256sum`, replace the first command inside the block with `sha256sum -c design-agent-skills-0.1.9.sha256`. Continue only when the verifier succeeds and the block prints the verified package path. Download the checksum from the same trusted release as the archive; the checksum alone does not authenticate a publisher.
 
 Use the printed package path to register a local plugin source. Replace the example path below with its absolute path:
 
 ```sh
-codex plugin marketplace add /absolute/path/to/das-0.1.8.ABC123/design-agent-skills-0.1.8 &&
+codex plugin marketplace add /absolute/path/to/das-0.1.9.ABC123/design-agent-skills-0.1.9 &&
 codex plugin add design-agent-skills@design-agent-skills
 ```
 

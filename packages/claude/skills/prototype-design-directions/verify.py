@@ -32,7 +32,7 @@ SOURCES = tuple(sorted(
     + ["references/" + name + ".md" for name in REFERENCES]
 ))
 
-CLAUDE_RELEASE_TARGET_ID = "claude-0.1.8"
+CLAUDE_RELEASE_TARGET_ID = "claude-0.1.9"
 
 CLAUDE_RELEASE_TARGET_RECORD = {
     "client": "claude",

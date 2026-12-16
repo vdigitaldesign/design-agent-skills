@@ -1,5 +1,5 @@
 {
-  "clientTarget": "codex-0.1.8",
+  "clientTarget": "codex-0.1.9",
   "entrypoints": [
     "assess-design-reuse",
     "audit-design-surface",
@@ -27,7 +27,7 @@
     {
       "bytes": 1694,
       "path": ".codex-plugin/plugin.json",
-      "sha256": "6aa4530c80a92c33e6bcf43d9098cadc4876696cbad4690be74a724644218052"
+      "sha256": "e03008a460cdda34730bdbd95b9b5975e1ce7072663fba93a707473437829f6f"
     },
     {
       "bytes": 1736,
@@ -65,9 +65,9 @@
       "sha256": "18ea4629255cf129baf8e826f34194e2b7e2616ac8acddec9fd9977f6ef6146b"
     },
     {
-      "bytes": 4435,
+      "bytes": 4729,
       "path": "CHANGELOG.md",
-      "sha256": "0a3edc188e0bc0ea1ff6259f8e68f0d6c70079c2926a15a03dcde9d27dc5efa9"
+      "sha256": "b429799cc5d01461718d38e4d77e55100dcacd6fa1c0d18e923bcebcbc021a27"
     },
     {
       "bytes": 11,
@@ -75,14 +75,14 @@
       "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
     },
     {
-      "bytes": 3894,
+      "bytes": 3809,
       "path": "CONTRIBUTING.md",
-      "sha256": "173be4df6f117d72b2035fd93a549d207e1c15a8da4022c4fd64cc9fa8ceda03"
+      "sha256": "41ed8a224d75cd5d6e131fda481fa9ccd19c033fe6a2209fcef1e9672c6b37e7"
     },
     {
-      "bytes": 5010,
+      "bytes": 4937,
       "path": "INSTALL.md",
-      "sha256": "314d2251c60289a65e7581008f3b9a02b75157c679a0d4b4f42ce72af57ebc94"
+      "sha256": "b34162d1f3e264262d98e4e513b2582b04bcf794d0e3c12ef2502ae8cba147fa"
     },
     {
       "bytes": 1078,
@@ -90,29 +90,29 @@
       "sha256": "a65066d8f08756ebd09fa30790f3dbd2be2470a08553300606e15d98eb96c358"
     },
     {
-      "bytes": 13338,
+      "bytes": 13419,
       "path": "README.md",
-      "sha256": "a58180653eb88c26ce7d01897dc6940d96c14c12221c0cea0d78de3f28f0b8e4"
+      "sha256": "a61cf36953bf1220ffb720edf0caa3f545c4663028b166cd43925eedd72337e5"
     },
     {
       "bytes": 1444,
       "path": "SECURITY.md",
-      "sha256": "4080284f698881eebef8a353909f5be782b62204b82266c07fd8192ed7229d1b"
+      "sha256": "1a60831e4db6223dc7e3e5d95ec3ce303334d28062564bf68f7ce919ff372405"
     },
     {
       "bytes": 2024,
       "path": "SUPPORT.md",
-      "sha256": "acabff1ae171f37851135a5eb7e54dfd177e8f075c80c880b466eb26db0710e7"
+      "sha256": "9246a67b277cd543de9e3c658c1be8cf8ed7c5d609eeba6aae2fd7519d75daf5"
     },
     {
       "bytes": 331,
       "path": "TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 43773,
@@ -130,14 +130,14 @@
       "sha256": "26a3c8e717b9c3b1bca6e88a6942fcd12b4d860a68c8e0967e63ecffe680ded2"
     },
     {
-      "bytes": 9314,
+      "bytes": 9177,
       "path": "docs/advanced-installation.md",
-      "sha256": "3a8d5fa5fa6fde89088f0067e4c51ffc4454c8690b822030bc8c2dcd8ae0bbdd"
+      "sha256": "23b5b49239ef426abbcef80789c8c4a80d958e931b9de7afd7e47bbece59f214"
     },
     {
-      "bytes": 2615,
+      "bytes": 2609,
       "path": "docs/codex.md",
-      "sha256": "6da3c9d6f3703a867410004a647a54cc9f615898369821bd7d7ea2d21f0a2621"
+      "sha256": "3f1d75c31f22380b1e561f34b18e52cf36f310c14943891e41e1c07175ed0c1a"
     },
     {
       "bytes": 4240,
@@ -150,9 +150,9 @@
       "sha256": "41486ab83c3e3eef11d7761248370a9d22ac0998c3c2bdb705accade8f837baf"
     },
     {
-      "bytes": 1321,
+      "bytes": 1816,
       "path": "docs/release-notes.md",
-      "sha256": "b3b89474f94e6239de49d55f1c5805a6ee7b96bcd3744549eff37615768847ed"
+      "sha256": "5a23607527712695870775914e68f17885a10695be7ba4e79de3d5ab3df13860"
     },
     {
       "bytes": 3669,
@@ -237,7 +237,7 @@
     {
       "bytes": 14233,
       "path": "skills/assess-design-reuse/MANIFEST.json",
-      "sha256": "010270ecd44724d6a09bf2c39de994244b9006496e6fb817d9b8776b43cdf4ee"
+      "sha256": "a52c567c97ba8763e6880bfcf9b6f085727f654cf33aa2f04422de455e72a843"
     },
     {
       "bytes": 4172,
@@ -247,12 +247,12 @@
     {
       "bytes": 331,
       "path": "skills/assess-design-reuse/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/assess-design-reuse/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -370,9 +370,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/assess-design-reuse/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -392,7 +392,7 @@
     {
       "bytes": 19034,
       "path": "skills/assess-design-reuse/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -402,7 +402,7 @@
     {
       "bytes": 14232,
       "path": "skills/audit-design-surface/MANIFEST.json",
-      "sha256": "b91c84315fdf9ad1b27d6da07070c81de54c8a0bfce56e073bd3e957f336f45f"
+      "sha256": "fa15e1859cb243f359ec2df30229775652c8bdb57240995f4e2569083b139d1e"
     },
     {
       "bytes": 5828,
@@ -412,12 +412,12 @@
     {
       "bytes": 331,
       "path": "skills/audit-design-surface/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/audit-design-surface/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -535,9 +535,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/audit-design-surface/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -557,7 +557,7 @@
     {
       "bytes": 19034,
       "path": "skills/audit-design-surface/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -567,7 +567,7 @@
     {
       "bytes": 14233,
       "path": "skills/audit-design-system/MANIFEST.json",
-      "sha256": "b51d19373da78ae8ab46b3cf4ccab9d54c515f902fd964f1b868f911dbca6243"
+      "sha256": "e5feaebb02a0c481a3c56bc2ebb3ce0496a361c7982f9956d2b3b86f60c46347"
     },
     {
       "bytes": 5285,
@@ -577,12 +577,12 @@
     {
       "bytes": 331,
       "path": "skills/audit-design-system/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/audit-design-system/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -700,9 +700,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/audit-design-system/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -722,7 +722,7 @@
     {
       "bytes": 19034,
       "path": "skills/audit-design-system/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -732,7 +732,7 @@
     {
       "bytes": 14239,
       "path": "skills/design-router/MANIFEST.json",
-      "sha256": "1c5255f02d942bf6df5c3d1fe7bea10244841f23e24b425d3f97dc397b5994b4"
+      "sha256": "6176966c15babf66cb482a4e83ec78d97f364d7f1f709ed51077b23e027b69a9"
     },
     {
       "bytes": 9115,
@@ -742,12 +742,12 @@
     {
       "bytes": 331,
       "path": "skills/design-router/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/design-router/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -865,9 +865,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/design-router/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -887,7 +887,7 @@
     {
       "bytes": 19034,
       "path": "skills/design-router/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -897,7 +897,7 @@
     {
       "bytes": 14228,
       "path": "skills/develop-visual-direction/MANIFEST.json",
-      "sha256": "03081210eef3500f334321efc2e3a007e0bf8711fff418995097ed4ace8a4c90"
+      "sha256": "709298bad9fba651c4edf2bdf78804ef7e8afb6717f3df7e1e27441410d98b67"
     },
     {
       "bytes": 7482,
@@ -907,12 +907,12 @@
     {
       "bytes": 331,
       "path": "skills/develop-visual-direction/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/develop-visual-direction/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -1030,9 +1030,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/develop-visual-direction/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -1052,7 +1052,7 @@
     {
       "bytes": 19034,
       "path": "skills/develop-visual-direction/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -1062,7 +1062,7 @@
     {
       "bytes": 14232,
       "path": "skills/evolve-design-system/MANIFEST.json",
-      "sha256": "acc3e8ec5cf8e62adc1772bf4720f656d36de393f8e5032d9292ecb9307c7dec"
+      "sha256": "74ae3cc00faab0d4c0411bc6e8690c3cb9a14c9d371ac87b7cc2819a59e5a7b4"
     },
     {
       "bytes": 5380,
@@ -1072,12 +1072,12 @@
     {
       "bytes": 331,
       "path": "skills/evolve-design-system/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/evolve-design-system/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -1195,9 +1195,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/evolve-design-system/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -1217,7 +1217,7 @@
     {
       "bytes": 19034,
       "path": "skills/evolve-design-system/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -1227,7 +1227,7 @@
     {
       "bytes": 14227,
       "path": "skills/explore-design-directions/MANIFEST.json",
-      "sha256": "67bed74d08fa3819732bba561be311b3238c78899f4586322fc5fc59a45a760c"
+      "sha256": "66750a7e4542223b9a5d5ac75076d768033a6900a7562c99248754504a032878"
     },
     {
       "bytes": 5716,
@@ -1237,12 +1237,12 @@
     {
       "bytes": 331,
       "path": "skills/explore-design-directions/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/explore-design-directions/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -1360,9 +1360,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5150,
+      "bytes": 5345,
       "path": "skills/explore-design-directions/related/record-design-decision.md",
-      "sha256": "4a31d666486301ad51f6055536041db4154b61b71f3336cb886b9de4a2a2957e"
+      "sha256": "9b95b85f3ac805f2c1dc0d4dae321a44574ee6863e3e227df781da4d02ae3da5"
     },
     {
       "bytes": 6418,
@@ -1382,7 +1382,7 @@
     {
       "bytes": 19034,
       "path": "skills/explore-design-directions/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -1392,7 +1392,7 @@
     {
       "bytes": 14235,
       "path": "skills/frame-design-task/MANIFEST.json",
-      "sha256": "38868e08880fbdc6dc9399e48f332a2baa0ab822c08093af51b60548ba050974"
+      "sha256": "33e6bde30b0474d80ada654b4e728aec65d93840b89aa3b43cfeb2f1413f0009"
     },
     {
       "bytes": 4894,
@@ -1402,12 +1402,12 @@
     {
       "bytes": 331,
       "path": "skills/frame-design-task/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/frame-design-task/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -1525,9 +1525,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/frame-design-task/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -1547,7 +1547,7 @@
     {
       "bytes": 19034,
       "path": "skills/frame-design-task/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -1557,7 +1557,7 @@
     {
       "bytes": 14227,
       "path": "skills/maintain-design-knowledge/MANIFEST.json",
-      "sha256": "e51a9af708bfe6c329397ac4b2d550499b814f6beeb28f069e0c036b19dfbbc4"
+      "sha256": "181e80c2571e591e868e8b8b71da5ebef3ad699a3680855060da4774698259a8"
     },
     {
       "bytes": 4852,
@@ -1567,12 +1567,12 @@
     {
       "bytes": 331,
       "path": "skills/maintain-design-knowledge/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/maintain-design-knowledge/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -1690,9 +1690,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/maintain-design-knowledge/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -1712,7 +1712,7 @@
     {
       "bytes": 19034,
       "path": "skills/maintain-design-knowledge/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -1722,7 +1722,7 @@
     {
       "bytes": 14225,
       "path": "skills/prototype-design-directions/MANIFEST.json",
-      "sha256": "87cf392726610f4446b243e4153775df4d9519b1b65b1953a6afa54f247239c9"
+      "sha256": "7da2349a60aeb7556b438e0398dc35ae46f3383b944439a2f4d783268ec3feac"
     },
     {
       "bytes": 7166,
@@ -1732,12 +1732,12 @@
     {
       "bytes": 331,
       "path": "skills/prototype-design-directions/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/prototype-design-directions/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -1855,9 +1855,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/prototype-design-directions/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -1877,7 +1877,7 @@
     {
       "bytes": 19034,
       "path": "skills/prototype-design-directions/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -1887,7 +1887,7 @@
     {
       "bytes": 14225,
       "path": "skills/publish-design-system-canon/MANIFEST.json",
-      "sha256": "1b265cd8b06ddfbdc9f215750d93654cad103cae2361e1189c4d51bc491ad736"
+      "sha256": "4bdbe0cf76f90b85f69cf3a64519cc74c20cf8df192f009e2dbb8739a8b890e6"
     },
     {
       "bytes": 7064,
@@ -1897,12 +1897,12 @@
     {
       "bytes": 331,
       "path": "skills/publish-design-system-canon/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/publish-design-system-canon/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -2020,9 +2020,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/publish-design-system-canon/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -2042,7 +2042,7 @@
     {
       "bytes": 19034,
       "path": "skills/publish-design-system-canon/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -2052,7 +2052,7 @@
     {
       "bytes": 14226,
       "path": "skills/reconstruct-design-context/MANIFEST.json",
-      "sha256": "727bea123e1a5c0a69a10f9c8d0edd49b4e5c4b96956b647ee9b71dde939c2f2"
+      "sha256": "405bf18e16a6980d4048bda43288f082d159948aec885ffbc8cc94d7d315d3f9"
     },
     {
       "bytes": 5655,
@@ -2062,12 +2062,12 @@
     {
       "bytes": 331,
       "path": "skills/reconstruct-design-context/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/reconstruct-design-context/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -2185,9 +2185,9 @@
       "sha256": "7e59f3659aad008e7adb20f594c76c004de4990eba39572d33c795a73c7fcf7e"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/reconstruct-design-context/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -2207,7 +2207,7 @@
     {
       "bytes": 19034,
       "path": "skills/reconstruct-design-context/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -2217,22 +2217,22 @@
     {
       "bytes": 14230,
       "path": "skills/record-design-decision/MANIFEST.json",
-      "sha256": "017172897d0b3e7bd5bf3a9a279ea2f029d675b6204a0c871e3d083a201c29bf"
+      "sha256": "511cb477923e28b7e2184fe103ea2185fce31f1924c02309690c9afbb77621f2"
     },
     {
-      "bytes": 5168,
+      "bytes": 5363,
       "path": "skills/record-design-decision/SKILL.md",
-      "sha256": "237a8bd4187f9e567b93876d18c346d26bebee27a2df3dec9cc47ccad48cbe2c"
+      "sha256": "e99747b8afa44e9613068be3a4a77489cc1bea1bfea1df8000b31aeea53cec3c"
     },
     {
       "bytes": 331,
       "path": "skills/record-design-decision/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/record-design-decision/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -2372,7 +2372,7 @@
     {
       "bytes": 19034,
       "path": "skills/record-design-decision/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -2382,7 +2382,7 @@
     {
       "bytes": 14228,
       "path": "skills/validate-design-contract/MANIFEST.json",
-      "sha256": "8e2ee9d4808a47aca12893904f270dc78f35486638e20dcc471216deba0c0f1d"
+      "sha256": "1b2f3bd737bfc239450db4f4cb4e34a539275f718e750fe860e80ddf2c4b52ea"
     },
     {
       "bytes": 6403,
@@ -2392,12 +2392,12 @@
     {
       "bytes": 331,
       "path": "skills/validate-design-contract/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/validate-design-contract/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -2520,9 +2520,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/validate-design-contract/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6610,
@@ -2537,7 +2537,7 @@
     {
       "bytes": 19034,
       "path": "skills/validate-design-contract/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -2547,7 +2547,7 @@
     {
       "bytes": 14224,
       "path": "skills/verify-design-implementation/MANIFEST.json",
-      "sha256": "d89c4a29baa5cae091710b02eb949b8914fa4577c29e846e65c07ed3096de7dc"
+      "sha256": "c58c1aeeade6f5802bcd1411dfd97c84cb1eae5edc0f90dbb02262137ec5536c"
     },
     {
       "bytes": 6600,
@@ -2557,12 +2557,12 @@
     {
       "bytes": 331,
       "path": "skills/verify-design-implementation/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/verify-design-implementation/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -2685,9 +2685,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5167,
+      "bytes": 5362,
       "path": "skills/verify-design-implementation/related/record-design-decision.md",
-      "sha256": "a8c8598793569fd54fee7c489c1bb71fb2bf066c76d346d85745e0089fea2707"
+      "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
       "bytes": 6418,
@@ -2702,7 +2702,7 @@
     {
       "bytes": 19034,
       "path": "skills/verify-design-implementation/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 1078,
@@ -2712,7 +2712,7 @@
     {
       "bytes": 14231,
       "path": "skills/write-design-contract/MANIFEST.json",
-      "sha256": "9beda093ef8c3d3aa92f786b2d04a8db138842bed30a823020205e61504593e1"
+      "sha256": "a3b37a6a679360a3c689abc5d83166235716b1f637402abd153f62005c761ee5"
     },
     {
       "bytes": 10606,
@@ -2722,12 +2722,12 @@
     {
       "bytes": 331,
       "path": "skills/write-design-contract/TARGET.json",
-      "sha256": "90365b50b994ed0fb12c3ec15af6fb3d4260928ce1a4fa3c8228b4668f4743f8"
+      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
     },
     {
       "bytes": 6,
       "path": "skills/write-design-contract/VERSION",
-      "sha256": "76f81f64ece28d0bcfe39dd35f6d14f3c87fe000b77aee11561e18d1919f607e"
+      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
     },
     {
       "bytes": 5913,
@@ -2850,9 +2850,9 @@
       "sha256": "e0d02caa7460ffe7e03f3a61248fc49a67614640b689a71552fee90078a15e44"
     },
     {
-      "bytes": 5154,
+      "bytes": 5349,
       "path": "skills/write-design-contract/related/record-design-decision.md",
-      "sha256": "60f985a81489d09b88ea0fc61f6d40e6e75c7a88f889b1451776f703cfeceead"
+      "sha256": "2fcf1f3a31f2799e9da4feba9538dd64a26752237a8f0390402c20a685d31f52"
     },
     {
       "bytes": 6418,
@@ -2867,7 +2867,7 @@
     {
       "bytes": 19034,
       "path": "skills/write-design-contract/verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     },
     {
       "bytes": 11877,
@@ -2877,12 +2877,12 @@
     {
       "bytes": 19034,
       "path": "verify.py",
-      "sha256": "db25fa4114f54fb22475577434678454007611bbbca709e2050694c09767848b"
+      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
     }
   ],
   "kind": "bundle",
   "schema": "das-portable-v1",
-  "sourceDigest": "e2fdd899c78ac11557d81b10a80d63e372b71228ae050da71cda55cfb8abee81",
+  "sourceDigest": "b9b0ba879ea33ff215985c910e6d4e435e4dbb543e2f7553cc35378995d2ab73",
   "sourceFiles": [
     "references/audit-exploration-templates.md",
     "references/authority-and-status.md",
@@ -2913,5 +2913,5 @@
     "skills/verify-design-implementation/SKILL.md",
     "skills/write-design-contract/SKILL.md"
   ],
-  "version": "0.1.8"
+  "version": "0.1.9"
 }
