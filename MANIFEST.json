@@ -46,9 +46,9 @@
       "sha256": "4402cfe8935d5b8768b8dd80b18672699cd48b684f7b9af9901a670ac09515f0"
     },
     {
-      "bytes": 2432,
+      "bytes": 3053,
       "path": "CHANGELOG.md",
-      "sha256": "19ed966d704aa67f83669a5f688618c4eca1004fd66309a4f283788015ab563c"
+      "sha256": "701cadc0e7eaa7d6980d7ed4103d87d4525ce8020a78b7b3c175047b3509a0ae"
     },
     {
       "bytes": 11,
@@ -56,14 +56,14 @@
       "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
     },
     {
-      "bytes": 1465,
+      "bytes": 2491,
       "path": "CONTRIBUTING.md",
-      "sha256": "46ecea42174d7e583d7272cc354201092a18b16310d18b4be213bc82eae6a6e2"
+      "sha256": "19721a96113dda23cdc14bab2ba6b4080f82c149975715adc851c7a811bf09e7"
     },
     {
-      "bytes": 2632,
+      "bytes": 3950,
       "path": "INSTALL.md",
-      "sha256": "51ec302b71b3418cc894c0aa5ef1d2babbd5f3c5881ffec77c068deb1b957016"
+      "sha256": "1762a33f6a0b4cffe3214b93eb89dc24001ec8666cac69573b811b26df17586f"
     },
     {
       "bytes": 1078,
@@ -71,19 +71,19 @@
       "sha256": "a65066d8f08756ebd09fa30790f3dbd2be2470a08553300606e15d98eb96c358"
     },
     {
-      "bytes": 14259,
+      "bytes": 13311,
       "path": "README.md",
-      "sha256": "a691815a583e29d19c78041344ddbe95d171dd0d1f80bb446843835cf798ada7"
+      "sha256": "01ccfe2a92a208115c2238affcd0a0b84bf4582cc990ad117711e073c02b2261"
     },
     {
-      "bytes": 487,
+      "bytes": 761,
       "path": "SECURITY.md",
-      "sha256": "7d659621f64820f157d2dbba7aa3415c32d33f849b7ddf24fae76b2239608104"
+      "sha256": "3eb990558304b3a3bc074967e822d6e79e43be8274fbc85f5949d38cd7360846"
     },
     {
-      "bytes": 455,
+      "bytes": 1771,
       "path": "SUPPORT.md",
-      "sha256": "dc9e0a5a599a6b157da7ec8736a1d6ac63067175d51c90cbfb5e749e7642ce7f"
+      "sha256": "02bb670acfcf72342a8fda495eabbbedf496ecd17e6b02bce737d8ac2f011aef"
     },
     {
       "bytes": 6,
@@ -106,14 +106,14 @@
       "sha256": "26a3c8e717b9c3b1bca6e88a6942fcd12b4d860a68c8e0967e63ecffe680ded2"
     },
     {
-      "bytes": 3941,
+      "bytes": 9381,
       "path": "docs/skills.md",
-      "sha256": "cf085ff0edc25d1b59ac917a4cf9b3040f12075050d2b622d7148e9550ee398a"
+      "sha256": "c4ce667ffc2f5f95860e0ceec266cc77d21297b723264c22ce6c21f6c15fcf29"
     },
     {
-      "bytes": 2724,
+      "bytes": 3755,
       "path": "docs/update.md",
-      "sha256": "65596478819cf13e42682351e0e94fc16e2fab70fc79c89cff06f87614530dca"
+      "sha256": "5cf7c1dddc99dea0f06295e2713ef1d59bc2d8dc178f14e3d0106faee7c53bca"
     },
     {
       "bytes": 349,

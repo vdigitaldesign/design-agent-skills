@@ -4,31 +4,91 @@
 
 [![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-00632E)](CHANGELOG.md) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6) [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
 
-[Install](#install) · [Start a task](#start-a-task) · [Skills](#choose-a-skill) · [Documentation](#documentation) · [Contribute](CONTRIBUTING.md)
+[Skills](#choose-a-skill) · [Install](#install) · [First task](#start-a-task) · [Workflow](#how-the-work-flows) · [Docs](#documentation)
 
-Design Agent Skills (DAS) helps you work through product and interface design with an AI agent. Use it to choose a problem, compare designs for a new flow, or prepare an approved design for implementation.
+With **Design Agent Skills (DAS)** in Codex or Claude Code, you can set priorities, compare designs, and hand approved decisions to engineering. The agent works from your product rules, design system, and evidence. You decide what changes.
 
-The agent works from your product sources, constraints, and design system. You retain authority over material product and design decisions. DAS is available for Codex and Claude Code from this repository.
+<a name="additional-skills-in-codex"></a>
+
+**[New in 0.2.0](CHANGELOG.md#020)**
+
+Both clients now support [design strategy](docs/skills.md#shape-design-strategy). Codex also covers [user research](docs/skills.md#investigate-user-needs), [service journeys](docs/skills.md#design-service-journeys), [stakeholder reviews](docs/skills.md#facilitate-design-decisions), and [outcome metrics](docs/skills.md#evaluate-design-outcomes).
 
 ## Why DAS exists
 
-A coding agent can build a working interface while still getting the design wrong. When context is incomplete, it may invent a recovery flow, overlook an existing component, choose a visual direction without alternatives, or treat the current code as the approved design. Passing implementation tests does not settle those questions.
+A support team asks for a faster callback. If customers miss calls while they’re at work, calling sooner may change nothing. Before building a new booking screen, the team needs to know which problem to solve.
 
-DAS connects design work to your product rules and design system. The skills help the agent check what can be reused, make important choices visible, and carry your approved decisions into a handoff. After implementation, it can compare the built interface with those requirements. Your engineering tools handle the production code.
+A coding agent can invent missing behavior, overlook an existing component, or treat the current interface as approved. Passing engineering tests won’t tell you whether the team chose the right design.
 
-The [worked example](packages/codex/docs/worked-example.md) follows a fictional ticket-reassignment task through three design options, a person's choice, and a developer handoff. It illustrates the process; it is not a report of a model run or a shipped interface.
+DAS helps you spot those choices, compare alternatives, and carry the parts you approve into implementation. The [worked example](packages/codex/docs/worked-example.md) follows a fictional ticket reassignment from three options to a developer handoff.
+
+## Choose a skill
+
+[![Skills: 17 shared and 4 more in Codex](https://img.shields.io/badge/skills-17%20shared%20%2B%204%20in%20Codex-62d9ff)](docs/skills.md)
+
+**Codex has 21 skills. Claude Code has 17.** Select a skill for an example and links to its instructions. If you’re unsure where to begin, try `design-router`. You can also go straight to a specialist.
+
+[Understand](#understand-the-task) · [Review](#review-what-exists) · [Explore](#create-and-explore) · [Decide](#carry-decisions-forward) · [Deliver](#deliver-and-check)
+
+### Understand the task
+
+| Design task | Skill and clients |
+| --- | --- |
+| Find a starting point and continue with the right skills. | [`design-router`](docs/skills.md#design-router)<br>Both clients |
+| Set the goal, constraints, and open questions. | [`frame-design-task`](docs/skills.md#frame-design-task)<br>Both clients |
+| Decide which problem to fund. See who benefits and who waits. | [`shape-design-strategy`](docs/skills.md#shape-design-strategy)<br>Both clients |
+| Check product facts, assumptions, gaps, and conflicting sources. | [`reconstruct-design-context`](docs/skills.md#reconstruct-design-context)<br>Both clients |
+| Plan user research or test an interpretation of the evidence. | [`investigate-user-needs`](docs/skills.md#investigate-user-needs)<br>**Codex only** |
+
+### Review what exists
+
+| Design task | Skill and clients |
+| --- | --- |
+| Find usability, content, layout, state, and accessibility issues. | [`audit-design-surface`](docs/skills.md#audit-design-surface)<br>Both clients |
+| Find gaps and inconsistencies across the design system. | [`audit-design-system`](docs/skills.md#audit-design-system)<br>Both clients |
+| Decide whether to reuse, adapt, or build a component. | [`assess-design-reuse`](docs/skills.md#assess-design-reuse)<br>Both clients |
+
+### Create and explore
+
+| Design task | Skill and clients |
+| --- | --- |
+| Compare different ways to solve the problem and weigh the tradeoffs. | [`explore-design-directions`](docs/skills.md#explore-design-directions)<br>Both clients |
+| Trace a service across teams and plan how to recover from a missed handoff. | [`design-service-journeys`](docs/skills.md#design-service-journeys)<br>**Codex only** |
+| Define hierarchy, typography, color, imagery, and motion. | [`develop-visual-direction`](docs/skills.md#develop-visual-direction)<br>Both clients |
+| Try a decision in a wireframe, mockup, or working prototype. | [`prototype-design-directions`](docs/skills.md#prototype-design-directions)<br>Both clients |
+
+### Carry decisions forward
+
+| Design task | Skill and clients |
+| --- | --- |
+| Prepare a review when stakeholders disagree. Identify who can decide. | [`facilitate-design-decisions`](docs/skills.md#facilitate-design-decisions)<br>**Codex only** |
+| Record what someone approved, where it applies, and what stays open. | [`record-design-decision`](docs/skills.md#record-design-decision)<br>Both clients |
+| Propose a change to tokens, components, patterns, or guidance. | [`evolve-design-system`](docs/skills.md#evolve-design-system)<br>Both clients |
+| Publish the approved system revision to its authorized destination. | [`publish-design-system-canon`](docs/skills.md#publish-design-system-canon)<br>Both clients |
+
+### Deliver and check
+
+| Design task | Skill and clients |
+| --- | --- |
+| Give engineering the approved behavior, exceptions, and remaining choices. | [`write-design-contract`](docs/skills.md#write-design-contract)<br>Both clients |
+| Find missing requirements or contradictions before implementation. | [`validate-design-contract`](docs/skills.md#validate-design-contract)<br>Both clients |
+| Compare a working interface with its approved requirements. | [`verify-design-implementation`](docs/skills.md#verify-design-implementation)<br>Both clients |
+| Choose a metric or decide whether the change helped after launch. | [`evaluate-design-outcomes`](docs/skills.md#evaluate-design-outcomes)<br>**Codex only** |
+| Keep reusable decisions, sources, and exceptions easy to find. | [`maintain-design-knowledge`](docs/skills.md#maintain-design-knowledge)<br>Both clients |
+
+See [how to invoke a skill](docs/skills.md#invoke-a-skill) or compare typical results in [Codex](packages/codex/docs/skills.md) and [Claude Code](packages/claude/docs/skills.md).
 
 ## Install
 
 [![Codex: app and CLI](https://img.shields.io/badge/Codex-app%20%2B%20CLI-ff6846)](packages/codex/docs/codex.md) [![Claude Code](https://img.shields.io/badge/Claude-Code-f4f0e6)](packages/claude/docs/claude-code.md)
 
-Choose your client and one installation route per project. Codex includes 21 skills and Claude Code includes 17. The plugin and project-local copies include the same skills for your client.
+Pick one route per client. Plugins and project-local copies include the same skills for that client. If both clients share a project, prefer native plugins to avoid conflicts in the shared lock file.
 
-If DAS is already installed, follow [update and removal](docs/update.md) before changing its source or version. If both clients use the project, prefer the native plugins. Copied skills share lock entries by name.
+Already installed DAS? Check [how to replace or restore it](docs/update.md) first.
 
 ### Codex plugin
 
-In your terminal:
+Run in your terminal.
 
 ```sh
 codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.0 &&
@@ -36,11 +96,11 @@ codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
 
-Open a new Codex session in your project. Select **Design Agent Skills: Design Router**, or invoke `$design-agent-skills:design-router`. The [Codex guide](packages/codex/docs/codex.md) covers the app and CLI workflows.
+Open a new Codex session in your project. Select **Design Agent Skills: Design Router** or type `$design-agent-skills:design-router`. See [Codex app and CLI](packages/codex/docs/codex.md).
 
 ### Claude Code plugin
 
-From your project, run:
+Run from your project directory.
 
 ```sh
 claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.0' --scope project &&
@@ -48,146 +108,75 @@ claude plugin install design-agent-skills@design-agent-skills --scope project &&
 claude plugin list
 ```
 
-Open a new Claude Code session and invoke `/design-agent-skills:design-router`. The [Claude Code guide](packages/claude/docs/claude-code.md) covers discovery and use. This scope does not include Claude Desktop or Cowork.
+Open a new Claude Code session and type `/design-agent-skills:design-router`. See [using Claude Code](packages/claude/docs/claude-code.md). This package supports Claude Code. Claude Desktop and Cowork are outside its scope.
 
 ### Project-local skills
 
-The [installation guide](INSTALL.md) has the prerequisites and exact Skills CLI commands for [Codex](INSTALL.md#codex-project-local-skills) and [Claude](INSTALL.md#claude-project-local-skills). Use the source path for your client: the destination agent flag alone does not select its instructions.
+Follow the [Codex](INSTALL.md#codex-project-local-skills) or [Claude Code](INSTALL.md#claude-project-local-skills) instructions. The source URL selects the instructions. The agent flag selects where they go. Keep the complete folders, including supporting files.
 
-Copied skills use `$design-router` in Codex or `/design-router` in Claude Code, without the plugin prefix. Keep the complete installed folders so the agent can read their supporting references and related instructions.
+In a new session, use `$design-router` in Codex or `/design-router` in Claude Code.
 
 ## Start a task
 
-Describe the result you need. If you want help choosing a skill, start with `design-router`. For example, try this review request.
+Give the agent access to the files or preview you want it to inspect. State what must stay the same and where the agent can save its work.
 
 ```text
 Review our checkout flow.
 
-Read the existing screens, product rules, and design-system guidance.
-Identify the main usability problems and recommend what to change.
-Keep pricing, eligibility, and existing payment behavior unchanged.
+Read the existing screens, product rules, and design system guidance.
+Show where customers can get stuck. Recommend what to change.
+Keep pricing, eligibility, and payment behavior unchanged.
 
-Show me material design choices before preparing a selected direction
-for implementation. Save the findings and handoff in design/checkout/.
-Do not edit product code.
+Save the findings in design/checkout/. Ask me to choose a direction
+before you prepare a handoff there. Leave product code untouched.
 ```
 
-Replace the flow, constraints, and destination with your task. Provide the result you need, relevant product facts, existing decisions, and access to files or previews. State where the agent may work and save its output.
+For a review, you can stop at the findings. If you need a prototype or a handoff, ask for that result. See [task examples for Codex](packages/codex/docs/getting-started.md) and [invocation in Claude Code](packages/claude/docs/claude-code.md).
 
-A request can end with an audit and recommendations, a comparison of directions, a prototype, or an implementation handoff. Specify the outcome you need. The [Codex task guide](packages/codex/docs/getting-started.md) has brief templates and examples; the [Claude Code guide](packages/claude/docs/claude-code.md) shows its invocation format.
-
-If the team is still choosing a priority, try `shape-design-strategy` in either client.
+**Still deciding what to fund?** Try `shape-design-strategy` in either client.
 
 > We can fund one change to customer support. Some customers wait too long for a callback. Others miss the call while they’re at work. Should we call sooner or let people choose a time? What would change your recommendation?
 
-Check the assumption behind the recommendation. Before funding faster callbacks, check how often people can answer an unexpected call.
+Look for a specific check. If the recommendation depends on people being free to answer, how often do they pick up an unexpected call?
 
 ## How the work flows
 
-| Stage | The agent's work | What carries forward |
-| --- | --- | --- |
-| Understand | Recover product facts, design-system rules, assumptions, and gaps | A grounded task and its sources |
-| Diagnose | Review behavior, content, layout, states, and accessibility; check reuse | Findings and options worth pursuing |
-| Create | Develop distinct directions, make them tangible, and recommend one | Alternatives with benefits and costs |
-| Decide | Ask for the consequential choice and record its exact scope | The person's decision and unresolved questions |
-| Deliver and verify | Prepare requirements, hand off to implementation, and check the built result | Matches, differences, and useful design knowledge |
+Start wherever the design question arises. A routine fix covered by an approved rule can go straight to a focused handoff.
 
-Work follows the task. A review may end with findings and recommendations. A new flow may need alternatives, a human choice, a design contract, and an implementation check. A correction already determined by an approved rule can go directly to a focused handoff. Design-system changes use the same care at the scope of a token, component, pattern, or migration.
+| Stage | What you can take into the next conversation |
+| --- | --- |
+| Understand | The priority, the people affected, and the facts and assumptions behind it |
+| Review | Evidence of a problem and what the existing system can already do |
+| Explore | Distinct options, their consequences, and a recommendation you can challenge |
+| Decide | The exact choice, who approved it, and what remains open |
+| Deliver | Requirements, checks against the build, and evidence of what changed for people |
 
 ### Where your decisions fit
 
-The agent can research, audit, create, compare, and recommend within the scope you gave it. It asks for a decision when the remaining choice could change the product or design in a meaningful way, such as changing a task flow, recovery behavior, or visual identity.
+**Observed → Proposed → Approved → Implemented → Verified**
 
-Approval applies to the choice and scope you actually approved. Choosing a layout does not approve a new pricing rule. A prototype does not become the design system because someone built it. DAS distinguishes observed, proposed, approved, implemented, and verified work so the handoff can identify which requirements apply to implementation.
+Seeing behavior in code tells you what exists. A recommendation or prototype shows what could change. Approval covers exactly what you agreed to. Choosing a layout leaves pricing rules untouched.
 
-Human decisions are part of both client workflows. Before implementation, confirm the approved revision and any remaining product questions. Keep the handoff and its governing source files together when continuing in another chat.
+Before engineering starts, confirm the revision and what the team can implement. Carry unresolved questions and source files into the next chat. Check that the next person or agent can open them.
 
-Read the workflow guide for [Codex](packages/codex/docs/how-das-works.md) or [Claude](packages/claude/docs/how-das-works.md) for decision boundaries, design-system work, and the handoff to coding agents.
-
-## Choose a skill
-
-[![Skills: 17 shared and 4 more in Codex](https://img.shields.io/badge/skills-17%20shared%20%2B%204%20in%20Codex-62d9ff)](docs/skills.md)
-
-Use `design-router` when the task crosses several areas or you are unsure where to start. Invoke a specialist directly when the work is clear. Both clients include the 17 skills below. The [skill catalog](docs/skills.md) links to each client’s instructions.
-
-### Understand the task
-
-| Skill | Use it to |
-| --- | --- |
-| `design-router` | Choose and continue the right design workflow |
-| `frame-design-task` | Clarify the goal, scope, constraints, and decisions |
-| `shape-design-strategy` | Choose which problem to address first |
-| `reconstruct-design-context` | Recover product facts and unresolved questions from existing sources |
-
-### Review what exists
-
-| Skill | Use it to |
-| --- | --- |
-| `audit-design-surface` | Review usability, content, composition, states, and accessibility |
-| `audit-design-system` | Assess system coverage, consistency, and the work it needs |
-| `assess-design-reuse` | Compare existing components and patterns with custom work |
-
-### Create and explore
-
-| Skill | Use it to |
-| --- | --- |
-| `explore-design-directions` | Compare distinct solutions and recommend a direction |
-| `develop-visual-direction` | Develop composition, typography, imagery, color, and motion |
-| `prototype-design-directions` | Make a choice tangible through a prototype, mock, or wireframe |
-
-### Carry decisions forward
-
-| Skill | Use it to |
-| --- | --- |
-| `record-design-decision` | Preserve the person's explicit choice and its scope |
-| `evolve-design-system` | Prepare a focused change to tokens, components, patterns, or documentation |
-| `publish-design-system-canon` | Publish an exact approved system revision to its designated destination |
-
-### Deliver and check
-
-| Skill | Use it to |
-| --- | --- |
-| `write-design-contract` | Carry the applicable requirements and approved design into a contract and coding handoff |
-| `validate-design-contract` | Find gaps and contradictions before implementation |
-| `verify-design-implementation` | Compare the built interface with approved requirements |
-| `maintain-design-knowledge` | Keep useful decisions and patterns findable and current |
-
-### Additional skills in Codex
-
-| Skill | Use it to |
-| --- | --- |
-| `investigate-user-needs` | Separate what people did from what the team inferred |
-| `design-service-journeys` | Follow a task across people, channels, and teams |
-| `facilitate-design-decisions` | Lead a review when stakeholders disagree |
-| `evaluate-design-outcomes` | Check who benefited after launch and who took on extra work |
-
-Use only the skills your task needs. See typical results in the [Codex catalog](packages/codex/docs/skills.md) or [Claude Code catalog](packages/claude/docs/skills.md).
+For a change to a token, component, pattern, or migration, distinguish a local exception from a system rule. See the workflow guides for [Codex](packages/codex/docs/how-das-works.md) and [Claude Code](packages/claude/docs/how-das-works.md).
 
 ## Scope and limitations
 
-DAS supports design decisions across a workflow. It has no universal visual style and does not guarantee a beautiful interface or the right product strategy. Product judgment, research, and testing with users remain necessary.
-
-The skills can create prototypes and implementation specifications. Production UI and engineering architecture belong to implementation work. A completed specification does not establish that the interface was built, deployed, or successful with users.
-
-Model behavior varies with the available context, tools, and settings. Review handoffs against your product rules. Claude outputs have omitted required behavior and confused review readiness with approval; compare contracts with their governing sources, especially exact content, permissions, failure and recovery paths, and acceptance checks. The complete contract and implementation-handoff workflow has limited behavioral verification on Claude.
-
-Your agent environment supplies model access and tools. Some tasks need a browser, design files, or an image tool; DAS does not bundle those services or an application runtime. The client guides describe the documented setup and support limits.
+- **Design quality.** DAS works with your visual language. You still need product judgment, research, and tests with users.
+- **Implementation.** DAS can produce prototypes and specifications. Your engineering tools handle production code and architecture. Check the running interface and the outcome after launch separately.
+- **Claude Code handoffs.** Some replies have omitted required behavior or treated readiness for review as approval. Check exact copy, permissions, failure and recovery paths, and acceptance criteria against your sources. Evidence for the full handoff workflow in Claude Code remains limited.
+- **Tools.** Results depend on context, settings, and available tools. Your environment supplies model access and any browser, design files, image tools, or runtime the task needs.
 
 ## Documentation
 
-| You want to | Read |
+| I need to | Open |
 | --- | --- |
-| Install DAS | [Installation](INSTALL.md), [Codex guide](packages/codex/docs/codex.md), [Claude Code guide](packages/claude/docs/claude-code.md) |
-| Give the agent a useful task | [Codex task guide](packages/codex/docs/getting-started.md), [Claude Code first task](packages/claude/docs/claude-code.md) |
-| See a brief, design choice, and developer handoff | [Worked example](packages/codex/docs/worked-example.md) |
-| Understand the workflow and your decisions | [Codex workflow](packages/codex/docs/how-das-works.md), [Claude workflow](packages/claude/docs/how-das-works.md) |
-| Find a specialist and its expected output | [Skill catalog](docs/skills.md), [Codex results](packages/codex/docs/skills.md), [Claude results](packages/claude/docs/skills.md) |
-| Update, remove, or restore an installation | [Update and removal](docs/update.md) |
-| Check client support and limitations | [Codex support](packages/codex/docs/advanced-installation.md#support-and-evidence), [Claude support](packages/claude/SUPPORT.md) |
-| Report a problem or request a capability | [Support](SUPPORT.md) |
-| Report a suspected vulnerability privately | [Security reporting](SECURITY.md) |
-| Propose a package or instruction change | [Contributing](CONTRIBUTING.md) |
-| Review release changes | [Changelog](CHANGELOG.md) |
+| Set up or change an installation | [Install](INSTALL.md) · [Update or roll back](docs/update.md) · [Changelog](CHANGELOG.md) |
+| Choose a skill and try it | [Examples](docs/skills.md) · [Codex](packages/codex/docs/getting-started.md) · [Claude Code](packages/claude/docs/claude-code.md) |
+| Follow a decision into engineering | [Worked example](packages/codex/docs/worked-example.md) · [Codex workflow](packages/codex/docs/how-das-works.md) · [Claude Code workflow](packages/claude/docs/how-das-works.md) |
+| Check client support | [Codex](packages/codex/docs/advanced-installation.md#support-and-evidence) · [Claude Code](packages/claude/SUPPORT.md) |
+| Get help or propose a change | [Support](SUPPORT.md) · [Private security reports](SECURITY.md) · [Contributing](CONTRIBUTING.md) |
 
 ## Repository layout
 
@@ -203,7 +192,7 @@ tests/                     Common repository maintenance checks
 .github/                   Contribution forms and automated checks
 ```
 
-Each client package contains editable skill entrypoints, supporting references, and generated complete closures for project-local installation. Keep each client's instructions and resources together. `VERSION` and `MANIFEST.json` identify and check this repository; each package has its own source and integrity records. [Contributing](CONTRIBUTING.md) explains the maintenance commands.
+Each package contains the original instructions, shared references, and complete skill folders for project-local installation. Keep each client’s files together. `VERSION` and `MANIFEST.json` describe the repository. Each package also has its own source and integrity records. See [contributing](CONTRIBUTING.md) for maintenance commands.
 
 ## License
 

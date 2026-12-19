@@ -1,12 +1,22 @@
 # Changelog
 
+[Overview](README.md) · [Install](INSTALL.md) · [Update or roll back](docs/update.md)
+
 ## 0.2.0
 
-Codex and Claude Code now share 17 skills. Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.
+**21 skills in Codex · 17 in Claude Code**
 
-Codex also adds four skills. Use `investigate-user-needs` to interpret research, `design-service-journeys` to trace a service across teams, `facilitate-design-decisions` to lead a review, and `evaluate-design-outcomes` to check the result after launch. Codex includes 21 skills in total.
+Both clients keep the 16 skills from 0.1.9. Select a new skill to see a sample request and the instructions for your client.
 
-Keep your existing project files. Replace the installed package as a whole so each skill gets the matching references. See the [installation guide](INSTALL.md).
+| New skill | Available in |
+| --- | --- |
+| [`shape-design-strategy`](docs/skills.md#shape-design-strategy)<br>Choose the problem to fund and see who would wait. | Both clients |
+| [`investigate-user-needs`](docs/skills.md#investigate-user-needs)<br>Plan a study or test an interpretation of your notes. | Codex only |
+| [`design-service-journeys`](docs/skills.md#design-service-journeys)<br>Trace a handoff and plan for failure. | Codex only |
+| [`facilitate-design-decisions`](docs/skills.md#facilitate-design-decisions)<br>Lead a review when stakeholders disagree. | Codex only |
+| [`evaluate-design-outcomes`](docs/skills.md#evaluate-design-outcomes)<br>Choose success measures and assess the rollout. | Codex only |
+
+Keep your project files. [Replace the full package](docs/update.md#moving-between-019-and-020) so each skill gets its matching references. The [0.2.0 release](https://github.com/vdigitaldesign/design-agent-skills/releases/tag/v0.2.0) includes a ZIP and checksum for each client.
 
 ## 0.1.9
 
