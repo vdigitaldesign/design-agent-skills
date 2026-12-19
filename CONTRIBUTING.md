@@ -1,11 +1,52 @@
-# Contributing
+# Contributing to Design Agent Skills
 
-Report a concrete problem or propose a focused change with its expected outcome. Identify the client, version, installation route and relevant files. Preserve unrelated work and keep customer data and credentials out of shared examples.
+[Overview](README.md) · [Support](SUPPORT.md) · [Security reporting](SECURITY.md)
 
-The root marketplace files select `packages/codex` and `packages/claude`. Each client package owns its complete source-preserving skills and integrity checks. Keep those packages intact; edit their owning source files and run the package's maintenance commands rather than editing generated copies independently. A pinned source change needs a distinct source identity and appropriate evidence.
+Start with a concrete task and the result someone needs. Identify the client, DAS version, installation route, and files involved. Preserve unrelated work.
 
-Run `python3 scripts/manage.py sync` after authorized metadata/copy changes, then `python3 scripts/manage.py check` and `python3 -m unittest discover -s tests -v`. Build optional client archives outside this checkout with `python3 scripts/manage.py build --output-dir /absolute/new/output`.
+## Find the source
 
-Use clear US English and the available UX Writing and Humanizer capabilities for public prose. Preserve facts, commands, conditions and useful limitations. Private development stages, evaluator grades, logs, machine paths and private links do not belong in user documentation or metadata. These writing capabilities are contributor tools, not installed skill dependencies.
+| Change | Where to edit |
+| --- | --- |
+| Shared user guides | [README](README.md), [installation](INSTALL.md), [skill examples](docs/skills.md), or [updates](docs/update.md) |
+| Codex instructions or package docs | [Codex sources and checks](packages/codex/CONTRIBUTING.md) |
+| Claude Code instructions or package docs | [Claude Code sources and checks](packages/claude/CONTRIBUTING.md) |
 
-Package integrity and offline maintenance tests do not establish model behavior. Keep original output unchanged when reporting a behavioral problem.
+The root marketplace files select `packages/codex` and `packages/claude`. Each package owns its instructions and integrity checks. Edit the source and regenerate any supporting copies together. Changing pinned instructions requires a new source identity and evidence for the affected behavior.
+
+## Write for the reader
+
+Use clear US English. Use UX Writing and Humanizer when available. These are contributor tools. Installed skills work without them.
+
+Keep commands, conditions, facts, and known limitations accurate. Help readers find a skill by the task it solves. Link to its example and identify which clients include it.
+
+Keep credentials, customer material, private links, local paths, internal development stages, evaluation grades, and raw logs out of public copy and metadata.
+
+## Check your changes
+
+Use Python 3.9 or later from the repository root. After authorized documentation or metadata changes, refresh the generated files.
+
+```sh
+python3 scripts/manage.py sync
+```
+
+Run the repository checks and offline tests.
+
+```sh
+python3 scripts/manage.py check
+python3 -m unittest discover -s tests -v
+```
+
+For changes to the README, inspect the rendered page at narrow and desktop widths. Follow the links a reader would use. Check artwork, client labels, tables, and commands.
+
+## Build optional archives
+
+Choose a new directory outside this checkout. Replace the example path with your destination.
+
+```sh
+python3 scripts/manage.py build --output-dir /absolute/new/output
+```
+
+## Describe the result
+
+In the [pull request](.github/PULL_REQUEST_TEMPLATE.md), explain the user-visible change, what you checked, and what remains untested. Offline package checks establish file integrity. To report model behavior, preserve the original output and distinguish it from any later corrections.
