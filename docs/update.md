@@ -2,6 +2,14 @@
 
 Record the installed source, version and scope before changing it. Preserve local edits, unrelated plugins, and same-named copies shared with another agent.
 
+## Moving between 0.1.9 and 0.2.0
+
+Version 0.2.0 keeps all 16 earlier skill names. Both clients add `shape-design-strategy`. Codex also adds `investigate-user-needs`, `design-service-journeys`, `facilitate-design-decisions`, and `evaluate-design-outcomes`.
+
+Remove the installed version before switching. Replace the entire set, including the supporting files inside each skill. Your design documents need no conversion.
+
+For rollback, use the [0.1.9 installation commands](https://github.com/vdigitaldesign/design-agent-skills/blob/v0.1.9/INSTALL.md). Check for 16 skills again. With project-local copies, check that the added names are gone from skill folders and the lock file.
+
 ## Native plugins
 
 For Codex, inspect `codex plugin list` and `codex plugin marketplace list`. Remove the identified DAS plugin and its marketplace, then register the release tag from the [installation guide](../INSTALL.md):

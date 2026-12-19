@@ -1,0 +1,8 @@
+{
+  "client": "claude",
+  "id": "claude-0.2.0",
+  "schema": "das-client-target-v1",
+  "selectedSourceMapSHA256": "1d21b0c0aa086f0ddece60443b8dac18b7b534b916b0f9bd5478f4d317bd935e",
+  "sourceDigest": "c139b25c6d83f8e85a8773c8066e2018da2e99f1583621abf2ca3eea39b5039f",
+  "sourceMapAlgorithm": "SHA-256 of UTF-8 json.dumps(files, sort_keys=True, separators=(',', ':'))"
+}

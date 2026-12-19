@@ -7,7 +7,7 @@
 | Native plugin | `/design-agent-skills:design-router` | `/design-agent-skills:audit-design-surface` |
 | Project-local copied skills | `/design-router` | `/audit-design-surface` |
 
-Start with the router when the task spans several operations or the next useful step is unclear. Invoke a specialist directly for a clear task. The [catalog](skills.md) describes the sixteen skills.
+Start with the router when the task spans several operations or the next useful step is unclear. Invoke a specialist directly for a clear task. The [catalog](skills.md) describes the 17 skills.
 
 ## Supply the product context
 

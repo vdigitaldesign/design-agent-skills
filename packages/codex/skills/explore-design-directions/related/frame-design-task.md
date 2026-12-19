@@ -42,6 +42,8 @@ Do not stop at “need more context.” Inspect permitted sources and complete i
 
 ## Handoff
 
+For scoping alone, preserve settled priorities and flag unresolved choices. If the user also asks which problem deserves investment, use [shape-design-strategy](shape-design-strategy.md).
+
 - Route missing facts or source conflicts to [reconstruct-design-context](reconstruct-design-context.md).
 - Route existing-surface evidence to [audit-design-surface](audit-design-surface.md).
 - Route design-system uncertainty to [audit-design-system](audit-design-system.md).

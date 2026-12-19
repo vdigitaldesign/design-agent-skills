@@ -20,10 +20,12 @@ import urllib.parse
 
 SKILLS = (
     "assess-design-reuse", "audit-design-surface", "audit-design-system",
-    "design-router", "develop-visual-direction", "evolve-design-system",
-    "explore-design-directions", "frame-design-task", "maintain-design-knowledge",
+    "design-router", "design-service-journeys", "develop-visual-direction",
+    "evaluate-design-outcomes", "evolve-design-system",
+    "explore-design-directions", "facilitate-design-decisions", "frame-design-task",
+    "investigate-user-needs", "maintain-design-knowledge",
     "prototype-design-directions", "publish-design-system-canon",
-    "reconstruct-design-context", "record-design-decision",
+    "reconstruct-design-context", "record-design-decision", "shape-design-strategy",
     "validate-design-contract", "verify-design-implementation", "write-design-contract",
 )
 
@@ -51,13 +53,13 @@ STABLE_EXTRA_FILES = ("docs/release-notes.md", "docs/worked-example.md", "assets
 
 LINK = re.compile(r'\]\(([^\s)]+)(?:\s+"[^"\n]*")?\)')
 
-CODEX_RELEASE_TARGET_ID = "codex-0.1.9"
+CODEX_RELEASE_TARGET_ID = "codex-0.2.0"
 
 CODEX_RELEASE_TARGET_RECORD = {'client': 'codex',
- 'id': 'codex-0.1.9',
+ 'id': 'codex-0.2.0',
  'schema': 'das-client-target-v1',
- 'selectedSourceMapSHA256': 'ec6557d6bf22b7b42341a43b43825780f8528a0e9a44f6cb6ec7bc6e29b8c197',
- 'sourceDigest': 'b9b0ba879ea33ff215985c910e6d4e435e4dbb543e2f7553cc35378995d2ab73',
+ 'selectedSourceMapSHA256': '07b3691c46f7e75d336cc833e38b0698b1148151a17b84c46e70f65f2decd872',
+ 'sourceDigest': '7f2ac8c66ad7c17343f81478c355748067024c8102797e401f5959ed895942a1',
  'sourceMapAlgorithm': 'sorted path + NUL + sourceSHA256 + LF'}
 
 CODEX_TARGETS = {CODEX_RELEASE_TARGET_ID: CODEX_RELEASE_TARGET_RECORD}
@@ -288,8 +290,8 @@ def check(root, source_root=None, checkout=False):
         mapping = path_mapping(entry)
         source_records = manifest["sources"]
         sources = {record["sourcePath"]: record for record in source_records}
-        if len(source_records) != 28 or set(sources) != set(SOURCES):
-            raise ValueError("Expected exact 28-source closure")
+        if len(source_records) != len(SOURCES) or set(sources) != set(SOURCES):
+            raise ValueError(f"Expected exactly {len(SOURCES)} instruction sources")
         layout = set(mapping.values()) | {"verify.py", "VERSION"}
         if "LICENSE" in expected:
             layout.add("LICENSE")
@@ -319,15 +321,15 @@ def check(root, source_root=None, checkout=False):
         links, anchors = check_links(root, actual)
         return {"status": "pass", "kind": kind, "version": manifest["version"],
                 "entrypoint": entry, "sourceDigest": manifest["sourceDigest"],
-                "files": len(actual), "sources": 28, "localLinks": links,
-                "anchors": anchors, "inverseReproductions": 28,
+                "files": len(actual), "sources": len(SOURCES), "localLinks": links,
+                "anchors": anchors, "inverseReproductions": len(SOURCES),
                 "canonicalCompared": source_root is not None, "clientTarget": target}
     if (kind != "bundle" or manifest["entrypoints"] != list(SKILLS)
             or manifest["sourceFiles"] != list(SOURCES)):
         raise ValueError("Unknown bundle kind or entrypoints")
     discovered = sorted(name for name in actual if name.endswith("/SKILL.md"))
     if discovered != sorted("skills/" + entry + "/SKILL.md" for entry in SKILLS):
-        raise ValueError("Expected exactly 16 discoverable SKILL.md files")
+        raise ValueError(f"Expected exactly {len(SKILLS)} discoverable SKILL.md files")
     check_plugins(root, actual, manifest["version"], target)
     results = [check(root / "skills" / entry, source_root) for entry in SKILLS]
     if any(result["clientTarget"] != target for result in results):
@@ -355,9 +357,9 @@ def check(root, source_root=None, checkout=False):
             raise ValueError("Shared references differ from installed skill sources")
     links, anchors = check_links(root, actual)
     return {"status": "pass", "kind": kind, "version": manifest["version"],
-            "files": len(actual), "skills": 16, "sourcesPerSkill": 28,
+            "files": len(actual), "skills": len(SKILLS), "sourcesPerSkill": len(SOURCES),
             "sourceDigest": manifest["sourceDigest"], "localLinks": links,
-            "anchors": anchors, "inverseReproductions": 448,
+            "anchors": anchors, "inverseReproductions": len(SKILLS) * len(SOURCES),
             "canonicalCompared": source_root is not None, "clientTarget": target}
 
 def main():

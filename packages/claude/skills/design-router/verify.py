@@ -15,7 +15,7 @@ SKILLS = (
     "design-router", "develop-visual-direction", "evolve-design-system",
     "explore-design-directions", "frame-design-task", "maintain-design-knowledge",
     "prototype-design-directions", "publish-design-system-canon",
-    "reconstruct-design-context", "record-design-decision",
+    "reconstruct-design-context", "record-design-decision", "shape-design-strategy",
     "validate-design-contract", "verify-design-implementation", "write-design-contract",
 )
 
@@ -32,14 +32,14 @@ SOURCES = tuple(sorted(
     + ["references/" + name + ".md" for name in REFERENCES]
 ))
 
-CLAUDE_RELEASE_TARGET_ID = "claude-0.1.9"
+CLAUDE_RELEASE_TARGET_ID = "claude-0.2.0"
 
 CLAUDE_RELEASE_TARGET_RECORD = {
     "client": "claude",
     "id": CLAUDE_RELEASE_TARGET_ID,
     "schema": "das-client-target-v1",
-    "selectedSourceMapSHA256": "c4073fb4f2bc1a85a2138b228325cd8abdfd601e27969fc491c422727b64d97b",
-    "sourceDigest": "501b68f79342abb060bb6b68cb82e99b08f948ca88009bf3ec95ebc66871fd41",
+    "selectedSourceMapSHA256": "1d21b0c0aa086f0ddece60443b8dac18b7b534b916b0f9bd5478f4d317bd935e",
+    "sourceDigest": "c139b25c6d83f8e85a8773c8066e2018da2e99f1583621abf2ca3eea39b5039f",
     "sourceMapAlgorithm": "SHA-256 of UTF-8 json.dumps(files, sort_keys=True, separators=(',', ':'))",
 }
 
@@ -96,6 +96,7 @@ CLAUDE_SOURCES = ('references/audit-exploration-templates.md',
  'skills/publish-design-system-canon/SKILL.md',
  'skills/reconstruct-design-context/SKILL.md',
  'skills/record-design-decision/SKILL.md',
+ 'skills/shape-design-strategy/SKILL.md',
  'skills/validate-design-contract/SKILL.md',
  'skills/verify-design-implementation/SKILL.md',
  'skills/write-design-contract/SKILL.md',
@@ -379,7 +380,7 @@ def check(root, source_root=None, checkout=False):
         raise ValueError("Unknown bundle kind or entrypoints")
     discovered = sorted(name for name in actual if name.endswith("/SKILL.md"))
     if discovered != sorted("skills/" + entry + "/SKILL.md" for entry in SKILLS):
-        raise ValueError("Expected exactly 16 discoverable SKILL.md files")
+        raise ValueError(f"Expected exactly {len(SKILLS)} discoverable SKILL.md files")
     check_plugins(root, actual, manifest["version"], target)
     results = [check(root / "skills" / entry, source_root) for entry in SKILLS]
     if any(result["clientTarget"] != target for result in results):
@@ -407,7 +408,7 @@ def check(root, source_root=None, checkout=False):
             raise ValueError("Shared references differ from installed skill sources")
     links, anchors = check_links(root, actual)
     return {"status": "pass", "kind": kind, "version": manifest["version"],
-            "files": len(actual), "skills": 16, "sourcesPerSkill": source_count,
+            "files": len(actual), "skills": len(SKILLS), "sourcesPerSkill": source_count,
             "sourceDigest": manifest["sourceDigest"], "localLinks": links,
             "anchors": anchors, "inverseReproductions": len(SKILLS) * source_count,
             "canonicalCompared": source_root is not None, "clientTarget": target}

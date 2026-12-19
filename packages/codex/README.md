@@ -4,7 +4,7 @@
 
 **Design work for agents. Authority for humans.**
 
-[![Version: 0.1.9](https://img.shields.io/badge/version-0.1.9-00632E)](CHANGELOG.md)
+[![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-00632E)](CHANGELOG.md)
 ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6)
 [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
 
@@ -31,13 +31,13 @@ a person's choice, and the concrete flow and checks handed to a developer.
 
 ## Supported agents
 
-Version 0.1.9 supports the documented Codex app and CLI workflows. The [Claude Code edition](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.9/packages/claude) shares this release version and has its own installation guide. See the [release notes](docs/release-notes.md) and [tested configurations](docs/advanced-installation.md#support-and-evidence).
+Version 0.2.0 supports the documented Codex app and CLI workflows. The [Claude Code edition](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/claude) shares this release version and has its own installation guide. See the [release notes](docs/release-notes.md) and [tested configurations](docs/advanced-installation.md#support-and-evidence).
 
 ## Install
 
 [![Codex: app and CLI](https://img.shields.io/badge/Codex-app%20%2B%20CLI-ff6846)](docs/codex.md)
 
-The native plugin installs all 16 skills for Codex app and CLI. You can also install project-local copies through Skills CLI. Use one route per project to avoid duplicate DAS entries.
+The native plugin installs all 21 skills for Codex app and CLI. You can also install project-local copies through Skills CLI. Use one route per project to avoid duplicate DAS entries.
 
 If DAS is already installed, follow the [replacement instructions](docs/advanced-installation.md#replace-an-earlier-installation) before changing its source or version.
 
@@ -46,7 +46,7 @@ If DAS is already installed, follow the [replacement instructions](docs/advanced
 In your terminal:
 
 ```sh
-codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.1.9 &&
+codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.0 &&
 codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
@@ -72,12 +72,20 @@ Replace the flow, constraints, and destination with your task. Give Codex access
 From the root of the project that will use DAS:
 
 ```sh
-npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.9/packages/codex --agent codex --skill '*' --copy --yes
+npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/codex --agent codex --skill '*' --copy --yes
 ```
 
-This copies the sixteen Codex skills from the pinned release into the project’s Universal skills directory. The [installation guide](INSTALL.md#install-a-fixed-release) explains version selection and replacement.
+This copies the 21 Codex skills from the pinned release into the project’s Universal skills directory. The [installation guide](INSTALL.md#install-a-fixed-release) explains version selection and replacement.
 
 Standalone copies use `$design-router` in Codex, without the plugin prefix. The [installation guide](INSTALL.md) covers prerequisites, verified archive downloads, and existing installations. The [Codex guide](docs/codex.md) explains discovery and use; [advanced installation](docs/advanced-installation.md) covers replacement, removal, and troubleshooting.
+
+## Choose a priority
+
+Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.
+
+A person who requests a callback may want help now or a guaranteed time to talk later. Before funding faster callbacks, check how often people can answer an unexpected call.
+
+With the plugin, use `$design-agent-skills:shape-design-strategy`. With project-local copies, use `$shape-design-strategy`.
 
 ## How the work flows
 
@@ -101,7 +109,7 @@ Read [how DAS works](docs/how-das-works.md) for decision boundaries, design-syst
 
 ## Choose a skill
 
-[![Skills: 16](https://img.shields.io/badge/skills-16-62d9ff)](docs/skills.md)
+[![Skills: 21](https://img.shields.io/badge/skills-21-62d9ff)](docs/skills.md)
 
 Use [`design-router`](skills/design-router/SKILL.md) when the task crosses several areas or you are unsure where to start. Invoke a specialist directly when the work is clear.
 
@@ -111,7 +119,9 @@ Use [`design-router`](skills/design-router/SKILL.md) when the task crosses sever
 | --- | --- |
 | [design-router](skills/design-router/SKILL.md) | Choose and continue the right design workflow |
 | [frame-design-task](skills/frame-design-task/SKILL.md) | Clarify the goal, scope, constraints, and decisions |
+| [shape-design-strategy](skills/shape-design-strategy/SKILL.md) | Choose which problem to address first |
 | [reconstruct-design-context](skills/reconstruct-design-context/SKILL.md) | Recover product facts and unresolved questions from existing sources |
+| [investigate-user-needs](skills/investigate-user-needs/SKILL.md) | Separate what people did from what the team inferred |
 
 ### Review what exists
 
@@ -126,6 +136,7 @@ Use [`design-router`](skills/design-router/SKILL.md) when the task crosses sever
 | Skill | Use it to |
 | --- | --- |
 | [explore-design-directions](skills/explore-design-directions/SKILL.md) | Compare distinct solutions and recommend a direction |
+| [design-service-journeys](skills/design-service-journeys/SKILL.md) | Follow a task across people, channels, and teams |
 | [develop-visual-direction](skills/develop-visual-direction/SKILL.md) | Develop composition, typography, imagery, color, and motion |
 | [prototype-design-directions](skills/prototype-design-directions/SKILL.md) | Make a choice tangible through a prototype, mock, or wireframe |
 
@@ -134,6 +145,7 @@ Use [`design-router`](skills/design-router/SKILL.md) when the task crosses sever
 | Skill | Use it to |
 | --- | --- |
 | [record-design-decision](skills/record-design-decision/SKILL.md) | Preserve the person's explicit choice and its scope |
+| [facilitate-design-decisions](skills/facilitate-design-decisions/SKILL.md) | Lead a review when stakeholders disagree |
 | [evolve-design-system](skills/evolve-design-system/SKILL.md) | Prepare a focused change to tokens, components, patterns, or documentation |
 | [publish-design-system-canon](skills/publish-design-system-canon/SKILL.md) | Publish an exact approved system revision to its designated destination |
 
@@ -144,6 +156,7 @@ Use [`design-router`](skills/design-router/SKILL.md) when the task crosses sever
 | [write-design-contract](skills/write-design-contract/SKILL.md) | Carry the applicable requirements and approved design into a contract and coding handoff |
 | [validate-design-contract](skills/validate-design-contract/SKILL.md) | Find gaps and contradictions before implementation |
 | [verify-design-implementation](skills/verify-design-implementation/SKILL.md) | Compare the built interface with approved requirements |
+| [evaluate-design-outcomes](skills/evaluate-design-outcomes/SKILL.md) | Check who benefited after launch and who took on extra work |
 | [maintain-design-knowledge](skills/maintain-design-knowledge/SKILL.md) | Keep useful decisions and patterns findable and current |
 
 The [skill catalog](docs/skills.md) adds the typical result for each capability. These are available capabilities, not a mandatory sequence or document checklist.
@@ -181,7 +194,7 @@ When you approve an exception, ask Codex to include the rule that still applies 
 ## Repository layout
 
 ```text
-skills/<name>/SKILL.md      Instructions for each of the 16 skills
+skills/<name>/SKILL.md      Instructions for each of the 21 skills
 references/                The 12 shared design references
 skills/<name>/references/   Generated copies for standalone installation
 skills/<name>/related/      Generated instructions from the other skills

@@ -5,6 +5,6 @@
   "plugins": [{
     "name": "design-agent-skills",
     "source": "./",
-    "description": "Investigate a design task, explore alternatives, and prepare a source-grounded handoff."
+    "description": "Choose a product priority, compare design options, and hand approved decisions to engineering."
   }]
 }

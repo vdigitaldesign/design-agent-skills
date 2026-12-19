@@ -26,14 +26,15 @@ Use an existing API, data, database, implementation, or operational contract as 
 | Current state | Route |
 | --- | --- |
 | Effective product canon, effective design-system canon, or an effective Design Contract already determines the exact result | Produce a light routine handoff from the controlling source. Pass it to engineering and plan [verify-design-implementation](verify-design-implementation.md). Do not create a new contract or effectivity gate. |
+| The designer asks whom to serve first, what to promise, which problem to prioritize or whether to fund a feature | Use [shape-design-strategy](shape-design-strategy.md). For advice alone, the recommendation completes the request. |
 | Scope, materiality, or authority is ambiguous, or the user explicitly asks for a brief | Use [frame-design-task](frame-design-task.md), then continue the required workflow chain. |
-| A material outcome or interaction is undecided | Reconstruct context. Audit or assess reuse as needed. Explore directions, obtain a human decision, write and validate a contract, then hand off. Frame first only when its specific trigger applies. |
+| The user wants a solution for an undecided material outcome or interaction | Reconstruct context. Audit or assess reuse as needed. Explore directions, obtain a human decision, write and validate a contract, then hand off. Frame first only when its specific trigger applies. |
 | Material context or authority may be missing | Use [reconstruct-design-context](reconstruct-design-context.md). Continue independent research and audit before you escalate an irreducible gap. |
 | The question concerns the quality or behavior of an existing interface | Use [audit-design-surface](audit-design-surface.md). |
 | The question concerns design-system health, coverage, or change posture | Use [audit-design-system](audit-design-system.md). Continue evidence-backed `consume` under effective canon. Route approved change postures to [evolve-design-system](evolve-design-system.md). |
 | The choice between existing, official, trusted, or custom solutions remains open | Use [assess-design-reuse](assess-design-reuse.md). |
 | Design knowledge useful across tasks needs retrieval, freshness review, capture, rejection/non-fit, or supersession | Use [maintain-design-knowledge](maintain-design-knowledge.md). Do not create an entry for every task. |
-| A material choice needs alternatives | Use [explore-design-directions](explore-design-directions.md). |
+| A material design choice needs alternatives for a given problem | Use [explore-design-directions](explore-design-directions.md). |
 | Visual language, composition, or polish is a material question | Use [develop-visual-direction](develop-visual-direction.md). Include tangible comparison when selection remains open. |
 | The user explicitly asks for a prototype, mockup, or design lab, or tangible interaction evidence is required | Use [prototype-design-directions](prototype-design-directions.md). |
 | A human has selected, combined, or rejected directions | Use [record-design-decision](../SKILL.md). |
@@ -53,7 +54,7 @@ Limit connected-source fields, excerpts, records, and date range. Broaden the se
 ## Required behavior
 
 - For **routine conformance**, use the exact six-field compact shape in [packet projections](../references/packet-projections.md): controlling revision, observed delta, exact correction, protected boundaries, concise acceptance/parity request, and return-to-design condition. Do not duplicate routing, finding, source, or freshness sections. Do not write a full future parity procedure before implementation evidence exists. Do not force framing, a manifest, decision brief, new contract, effectivity gate, exploration, or owner selection.
-- For **material work**, perform accessible research, audit, reuse assessment, and interaction and visual craft. Include alternatives or prototypes when useful. Give a recommendation. Use a bounded material or high-impact evidence packet. Make it proportional to reach, reversibility, uncertainty, and authority. Stop for human selection before you make the direction normative.
+- For **material work** beyond advice on priorities, perform accessible research, audit, reuse assessment, and interaction and visual craft. Include alternatives or prototypes when useful. Give a recommendation. Use a bounded material or high-impact evidence packet. Make it proportional to reach, reversibility, uncertainty, and authority. Stop for human selection before you make the direction normative.
 - For **insufficient context**, report findings, viable options, trade-offs, and the irreducible missing fact. Include a recommendation when supportable. Never return a generic refusal.
 - When the design system is missing or deficient, route to a scoped consume / extend / repair / constrain / establish / replace-migrate assessment. Continue authorized `consume` directly. Use [evolve-design-system](evolve-design-system.md) for approved change postures. Publish only exact approved canon through [publish-design-system-canon](publish-design-system-canon.md). Do not silently invent a system.
 - If the request mixes design and implementation, complete the design work in scope. Give the coding agent an effective handoff. Do not write code from this skill.
