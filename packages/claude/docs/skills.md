@@ -8,6 +8,7 @@ Start with `design-router` when you want the agent to work through the task. Cho
 | --- | --- | --- |
 | [`design-router`](../skills/design-router/SKILL.md) | Choose and continue the right workflow | The requested design result, or a concrete decision needed to continue |
 | [`frame-design-task`](../skills/frame-design-task/SKILL.md) | Clarify the goal, scope, constraints, and decisions | A focused task frame |
+| [`shape-design-strategy`](../skills/shape-design-strategy/SKILL.md) | Choose which problem to address first | A priority, its costs, and evidence that would change the choice |
 | [`reconstruct-design-context`](../skills/reconstruct-design-context/SKILL.md) | Recover product facts from existing sources | A design read with facts and open questions |
 
 ## Review what exists

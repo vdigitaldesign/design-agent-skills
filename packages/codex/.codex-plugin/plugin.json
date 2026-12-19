@@ -3,7 +3,7 @@
     "name": "Volodymyr Onishchenko",
     "url": "https://github.com/vdigitaldesign"
   },
-  "description": "Design skills for AI agents to understand products, explore design options, and prepare clear implementation handoffs.",
+  "description": "Plan research, compare design options, prepare handoffs, and check what changed for users after launch.",
   "homepage": "https://github.com/vdigitaldesign/design-agent-skills",
   "interface": {
     "brandColor": "#00632E",
@@ -24,7 +24,7 @@
     "developerName": "Volodymyr Onishchenko",
     "displayName": "Design Agent Skills",
     "logo": "./assets/plugin-icon.svg",
-    "longDescription": "DAS helps agents investigate a design problem, develop alternatives, and carry approved choices into an implementation handoff. Choose Codex or Claude Code in the repository installation guide.",
+    "longDescription": "Choose a product priority, trace a service across teams, or plan a design review. DAS helps you compare options, hand approved decisions to engineering, and evaluate results after launch.",
     "shortDescription": "Design work for agents",
     "supportURL": "https://github.com/vdigitaldesign/design-agent-skills/issues",
     "websiteURL": "https://github.com/vdigitaldesign/design-agent-skills"
@@ -35,11 +35,14 @@
     "product-design",
     "design-systems",
     "design-review",
-    "design-handoff"
+    "design-handoff",
+    "design-strategy",
+    "user-research",
+    "service-design"
   ],
   "license": "MIT",
   "name": "design-agent-skills",
   "repository": "https://github.com/vdigitaldesign/design-agent-skills",
   "skills": "./skills/",
-  "version": "0.1.9"
+  "version": "0.2.0"
 }

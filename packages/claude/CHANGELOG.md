@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0
+
+Claude Code now includes 17 skills. Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.
+
+A person who requests a callback may want help now or a guaranteed time to talk later. Before funding faster callbacks, check how often people can answer an unexpected call.
+
+Keep your existing project files. Replace the installed package as a whole so each skill gets the matching references. See the [installation guide](INSTALL.md).
+
 ## 0.1.9
 
 The Claude Code package shares the new version number. Its skill instructions are unchanged.

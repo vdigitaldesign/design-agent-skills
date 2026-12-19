@@ -1,5 +1,5 @@
 {
-  "clientTarget": "codex-0.1.9",
+  "clientTarget": "codex-0.2.0",
   "entrypoint": "develop-visual-direction",
   "files": [
     {
@@ -15,12 +15,12 @@
     {
       "bytes": 331,
       "path": "TARGET.json",
-      "sha256": "442b5eab60f118744c90225e21e63e25489c538ee6d9dee3b3d32db559591cc5"
+      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "e358d84552808a5c0bd6679d690c283b938ebe15c2bd843c898681d093213107"
+      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
     },
     {
       "bytes": 5913,
@@ -98,9 +98,19 @@
       "sha256": "c911c6bbba12333e81d2b1335214418441799a56bb08dc99315b9686c8bd860b"
     },
     {
-      "bytes": 8978,
+      "bytes": 10392,
       "path": "related/design-router.md",
-      "sha256": "b8ec42ab7b3f5160f1d19fa79014872d857b8f0f70c5f1fef0d13fb4aeef9e04"
+      "sha256": "1931d0b28181e76c4eab0d1d46bd0886896d3e39e3aaca24041931a40df62feb"
+    },
+    {
+      "bytes": 5645,
+      "path": "related/design-service-journeys.md",
+      "sha256": "ebcda3e7a0612437cb1633e3d231fef266329709cef62d785eae6f217f72c799"
+    },
+    {
+      "bytes": 4575,
+      "path": "related/evaluate-design-outcomes.md",
+      "sha256": "690bc6b2087b24e550b035d598c6e35a052f59f41587ee97d6a9372b9213ed06"
     },
     {
       "bytes": 5390,
@@ -113,9 +123,19 @@
       "sha256": "cce9198864218a0b2e8ff55752ff479ec1fb9e7ee391e363ec49cea3b8412236"
     },
     {
-      "bytes": 4869,
+      "bytes": 5970,
+      "path": "related/facilitate-design-decisions.md",
+      "sha256": "58a49b32580bffb64d7d51bb0463df8746ccce2fa469d6cfbe36f92e9f621218"
+    },
+    {
+      "bytes": 5058,
       "path": "related/frame-design-task.md",
-      "sha256": "fcaff748298a794ca0f382cdd2262f1e4cbdebafdd8c4da864324b61a82e1531"
+      "sha256": "8f796abeeb0de027ddd38ca3719393d103df09bf316375a76cd9eb8a2eb9cc53"
+    },
+    {
+      "bytes": 6555,
+      "path": "related/investigate-user-needs.md",
+      "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
       "bytes": 4861,
@@ -143,6 +163,11 @@
       "sha256": "8d3e49ee5699ef235673ffe89520a3135ee16e83b0dc407b50b5cd6691135e54"
     },
     {
+      "bytes": 4775,
+      "path": "related/shape-design-strategy.md",
+      "sha256": "0ef255f13c4727e8e833aa9e1bbeb9bce5c6f3fe5a2ecabfc20ce00857d5ebda"
+    },
+    {
       "bytes": 6418,
       "path": "related/validate-design-contract.md",
       "sha256": "a51c8011e38438d1b170f12ec22942d3b5d09c6632814b0b504fb51567b469e5"
@@ -158,14 +183,14 @@
       "sha256": "742030462320b9de70b260a9186e12a4e604d3c69ca41a786bf3dd21a7f10ec8"
     },
     {
-      "bytes": 19034,
+      "bytes": 19283,
       "path": "verify.py",
-      "sha256": "1603b07b1fa36754d5339caa52be27e37314cf9fca736b00fd36022255e6333b"
+      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
     }
   ],
   "kind": "skill",
   "schema": "das-portable-v1",
-  "sourceDigest": "b9b0ba879ea33ff215985c910e6d4e435e4dbb543e2f7553cc35378995d2ab73",
+  "sourceDigest": "7f2ac8c66ad7c17343f81478c355748067024c8102797e401f5959ed895942a1",
   "sources": [
     {
       "exportPath": "references/audit-exploration-templates.md",
@@ -259,15 +284,27 @@
     },
     {
       "exportPath": "related/design-router.md",
-      "exportSHA256": "b8ec42ab7b3f5160f1d19fa79014872d857b8f0f70c5f1fef0d13fb4aeef9e04",
+      "exportSHA256": "1931d0b28181e76c4eab0d1d46bd0886896d3e39e3aaca24041931a40df62feb",
       "sourcePath": "skills/design-router/SKILL.md",
-      "sourceSHA256": "c445e40a9925010be7c08fe30d6a1f6c13651d86d92b79166b6c9c2aff2a55fd"
+      "sourceSHA256": "f763bccea504380968bba4b631091a278e1bb13a501491008edd1e1ba37a3254"
+    },
+    {
+      "exportPath": "related/design-service-journeys.md",
+      "exportSHA256": "ebcda3e7a0612437cb1633e3d231fef266329709cef62d785eae6f217f72c799",
+      "sourcePath": "skills/design-service-journeys/SKILL.md",
+      "sourceSHA256": "eeefa1fb5066b82b429a93531c1c4d0c108e617af44ec395c2b09deed811a711"
     },
     {
       "exportPath": "SKILL.md",
       "exportSHA256": "dcfbb82243ffb672028aa2ed0d8eeb937f8f10a6833bc8fad1fb1c149433dff0",
       "sourcePath": "skills/develop-visual-direction/SKILL.md",
       "sourceSHA256": "fb80c903f2ae1eff5d66db98ca1efcd70496f6544153efd341084592a5744b7e"
+    },
+    {
+      "exportPath": "related/evaluate-design-outcomes.md",
+      "exportSHA256": "690bc6b2087b24e550b035d598c6e35a052f59f41587ee97d6a9372b9213ed06",
+      "sourcePath": "skills/evaluate-design-outcomes/SKILL.md",
+      "sourceSHA256": "716680b6e302ced21117274cc1b64159314e0e034efdd3aee8f0678b2114a594"
     },
     {
       "exportPath": "related/evolve-design-system.md",
@@ -282,10 +319,22 @@
       "sourceSHA256": "9d8e5fd00830eae82a907c239f73b581228ec3daec83eea1f0d7a26342f3415b"
     },
     {
+      "exportPath": "related/facilitate-design-decisions.md",
+      "exportSHA256": "58a49b32580bffb64d7d51bb0463df8746ccce2fa469d6cfbe36f92e9f621218",
+      "sourcePath": "skills/facilitate-design-decisions/SKILL.md",
+      "sourceSHA256": "f4617abec289bfe5f15bebf49ea6baa40cee7ce949553d9865667b134981943c"
+    },
+    {
       "exportPath": "related/frame-design-task.md",
-      "exportSHA256": "fcaff748298a794ca0f382cdd2262f1e4cbdebafdd8c4da864324b61a82e1531",
+      "exportSHA256": "8f796abeeb0de027ddd38ca3719393d103df09bf316375a76cd9eb8a2eb9cc53",
       "sourcePath": "skills/frame-design-task/SKILL.md",
-      "sourceSHA256": "d5006f5fedcd42b9f29fd92e1a8ea8cf9a467c6043e8bf9fc940db6d32d1fb70"
+      "sourceSHA256": "6338d1e9d1e159ddd1810e67c480377a5c324e2100f99bb1181c8a3c405d4f2a"
+    },
+    {
+      "exportPath": "related/investigate-user-needs.md",
+      "exportSHA256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef",
+      "sourcePath": "skills/investigate-user-needs/SKILL.md",
+      "sourceSHA256": "0405fa0778631b6666baa2d5d56217498a351625e3d53d920e3988df54bd5738"
     },
     {
       "exportPath": "related/maintain-design-knowledge.md",
@@ -318,6 +367,12 @@
       "sourceSHA256": "de3f2ec7f5c2f6e1ba28c982db6d3ccd817d9b4c026799b2013172130c13752f"
     },
     {
+      "exportPath": "related/shape-design-strategy.md",
+      "exportSHA256": "0ef255f13c4727e8e833aa9e1bbeb9bce5c6f3fe5a2ecabfc20ce00857d5ebda",
+      "sourcePath": "skills/shape-design-strategy/SKILL.md",
+      "sourceSHA256": "105d6e27097836fd93b20dec9d286b433156052f80665c50f63fd2c6b2a69691"
+    },
+    {
       "exportPath": "related/validate-design-contract.md",
       "exportSHA256": "a51c8011e38438d1b170f12ec22942d3b5d09c6632814b0b504fb51567b469e5",
       "sourcePath": "skills/validate-design-contract/SKILL.md",
@@ -336,5 +391,5 @@
       "sourceSHA256": "347c95b9edd2b6c091c2d9fa6ffda0880ed9d38223a4c0c4f7771823f21c83af"
     }
   ],
-  "version": "0.1.9"
+  "version": "0.2.0"
 }

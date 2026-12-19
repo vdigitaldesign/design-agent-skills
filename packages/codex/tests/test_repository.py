@@ -29,9 +29,9 @@ class RepositoryTests(unittest.TestCase):
 
     def test_source_round_trip_and_exact_entrypoints(self):
         result = MANAGE["check_repository"](self.root, strict=True)
-        self.assertEqual(result["skills"], 16)
-        self.assertEqual(result["inverseReproductions"], 448)
-        self.assertEqual(len(list(self.root.rglob("SKILL.md"))), 16)
+        self.assertEqual(result["skills"], 21)
+        self.assertEqual(result["inverseReproductions"], 21 * 33)
+        self.assertEqual(len(list(self.root.rglob("SKILL.md"))), 21)
         for entry in VERIFY["SKILLS"]:
             for reference in VERIFY["REFERENCES"]:
                 name = "references/" + reference + ".md"
@@ -102,7 +102,7 @@ class RepositoryTests(unittest.TestCase):
         with zipfile.ZipFile(one["archive"]) as archive:
             expected = {label + "/" + name for name in self.original}
             self.assertEqual(set(archive.namelist()), expected)
-            self.assertEqual(sum(name.endswith("/SKILL.md") for name in archive.namelist()), 16)
+            self.assertEqual(sum(name.endswith("/SKILL.md") for name in archive.namelist()), 21)
             self.assertFalse(any(".idea" in name or ".git/" in name for name in archive.namelist()))
             archive.extractall(self.area / "extracted")
         extracted = self.area / "extracted" / label

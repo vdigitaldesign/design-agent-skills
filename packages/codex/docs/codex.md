@@ -11,7 +11,7 @@ The plugin entries are namespaced as **Design Agent Skills: …**. Project-local
 
 ## Start with the right scope
 
-Use Design Router when the request spans several design operations or you are unsure which specialist fits. For a clear task, invoke the specialist directly. The [catalog](skills.md) describes all 16 skills.
+Use Design Router when the request spans several design operations or you are unsure which specialist fits. For a clear task, invoke the specialist directly. The [catalog](skills.md) describes all 21 skills.
 
 Attach the relevant source files or identify their locations. Explain the user task, constraints, existing decisions, and the result you need. The [brief template](getting-started.md#brief-template) is a useful starting point.
 

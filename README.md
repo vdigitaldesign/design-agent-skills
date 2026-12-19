@@ -2,11 +2,11 @@
 
 # Design Agent Skills
 
-[![Version: 0.1.9](https://img.shields.io/badge/version-0.1.9-00632E)](CHANGELOG.md) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6) [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
+[![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-00632E)](CHANGELOG.md) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6) [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
 
 [Install](#install) · [Start a task](#start-a-task) · [Skills](#choose-a-skill) · [Documentation](#documentation) · [Contribute](CONTRIBUTING.md)
 
-Design Agent Skills (DAS) helps you work through product and interface design with an AI agent. Use it to investigate a confusing screen, compare designs for a new flow, or prepare an approved design for implementation.
+Design Agent Skills (DAS) helps you work through product and interface design with an AI agent. Use it to choose a problem, compare designs for a new flow, or prepare an approved design for implementation.
 
 The agent works from your product sources, constraints, and design system. You retain authority over material product and design decisions. DAS is available for Codex and Claude Code from this repository.
 
@@ -22,16 +22,16 @@ The [worked example](packages/codex/docs/worked-example.md) follows a fictional 
 
 [![Codex: app and CLI](https://img.shields.io/badge/Codex-app%20%2B%20CLI-ff6846)](packages/codex/docs/codex.md) [![Claude Code](https://img.shields.io/badge/Claude-Code-f4f0e6)](packages/claude/docs/claude-code.md)
 
-Choose your client and one installation route per project. Both native plugins include all 16 skills. Project-local copies are also available through Skills CLI.
+Choose your client and one installation route per project. Codex includes 21 skills and Claude Code includes 17. The plugin and project-local copies include the same skills for your client.
 
-If DAS is already installed, follow [update and removal](docs/update.md) before changing its source or version. For projects used by both clients, prefer the native plugins; copied skills share source-lock records by skill name.
+If DAS is already installed, follow [update and removal](docs/update.md) before changing its source or version. If both clients use the project, prefer the native plugins. Copied skills share lock entries by name.
 
 ### Codex plugin
 
 In your terminal:
 
 ```sh
-codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.1.9 &&
+codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.0 &&
 codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
@@ -43,7 +43,7 @@ Open a new Codex session in your project. Select **Design Agent Skills: Design R
 From your project, run:
 
 ```sh
-claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.1.9' --scope project &&
+claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.0' --scope project &&
 claude plugin install design-agent-skills@design-agent-skills --scope project &&
 claude plugin list
 ```
@@ -58,7 +58,7 @@ Copied skills use `$design-router` in Codex or `/design-router` in Claude Code, 
 
 ## Start a task
 
-Invoke Design Router for your installation, then provide a request such as:
+Describe the result you need. If you want help choosing a skill, start with `design-router`. For example, try this review request.
 
 ```text
 Review our checkout flow.
@@ -75,6 +75,12 @@ Do not edit product code.
 Replace the flow, constraints, and destination with your task. Provide the result you need, relevant product facts, existing decisions, and access to files or previews. State where the agent may work and save its output.
 
 A request can end with an audit and recommendations, a comparison of directions, a prototype, or an implementation handoff. Specify the outcome you need. The [Codex task guide](packages/codex/docs/getting-started.md) has brief templates and examples; the [Claude Code guide](packages/claude/docs/claude-code.md) shows its invocation format.
+
+If the team is still choosing a priority, try `shape-design-strategy` in either client.
+
+> We can fund one change to customer support. Some customers wait too long for a callback. Others miss the call while they’re at work. Should we call sooner or let people choose a time? What would change your recommendation?
+
+Check the assumption behind the recommendation. Before funding faster callbacks, check how often people can answer an unexpected call.
 
 ## How the work flows
 
@@ -100,9 +106,9 @@ Read the workflow guide for [Codex](packages/codex/docs/how-das-works.md) or [Cl
 
 ## Choose a skill
 
-[![Skills: 16](https://img.shields.io/badge/skills-16-62d9ff)](docs/skills.md)
+[![Skills: 17 shared and 4 more in Codex](https://img.shields.io/badge/skills-17%20shared%20%2B%204%20in%20Codex-62d9ff)](docs/skills.md)
 
-Use `design-router` when the task crosses several areas or you are unsure where to start. Invoke a specialist directly when the work is clear. The [skill catalog](docs/skills.md) links to the instructions for each client.
+Use `design-router` when the task crosses several areas or you are unsure where to start. Invoke a specialist directly when the work is clear. Both clients include the 17 skills below. The [skill catalog](docs/skills.md) links to each client’s instructions.
 
 ### Understand the task
 
@@ -110,6 +116,7 @@ Use `design-router` when the task crosses several areas or you are unsure where 
 | --- | --- |
 | `design-router` | Choose and continue the right design workflow |
 | `frame-design-task` | Clarify the goal, scope, constraints, and decisions |
+| `shape-design-strategy` | Choose which problem to address first |
 | `reconstruct-design-context` | Recover product facts and unresolved questions from existing sources |
 
 ### Review what exists
@@ -145,7 +152,16 @@ Use `design-router` when the task crosses several areas or you are unsure where 
 | `verify-design-implementation` | Compare the built interface with approved requirements |
 | `maintain-design-knowledge` | Keep useful decisions and patterns findable and current |
 
-These are available capabilities, not a mandatory sequence or document checklist. The client catalogs describe the typical result for each skill: [Codex](packages/codex/docs/skills.md), [Claude](packages/claude/docs/skills.md).
+### Additional skills in Codex
+
+| Skill | Use it to |
+| --- | --- |
+| `investigate-user-needs` | Separate what people did from what the team inferred |
+| `design-service-journeys` | Follow a task across people, channels, and teams |
+| `facilitate-design-decisions` | Lead a review when stakeholders disagree |
+| `evaluate-design-outcomes` | Check who benefited after launch and who took on extra work |
+
+Use only the skills your task needs. See typical results in the [Codex catalog](packages/codex/docs/skills.md) or [Claude Code catalog](packages/claude/docs/skills.md).
 
 ## Scope and limitations
 

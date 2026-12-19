@@ -3,7 +3,7 @@
     "name": "Volodymyr Onishchenko",
     "url": "https://github.com/vdigitaldesign"
   },
-  "description": "Design skills to understand products, compare alternatives, and carry approved decisions into implementation handoffs.",
+  "description": "Choose product priorities, compare designs, and turn approved decisions into an engineering handoff.",
   "displayName": "Design Agent Skills",
   "homepage": "https://github.com/vdigitaldesign/design-agent-skills",
   "icon": "./assets/plugin-icon.svg",
@@ -11,10 +11,11 @@
     "agent-skills",
     "product-design",
     "design-systems",
-    "design-handoff"
+    "design-handoff",
+    "design-strategy"
   ],
   "license": "MIT",
   "name": "design-agent-skills",
   "repository": "https://github.com/vdigitaldesign/design-agent-skills",
-  "version": "0.1.9"
+  "version": "0.2.0"
 }

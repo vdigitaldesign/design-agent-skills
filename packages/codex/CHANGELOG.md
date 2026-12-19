@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0
+
+Codex now includes 21 skills. Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.
+
+Codex also adds four skills. Use `investigate-user-needs` to interpret research, `design-service-journeys` to trace a service across teams, `facilitate-design-decisions` to lead a review, and `evaluate-design-outcomes` to check the result after launch.
+
+Keep your existing project files. Replace the installed package as a whole so each skill gets the matching references. See the [installation guide](INSTALL.md).
+
 ## 0.1.9
 
 When you approve an exception, Codex now checks which parts of the earlier rule still apply. If the next designer cannot open your sources, the decision record should include the relevant passages. Check exact wording before forwarding the record. Codex can still paraphrase a rule.

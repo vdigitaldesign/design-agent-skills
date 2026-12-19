@@ -4,13 +4,13 @@ The [installation guide](../INSTALL.md) covers the release-tagged plugin and pro
 
 ## Support and evidence
 
-This edition is for the Codex app and CLI, through the native plugin or project-local Skills CLI copies. [Claude Code has its own package](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.1.9/packages/claude).
+This edition is for the Codex app and CLI, through the native plugin or project-local Skills CLI copies. [Claude Code has its own package](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/claude).
 
 | Configuration | Observed scope and limit |
 | --- | --- |
 | Codex on macOS | Design-contract, approval-chain, plugin, and copied-skill workflows have been observed. Other operating systems and every skill/model combination are not established by those samples. |
 | Model settings | Earlier contract and approval-chain checks used `gpt-6-astra` with `ultra` reasoning. Short resource-reading handoffs used `low`. These are observations, not a required effort setting for every task. |
-| Current package | Version 0.1.9 updates design decision records. Check quotations against the original sources. |
+| Current package | Version 0.2.0 adds five skills. Check the [catalog](skills.md) for the full list. |
 
 Earlier checks cover previous versions of the router and contract writer. Before implementation, compare the handoff with the original sources and confirm exactly what the owner approved.
 
@@ -20,7 +20,7 @@ Earlier checks cover previous versions of the router and contract writer. Before
 
 If a plugin skill is missing, check `codex plugin list`, its enabled state, and the configured marketplace source. Open a new session after installation. Use the namespaced invocation, such as `$design-agent-skills:design-router`.
 
-For copied skills, check `.agents/skills/<skill-name>/SKILL.md` in the project Codex has opened. Each complete skill folder has 33 files: its entrypoint, 15 related skill texts, 12 references, and five package files. Keep its `VERSION`, `LICENSE`, `TARGET.json`, verifier, and manifest. Copying only `SKILL.md` breaks the package's resource links.
+For copied skills, check `.agents/skills/<skill-name>/SKILL.md` in the project Codex has opened. Each complete folder contains 38 files. Look for the entry point, 20 related skills, 12 references, and five package files. Keep its `VERSION`, `LICENSE`, `TARGET.json`, verifier, and manifest. Copying only `SKILL.md` breaks the package's resource links.
 
 If a resource cannot be read, inspect the path and permissions before reinstalling. If Codex reports an authentication or unavailable-model error, resolve that client error first. Installing the same instructions again does not change account or model access.
 
@@ -36,7 +36,7 @@ Record the installed source, version, and scope before replacement. A locally bu
 4. For project-local skills, replace only the identified DAS folders and their lock entries. If another agent shares those folders or aliases, use a fresh project or plan that migration explicitly.
 5. Install from the desired release tag or verified archive. Check its identity and complete files, then start a new session and inspect the skill picker.
 
-Installed files do not change when a new DAS release is published. The plugin command in this guide pins its marketplace source to `v0.1.9`; use the replacement steps above to choose a newer release. For standalone skills, `npx skills update` is an explicit update: an installation from the default branch follows that branch, while a saved tag stays pinned to that tag. See the [Skills CLI update documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update).
+Installed files do not change when a new DAS release is published. The plugin command in this guide pins its marketplace source to `v0.2.0`; use the replacement steps above to choose a newer release. For standalone skills, `npx skills update` is an explicit update: an installation from the default branch follows that branch, while a saved tag stays pinned to that tag. See the [Skills CLI update documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-update).
 
 Package versions identify released files and documentation. The target metadata pins the instruction contents. A package update can leave those instructions unchanged; the [changelog](../CHANGELOG.md) explains what changed.
 

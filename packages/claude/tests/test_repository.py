@@ -31,10 +31,10 @@ class RepositoryTests(unittest.TestCase):
 
     def test_source_round_trip_and_exact_entrypoints(self):
         result = MANAGE["check_repository"](self.root, strict=True)
-        self.assertEqual(result["skills"], 16)
-        self.assertEqual(result["inverseReproductions"], 496 if self.claude else 448)
-        self.assertEqual(result["sourcesPerSkill"], 31 if self.claude else 28)
-        self.assertEqual(len(list(self.root.rglob("SKILL.md"))), 16)
+        self.assertEqual(result["skills"], 17)
+        self.assertEqual(result["inverseReproductions"], 17 * 32 if self.claude else 17 * 29)
+        self.assertEqual(result["sourcesPerSkill"], 32 if self.claude else 29)
+        self.assertEqual(len(list(self.root.rglob("SKILL.md"))), 17)
         for entry in VERIFY["SKILLS"]:
             skill = self.root / "skills" / entry
             records = json.loads((skill / "MANIFEST.json").read_text())["sources"]
@@ -45,7 +45,7 @@ class RepositoryTests(unittest.TestCase):
                              "skills/write-design-contract/references/source-version-reading.md"}
             self.assertEqual(sources, expected)
             inverse = {r["exportPath"]: r["sourcePath"] for r in records}
-            self.assertEqual(len(inverse), 31 if self.claude else 28)
+            self.assertEqual(len(inverse), 32 if self.claude else 29)
             for record in records:
                 if record["sourcePath"].startswith("references/"):
                     portable = (skill / record["exportPath"]).read_bytes()
@@ -113,7 +113,7 @@ class RepositoryTests(unittest.TestCase):
         with zipfile.ZipFile(one["archive"]) as archive:
             expected = {label + "/" + name for name in self.original}
             self.assertEqual(set(archive.namelist()), expected)
-            self.assertEqual(sum(name.endswith("/SKILL.md") for name in archive.namelist()), 16)
+            self.assertEqual(sum(name.endswith("/SKILL.md") for name in archive.namelist()), 17)
             self.assertFalse(any(".idea" in name or ".git/" in name for name in archive.namelist()))
             archive.extractall(self.area / "extracted")
         extracted = self.area / "extracted" / label
@@ -182,9 +182,9 @@ class RepositoryTests(unittest.TestCase):
                 self.assertEqual(record, VERIFY["CLAUDE_TARGETS"][self.target])
                 self.assertEqual(record["client"], "claude")
                 self.assertEqual(record["selectedSourceMapSHA256"],
-                                 "c4073fb4f2bc1a85a2138b228325cd8abdfd601e27969fc491c422727b64d97b")
+                                 "1d21b0c0aa086f0ddece60443b8dac18b7b534b916b0f9bd5478f4d317bd935e")
                 self.assertEqual(record["sourceDigest"],
-                                 "501b68f79342abb060bb6b68cb82e99b08f948ca88009bf3ec95ebc66871fd41")
+                                 "c139b25c6d83f8e85a8773c8066e2018da2e99f1583621abf2ca3eea39b5039f")
                 present, absent = VERIFY["CLAUDE_PLUGIN_FILES"], VERIFY["CODEX_PLUGIN_FILES"]
             else:
                 self.assertIn(self.target, VERIFY["CODEX_TARGETS"])

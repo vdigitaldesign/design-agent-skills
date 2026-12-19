@@ -8,7 +8,7 @@ Use an [issue form](https://github.com/vdigitaldesign/design-agent-skills/issues
 
 This repository contains published DAS releases. Maintainers integrate accepted contributions into the development source before generating a subsequent release, so a later export retains the change. Keep the issue or pull request linked to the release that delivers it.
 
-`TARGET.json` identifies this release's 28 instruction sources. The verifier checks their combined digest. If you change an instruction, create a new source edition and check the affected behavior again.
+`TARGET.json` identifies this release's 33 instruction sources. The verifier checks their combined digest. If you change an instruction, create a new source edition and check the affected behavior again.
 
 | Change | Source |
 | --- | --- |
