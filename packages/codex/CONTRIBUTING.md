@@ -10,13 +10,13 @@ This repository contains published DAS releases. Maintainers integrate accepted 
 
 `TARGET.json` identifies this release's 33 instruction sources. The verifier checks their combined digest. If you change an instruction, create a new source edition and check the affected behavior again.
 
-| Change | Source |
-| --- | --- |
-| A skill's instructions | `skills/<name>/SKILL.md` |
-| Shared design guidance | Root `references/<name>.md` |
-| User documentation | `README.md`, `INSTALL.md`, or `docs/` |
-| Plugin presentation | `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`, and `assets/` |
-| Package maintenance | `scripts/manage.py` and root `verify.py` |
+Paths below start in the Codex package folder. Use `packages/codex/` in a checkout or the top folder of the extracted Codex archive.
+
+- For **skill instructions**, edit `skills/<name>/SKILL.md`.
+- For **shared design guidance**, edit `references/<name>.md`.
+- For **user documentation**, edit `README.md`, `INSTALL.md`, or the files in `docs/`.
+- For **plugin presentation**, use `.codex-plugin/plugin.json`, `.agents/plugins/marketplace.json`, and `assets/`.
+- For **package maintenance**, use `scripts/manage.py` and `verify.py`.
 
 Each skill's `references/` and `related/` folders are generated supporting copies. Preserve the existing local-link layout; the package tools reconstruct the canonical instruction sources from it.
 
@@ -24,7 +24,7 @@ Each skill's `references/` and `related/` folders are generated supporting copie
 
 Explain what the user needs and how the change helps. For an instruction change, describe a task that would distinguish the proposed behavior from the current behavior. A packaging check does not measure design quality.
 
-With Python 3.9 or later, run from the repository root:
+Run these checks from the Codex package folder with Python 3.9 or later.
 
 ```sh
 python3 scripts/manage.py check

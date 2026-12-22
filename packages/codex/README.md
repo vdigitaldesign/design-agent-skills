@@ -4,7 +4,7 @@
 
 **Design work for agents. Authority for humans.**
 
-[![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-00632E)](CHANGELOG.md)
+[![Version: 0.2.1](https://img.shields.io/badge/version-0.2.1-00632E)](CHANGELOG.md)
 ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6)
 [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
 
@@ -31,7 +31,7 @@ a person's choice, and the concrete flow and checks handed to a developer.
 
 ## Supported agents
 
-Version 0.2.0 supports the documented Codex app and CLI workflows. The [Claude Code edition](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/claude) shares this release version and has its own installation guide. See the [release notes](docs/release-notes.md) and [tested configurations](docs/advanced-installation.md#support-and-evidence).
+Version 0.2.1 supports the documented Codex app and CLI workflows. The [Claude Code edition](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.1/packages/claude) shares this release version and has its own installation guide. See the [release notes](docs/release-notes.md) and [tested configurations](docs/advanced-installation.md#support-and-evidence).
 
 ## Install
 
@@ -46,7 +46,7 @@ If DAS is already installed, follow the [replacement instructions](docs/advanced
 In your terminal:
 
 ```sh
-codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.0 &&
+codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.1 &&
 codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
@@ -72,7 +72,7 @@ Replace the flow, constraints, and destination with your task. Give Codex access
 From the root of the project that will use DAS:
 
 ```sh
-npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/codex --agent codex --skill '*' --copy --yes
+npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.1/packages/codex --agent codex --skill '*' --copy --yes
 ```
 
 This copies the 21 Codex skills from the pinned release into the project’s Universal skills directory. The [installation guide](INSTALL.md#install-a-fixed-release) explains version selection and replacement.
@@ -89,13 +89,20 @@ With the plugin, use `$design-agent-skills:shape-design-strategy`. With project-
 
 ## How the work flows
 
-| Stage | The agent's work | What carries forward |
-| --- | --- | --- |
-| Understand | Recover product facts, design-system rules, assumptions, and gaps | A grounded task and its sources |
-| Diagnose | Review behavior, content, layout, states, and accessibility; check reuse | Findings and options worth pursuing |
-| Create | Develop distinct directions, make them tangible, and recommend one | Alternatives with benefits and costs |
-| Decide | Ask for the consequential choice and record its exact scope | The person's decision and unresolved questions |
-| Deliver and verify | Prepare requirements, hand off to implementation, and check the built result | Matches, differences, and useful design knowledge |
+**Understand**\
+The agent checks product facts and design system rules, then flags assumptions and gaps. You get a clear task description with its sources.
+
+**Diagnose**\
+The agent reviews behavior, content, layout, states, and accessibility. It checks what you can reuse, then reports findings and options worth pursuing.
+
+**Create**\
+The agent develops and illustrates distinct design directions, compares their benefits and costs, and recommends one.
+
+**Decide**\
+When a choice could significantly change the product or design, the agent asks you to decide. It records your choice, its exact scope, and any open questions.
+
+**Deliver and verify**\
+The agent prepares a handoff for the developer, then checks the built interface against the requirements. It records matches, differences, and lessons you can reuse.
 
 Work follows the task. A review may end with findings and recommendations. A new flow may need alternatives, a human choice, a design contract, and an implementation check. A correction already determined by an approved rule can go directly to a focused handoff. Design-system changes use the same care at the scope of a token, component, pattern, or migration.
 

@@ -2,7 +2,7 @@
 
 # Design Agent Skills
 
-[![Version: 0.2.0](https://img.shields.io/badge/version-0.2.0-00632E)](CHANGELOG.md) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6) [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
+[![Version: 0.2.1](https://img.shields.io/badge/version-0.2.1-00632E)](CHANGELOG.md) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-f4f0e6) [![License: MIT](https://img.shields.io/badge/license-MIT-c9f24a)](LICENSE)
 
 [Skills](#choose-a-skill) · [Install](#install) · [First task](#start-a-task) · [Workflow](#how-the-work-flows) · [Docs](#documentation)
 
@@ -10,9 +10,11 @@ With **Design Agent Skills (DAS)** in Codex or Claude Code, you can set prioriti
 
 <a name="additional-skills-in-codex"></a>
 
-**[New in 0.2.0](CHANGELOG.md#020)**
+**[New in 0.2.1](CHANGELOG.md#021)**
 
-Both clients now support [design strategy](docs/skills.md#shape-design-strategy). Codex also covers [user research](docs/skills.md#investigate-user-needs), [service journeys](docs/skills.md#design-service-journeys), [stakeholder reviews](docs/skills.md#facilitate-design-decisions), and [outcome metrics](docs/skills.md#evaluate-design-outcomes).
+In Codex, you can [test how people recover from a mistake](docs/skills.md#prototype-design-directions), [check what someone expects before tapping](docs/skills.md#assess-design-reuse), and [record when to reconsider a design choice](docs/skills.md#maintain-design-knowledge). In Claude Code, [check a build](docs/skills.md#verify-design-implementation) against the approved behavior and keep optional improvements separate.
+
+Both clients support [design strategy](docs/skills.md#shape-design-strategy). Codex also covers [user research](docs/skills.md#investigate-user-needs), [service journeys](docs/skills.md#design-service-journeys), [stakeholder reviews](docs/skills.md#facilitate-design-decisions), and [outcome metrics](docs/skills.md#evaluate-design-outcomes).
 
 ## Why DAS exists
 
@@ -91,7 +93,7 @@ Already installed DAS? Check [how to replace or restore it](docs/update.md) firs
 Run in your terminal.
 
 ```sh
-codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.0 &&
+codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.1 &&
 codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
@@ -103,7 +105,7 @@ Open a new Codex session in your project. Select **Design Agent Skills: Design R
 Run from your project directory.
 
 ```sh
-claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.0' --scope project &&
+claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.1' --scope project &&
 claude plugin install design-agent-skills@design-agent-skills --scope project &&
 claude plugin list
 ```

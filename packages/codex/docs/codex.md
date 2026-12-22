@@ -2,12 +2,21 @@
 
 Install the [plugin or project-local skills](../INSTALL.md), then open a new Codex session in the project where you want to work. Select a skill from the picker or name it explicitly in your request. If you are replacing an earlier release or a development package, follow [replacement and rollback](advanced-installation.md#replace-an-earlier-installation) first.
 
-| Installation | Router invocation | Specialist example |
-| --- | --- | --- |
-| Codex plugin | `$design-agent-skills:design-router` | `$design-agent-skills:audit-design-surface` |
-| Project-local copied skills | `$design-router` | `$audit-design-surface` |
+## Codex plugin
 
-The plugin entries are namespaced as **Design Agent Skills: …**. Project-local entries may carry the **Project** label. A catalog card can remain after uninstalling a plugin; check the installed state and skill picker to see what the session can use.
+Look for **Design Agent Skills: …** in the skill picker.
+
+- **Router** `$design-agent-skills:design-router`
+- **Specialist example** `$design-agent-skills:audit-design-surface`
+
+A catalog card can remain after you uninstall a plugin. Check the installed state and the skill picker to see what the session can use.
+
+## Project-local copied skills
+
+These entries may carry the **Project** label.
+
+- **Router** `$design-router`
+- **Specialist example** `$audit-design-surface`
 
 ## Start with the right scope
 

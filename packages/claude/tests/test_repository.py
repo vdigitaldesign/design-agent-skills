@@ -182,9 +182,9 @@ class RepositoryTests(unittest.TestCase):
                 self.assertEqual(record, VERIFY["CLAUDE_TARGETS"][self.target])
                 self.assertEqual(record["client"], "claude")
                 self.assertEqual(record["selectedSourceMapSHA256"],
-                                 "1d21b0c0aa086f0ddece60443b8dac18b7b534b916b0f9bd5478f4d317bd935e")
+                                 "951dbd41f6b96f6452708015ebd57d86e144329b6b2f5b06e95e8d53243a3d46")
                 self.assertEqual(record["sourceDigest"],
-                                 "c139b25c6d83f8e85a8773c8066e2018da2e99f1583621abf2ca3eea39b5039f")
+                                 "38fb49c675a558072e50bd38268c51ff1036c9deb42671f509668929175b8fe8")
                 present, absent = VERIFY["CLAUDE_PLUGIN_FILES"], VERIFY["CODEX_PLUGIN_FILES"]
             else:
                 self.assertIn(self.target, VERIFY["CODEX_TARGETS"])

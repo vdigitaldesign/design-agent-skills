@@ -17,13 +17,21 @@ The supplied product facts are:
 
 The design choice is where the supervisor reviews the selection and confirms the action. The underlying ticket rules stay fixed.
 
-| Option | What the supervisor sees | Trade-off |
-| --- | --- | --- |
-| A: one dialog | Selected tickets, assignee, warning, and action together; results replace the form | Fewest steps, but less opportunity to notice an accidental selection |
-| B: review, then confirm | A selection-review step, an assignee-confirmation step, then ticket-level results | One extra step makes the selected scope explicit before the irreversible action |
-| C: side workspace | The table remains visible beside the controls and results | Preserves spatial context, but needs the missing side-panel behavior resolved before it can advance |
+### A · One dialog
 
-The recommendation is **B**. It gives the selected tickets a deliberate review step and builds on the existing table and dialog patterns. Only the staged bulk flow and its result state need design-system work.
+The supervisor sees the selected tickets, assignee, warning, and action together. Results replace the form. This takes the fewest steps but makes it easier to miss an accidental selection.
+
+### B · Review, then confirm
+
+The supervisor reviews the selected tickets, confirms the assignee in a separate step, then sees a result for each ticket. The extra step makes the selection explicit before the supervisor confirms an action they cannot undo.
+
+### C · Side workspace
+
+The table stays visible beside the controls and results, so the supervisor can refer to it throughout the task. Before this option can advance, the team needs to resolve keyboard behavior, narrow layouts, and recovery in the side panel.
+
+### Why we recommend B
+
+The supervisor gets a separate step to review the selection. The flow builds on the existing table and dialog patterns. Only the staged bulk flow and its result state need design-system work.
 
 ## The human choice
 

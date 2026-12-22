@@ -63,6 +63,12 @@ For carried executable AC, resolve the exact artifact and evidence scope under [
 5. Classify each difference as an implementation defect, contract gap, inconclusive observation, or proposed material delta requiring owner approval.
 6. Report overall coverage, blocking discrepancies, untested states, and the smallest next action.
 
+For example, a design lead requires a failure count in the upload summary. The team can choose the wording for the trial. The log shows `Lake.jpg` failed and `Hill.jpg` succeeded. The full summary reads `1 failed`. The count is correct. The photographer might retry both files. Offer the designer the option of showing which file failed.
+
+If the lead also requires the summary to name each failed file, the same omission is an implementation defect. Ask engineering to include the failed filename. The team can try `1 failed — Lake.jpg` or equivalent wording without separate copy approval. After the fix, repeat the upload with each file failing alone. The count should stay at one and the filename should match the log.
+
+If a recording crops out the rest of the summary, the visible count still passes. When the filename is required, request the uncropped summary for that upload before judging the name.
+
 Complete normative contract parity first. When a commissioned reference comparison also exists, add the separate Reference Alignment Evidence section from the shared template. Classify intentional deviation only when its rationale and authority are recorded. A reference match cannot override a contract gap, and an intentional reference deviation cannot rewrite the controlling requirement.
 
 For motion parity, compare the requirements in the controlling effective source: user/product purpose, triggers, affected states, timing relationships, keyboard/touch/no-hover behavior, reduced- or non-motion fallback, and performance/lifecycle constraint. A Motion Choice Record may supply decision evidence and lineage but cannot supply implementation authority. Verify the effective relationship. Do not imitate reference motion or enforce a motion quota.

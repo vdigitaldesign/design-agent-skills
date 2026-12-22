@@ -1,5 +1,5 @@
 {
-  "clientTarget": "claude-0.2.0",
+  "clientTarget": "claude-0.2.1",
   "entrypoint": "record-design-decision",
   "files": [
     {
@@ -15,12 +15,12 @@
     {
       "bytes": 369,
       "path": "TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -163,9 +163,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -180,12 +180,12 @@
     {
       "bytes": 20529,
       "path": "verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     }
   ],
   "kind": "skill",
   "schema": "das-portable-v1",
-  "sourceDigest": "c139b25c6d83f8e85a8773c8066e2018da2e99f1583621abf2ca3eea39b5039f",
+  "sourceDigest": "38fb49c675a558072e50bd38268c51ff1036c9deb42671f509668929175b8fe8",
   "sources": [
     {
       "exportPath": "references/audit-exploration-templates.md",
@@ -363,9 +363,9 @@
     },
     {
       "exportPath": "related/verify-design-implementation.md",
-      "exportSHA256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd",
+      "exportSHA256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126",
       "sourcePath": "skills/verify-design-implementation/SKILL.md",
-      "sourceSHA256": "a80ef363be787bf81a8257243c17b842c58218090a6a7b65908b1e71be5b5b57"
+      "sourceSHA256": "5d446b249aa205ffde89c415cb95fd8d61c89a54d6f673b8998ff0e8b2284061"
     },
     {
       "exportPath": "related/write-design-contract.md",
@@ -380,5 +380,5 @@
       "sourceSHA256": "30d38dc72e23f8da624b80b94082746981e61bbf7ab9f67735b3f91e37fd6beb"
     }
   ],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

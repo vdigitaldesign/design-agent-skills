@@ -1,10 +1,14 @@
-# DAS 0.2.0
+# DAS 0.2.1
 
 ## What changed
 
-Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.
+Three skills now help you decide when an existing solution needs to change.
 
-Codex also adds four skills. Use `investigate-user-needs` to interpret research, `design-service-journeys` to trace a service across teams, `facilitate-design-decisions` to lead a review, and `evaluate-design-outcomes` to check the result after launch.
+- **[Prototype a direction](../skills/prototype-design-directions/SKILL.md).** To see whether travelers find the import option, give them an itinerary and an empty form. For a focused test of date correction, open an imported trip with one incorrect date. Check the saved result in both cases.
+- **[Assess reuse](../skills/assess-design-reuse/SKILL.md).** If a button can act on items outside the current view, ask which items people expect it to affect before they tap.
+- **[Keep a design lesson useful](../skills/maintain-design-knowledge/SKILL.md).** Hiding full classes could also hide the only way to join a waiting list. Record what people would lose and whether another route exists.
+
+The [catalog](skills.md) keeps each task beside its result on small screens. All 21 skill names stay the same.
 
 Keep your existing project files. Replace the installed package as a whole so each skill gets the matching references.
 
@@ -22,9 +26,9 @@ The [skill catalog](skills.md) lists the available design tasks. The [engineerin
 
 ## Install or upgrade
 
-Use the [installation guide](../INSTALL.md) for the Codex plugin or project-local skills. To replace an existing installation, use the [upgrade steps](advanced-installation.md#replace-an-earlier-installation). You can restore the [0.1.9 release](https://github.com/vdigitaldesign/design-agent-skills/releases/tag/v0.1.9).
+Use the [installation guide](../INSTALL.md) for the Codex plugin or project-local skills. To replace an existing installation, use the [upgrade steps](advanced-installation.md#replace-an-earlier-installation). You can restore the [0.2.0 release](https://github.com/vdigitaldesign/design-agent-skills/releases/tag/v0.2.0).
 
-The [Claude Code edition](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/claude) has its own installation guide and changelog.
+The [Claude Code edition](https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.1/packages/claude) has its own installation guide and changelog.
 
 ## Verification scope
 
