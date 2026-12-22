@@ -9,7 +9,7 @@ You need Claude Code with model access. The plugin route needs a client with `cl
 From your project, run:
 
 ```sh
-claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.0' --scope project &&
+claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.1' --scope project &&
 claude plugin install design-agent-skills@design-agent-skills --scope project &&
 claude plugin list
 ```
@@ -22,7 +22,7 @@ Project scope records the installation in this project's Claude settings. If DAS
 
 ### Update or remove the plugin
 
-To receive the current registered release:
+These commands refresh the registered source. If you installed from a tag, [replace the registration](docs/advanced-installation.md#replace-or-restore-an-installation) to switch versions.
 
 ```sh
 claude plugin marketplace update design-agent-skills &&
@@ -44,7 +44,7 @@ Remove the marketplace registration only when no other installation needs it. Se
 From your project, run:
 
 ```sh
-npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/claude --agent claude-code --skill '*' --copy --yes
+npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.1/packages/claude --agent claude-code --skill '*' --copy --yes
 ```
 
 This copies all 17 skills into the project's Claude skills directory. The explicit URL selects the Claude edition; `--agent claude-code` selects where to install it. Each complete skill folder includes its supporting references and integrity files.
@@ -57,10 +57,22 @@ Update copied skills from their recorded source with:
 npx --yes skills@1.7.4 update
 ```
 
-The update command can affect other installed skills. Review the installer's proposed changes and preserve local edits first. To remove only DAS from this project's Claude installation:
+The update command can affect other installed skills. Review the proposed changes and preserve local edits first. To move to a different tag, follow [the replacement steps](docs/advanced-installation.md#replace-or-restore-an-installation).
+
+Use this removal command in an isolated project where only Claude Code uses these 17 DAS copies. If another agent uses a folder or lock entry, keep it until that agent has an independent copy.
 
 ```sh
-npx --yes skills@1.7.4 remove assess-design-reuse audit-design-surface audit-design-system design-router develop-visual-direction evolve-design-system explore-design-directions frame-design-task maintain-design-knowledge prototype-design-directions publish-design-system-canon reconstruct-design-context record-design-decision validate-design-contract verify-design-implementation write-design-contract --agent claude-code --yes
+npx --yes skills@1.7.4 remove \
+  assess-design-reuse audit-design-surface \
+  audit-design-system design-router \
+  develop-visual-direction evolve-design-system \
+  explore-design-directions frame-design-task \
+  maintain-design-knowledge prototype-design-directions \
+  publish-design-system-canon reconstruct-design-context \
+  record-design-decision shape-design-strategy \
+  validate-design-contract verify-design-implementation \
+  write-design-contract \
+  --agent claude-code --yes
 ```
 
 Check the remaining skill folders and `skills-lock.json`; keep unrelated skills. Installer behavior and telemetry are described in the [Skills CLI documentation](https://github.com/vercel-labs/skills).

@@ -44,5 +44,5 @@
   "name": "design-agent-skills",
   "repository": "https://github.com/vdigitaldesign/design-agent-skills",
   "skills": "./skills/",
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

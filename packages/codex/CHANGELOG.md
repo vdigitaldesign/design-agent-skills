@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.1
+
+Three of the 21 skills have updated guidance.
+
+- [Prototype a direction](skills/prototype-design-directions/SKILL.md) from the moment that matters. If setup is unrelated to the recovery test, start from the mistake.
+- [Assess reuse](skills/assess-design-reuse/SKILL.md) by comparing the same action under different conditions. Check what the person can predict before acting.
+- [Record a design lesson](skills/maintain-design-knowledge/SKILL.md) with a reason to reconsider it when the context changes.
+
+The [skill catalog](docs/skills.md) pairs each task with its expected result on narrow screens. [Replace the complete package](docs/advanced-installation.md#replace-an-earlier-installation). Keep your project files.
+
 ## 0.2.0
 
 Codex now includes 21 skills. Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.

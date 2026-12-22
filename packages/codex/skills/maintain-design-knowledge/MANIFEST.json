@@ -1,5 +1,5 @@
 {
-  "clientTarget": "codex-0.2.0",
+  "clientTarget": "codex-0.2.1",
   "entrypoint": "maintain-design-knowledge",
   "files": [
     {
@@ -8,19 +8,19 @@
       "sha256": "a65066d8f08756ebd09fa30790f3dbd2be2470a08553300606e15d98eb96c358"
     },
     {
-      "bytes": 4852,
+      "bytes": 5689,
       "path": "SKILL.md",
-      "sha256": "ec79a242e921c3242c797eae183ae20f069b17d52cd42964e0a551127f0cbaa1"
+      "sha256": "4ea4113730a3994fa0203ea19ea993ce2c7081f37332b8d6995859659588068e"
     },
     {
       "bytes": 331,
       "path": "TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -83,9 +83,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4151,
+      "bytes": 4577,
       "path": "related/assess-design-reuse.md",
-      "sha256": "90524da59e9470cdcad175bcf646c75b5bd2b716bb4ba54b180bfe72fd17d4d0"
+      "sha256": "8db1580a443968961e3cf5a8ed70acfbce0563eb4f2ad89eb7567f880aa2ca18"
     },
     {
       "bytes": 5822,
@@ -143,9 +143,9 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 7165,
+      "bytes": 8552,
       "path": "related/prototype-design-directions.md",
-      "sha256": "5c46bc24b4148d21c59f593d251041e2d5663b8ab6841ba29fb3ec4236e90cce"
+      "sha256": "27f2b04d96b985d7eaddc603c439489965bb1728be7e188bae0c48e6d38e6c0f"
     },
     {
       "bytes": 7082,
@@ -185,12 +185,12 @@
     {
       "bytes": 19283,
       "path": "verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     }
   ],
   "kind": "skill",
   "schema": "das-portable-v1",
-  "sourceDigest": "7f2ac8c66ad7c17343f81478c355748067024c8102797e401f5959ed895942a1",
+  "sourceDigest": "d426c8cc08eaa265f02950b3fde30b9a8f46a70e7c04f7fb40351069a50bb69f",
   "sources": [
     {
       "exportPath": "references/audit-exploration-templates.md",
@@ -266,9 +266,9 @@
     },
     {
       "exportPath": "related/assess-design-reuse.md",
-      "exportSHA256": "90524da59e9470cdcad175bcf646c75b5bd2b716bb4ba54b180bfe72fd17d4d0",
+      "exportSHA256": "8db1580a443968961e3cf5a8ed70acfbce0563eb4f2ad89eb7567f880aa2ca18",
       "sourcePath": "skills/assess-design-reuse/SKILL.md",
-      "sourceSHA256": "a26608a56522f5f1e6b4e2e910292eb1a5a9fb889fa840b159946bebfe13b926"
+      "sourceSHA256": "ca28954f65e75158ea8ddfc32e96f3bd58ceb6d7ad0f0dd650bff7e1c1c1c26a"
     },
     {
       "exportPath": "related/audit-design-surface.md",
@@ -338,15 +338,15 @@
     },
     {
       "exportPath": "SKILL.md",
-      "exportSHA256": "ec79a242e921c3242c797eae183ae20f069b17d52cd42964e0a551127f0cbaa1",
+      "exportSHA256": "4ea4113730a3994fa0203ea19ea993ce2c7081f37332b8d6995859659588068e",
       "sourcePath": "skills/maintain-design-knowledge/SKILL.md",
-      "sourceSHA256": "f44c85fb39f1b676c6b7d04eb415d779af3f8d40c2057717cec372e3d0f97905"
+      "sourceSHA256": "407561261bba14456dc7c080638b8661e0b0f55b7ca1de7fa346a2c661609d88"
     },
     {
       "exportPath": "related/prototype-design-directions.md",
-      "exportSHA256": "5c46bc24b4148d21c59f593d251041e2d5663b8ab6841ba29fb3ec4236e90cce",
+      "exportSHA256": "27f2b04d96b985d7eaddc603c439489965bb1728be7e188bae0c48e6d38e6c0f",
       "sourcePath": "skills/prototype-design-directions/SKILL.md",
-      "sourceSHA256": "e869f3c177b34682f1e1b5f2ec1fe6664f920e00b6bf668ea695d288dcd4a9ea"
+      "sourceSHA256": "358a7c44538015475f96e42a3c2a48aa746e66531d6e0f856bb1213f944c68ad"
     },
     {
       "exportPath": "related/publish-design-system-canon.md",
@@ -391,5 +391,5 @@
       "sourceSHA256": "347c95b9edd2b6c091c2d9fa6ffda0880ed9d38223a4c0c4f7771823f21c83af"
     }
   ],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

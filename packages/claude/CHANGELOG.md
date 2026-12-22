@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+[Implementation reviews](skills/verify-design-implementation/SKILL.md) distinguish required fixes from design suggestions. If an upload summary must show a count, naming the failed file can be an improvement. If the team also requires the name, its absence is a defect. A cropped screenshot may leave that question open.
+
+The [command guide](docs/claude-code.md) and [catalog](docs/skills.md) are easier to read on narrow screens. All 17 skill names stay the same. [Replace the complete package](docs/advanced-installation.md#replace-or-restore-an-installation) and keep your project files.
+
 ## 0.2.0
 
 Claude Code now includes 17 skills. Use `shape-design-strategy` to decide which problem to tackle first. Ask who would have to wait and what evidence would change the recommendation.

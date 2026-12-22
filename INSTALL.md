@@ -1,4 +1,4 @@
-# Install Design Agent Skills 0.2.0
+# Install Design Agent Skills 0.2.1
 
 [Overview](README.md) · [Examples](docs/skills.md) · [Updates](docs/update.md)
 
@@ -20,19 +20,19 @@ Choose **one route per client**. Both routes include the full set for that clien
 Run in your terminal.
 
 ```sh
-codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.0 &&
+codex plugin marketplace add vdigitaldesign/design-agent-skills --ref v0.2.1 &&
 codex plugin add design-agent-skills@design-agent-skills &&
 codex plugin list
 ```
 
-Check that the list shows the enabled plugin at version `0.2.0`. Open a new project session and select **Design Agent Skills: Design Router** or type `$design-agent-skills:design-router`.
+Check that the list shows the enabled plugin at version `0.2.1`. Open a new project session and select **Design Agent Skills: Design Router** or type `$design-agent-skills:design-router`.
 
 ## Codex project-local skills
 
 Other agents may read `.agents/skills/`. Protect any existing folders with the same names before installing.
 
 ```sh
-npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/codex --agent codex --skill '*' --copy --yes
+npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.1/packages/codex --agent codex --skill '*' --copy --yes
 ```
 
 Check for 21 DAS folders in `.agents/skills/` and matching entries in `skills-lock.json`. Open a new session and type `$design-router`.
@@ -42,19 +42,19 @@ Check for 21 DAS folders in `.agents/skills/` and matching entries in `skills-lo
 Run from your project directory. These commands install the plugin for this project through the DAS marketplace. The marketplace is independent of Anthropic’s directory.
 
 ```sh
-claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.0' --scope project &&
+claude plugin marketplace add 'vdigitaldesign/design-agent-skills#v0.2.1' --scope project &&
 claude plugin install design-agent-skills@design-agent-skills --scope project &&
 claude plugin list
 ```
 
-Check that the list shows the enabled plugin at version `0.2.0` in the project scope. Open a new Claude Code session and type `/design-agent-skills:design-router`.
+Check that the list shows the enabled plugin at version `0.2.1` in the project scope. Open a new Claude Code session and type `/design-agent-skills:design-router`.
 
 ## Claude project-local skills
 
 Run from your project directory.
 
 ```sh
-npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.0/packages/claude --agent claude-code --skill '*' --copy --yes
+npx --yes skills@1.7.4 add https://github.com/vdigitaldesign/design-agent-skills/tree/v0.2.1/packages/claude --agent claude-code --skill '*' --copy --yes
 ```
 
 Check for 17 DAS folders in `.claude/skills/` and matching entries in `skills-lock.json`. Open a new Claude Code session and type `/design-router`.

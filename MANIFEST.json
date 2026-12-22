@@ -46,9 +46,9 @@
       "sha256": "4402cfe8935d5b8768b8dd80b18672699cd48b684f7b9af9901a670ac09515f0"
     },
     {
-      "bytes": 3053,
+      "bytes": 4020,
       "path": "CHANGELOG.md",
-      "sha256": "701cadc0e7eaa7d6980d7ed4103d87d4525ce8020a78b7b3c175047b3509a0ae"
+      "sha256": "88c82ae0a965f50c7219d35e217a9ff14b55ed89c2ef96d30f101985f1d23be5"
     },
     {
       "bytes": 11,
@@ -63,7 +63,7 @@
     {
       "bytes": 3950,
       "path": "INSTALL.md",
-      "sha256": "1762a33f6a0b4cffe3214b93eb89dc24001ec8666cac69573b811b26df17586f"
+      "sha256": "19e881ea83c1ff7008ce3b5a5e7866cef99292a7b56f8737e5e641a8296b2e37"
     },
     {
       "bytes": 1078,
@@ -71,9 +71,9 @@
       "sha256": "a65066d8f08756ebd09fa30790f3dbd2be2470a08553300606e15d98eb96c358"
     },
     {
-      "bytes": 13311,
+      "bytes": 13732,
       "path": "README.md",
-      "sha256": "01ccfe2a92a208115c2238affcd0a0b84bf4582cc990ad117711e073c02b2261"
+      "sha256": "b502831a5c00ed033772142227abc7639ffa8df36efd300fbc0f8fb072112038"
     },
     {
       "bytes": 761,
@@ -88,7 +88,7 @@
     {
       "bytes": 6,
       "path": "VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 43773,
@@ -111,9 +111,9 @@
       "sha256": "c4ce667ffc2f5f95860e0ceec266cc77d21297b723264c22ce6c21f6c15fcf29"
     },
     {
-      "bytes": 3755,
+      "bytes": 4642,
       "path": "docs/update.md",
-      "sha256": "5cf7c1dddc99dea0f06295e2713ef1d59bc2d8dc178f14e3d0106faee7c53bca"
+      "sha256": "2cca8544ce8b10c3ea5c289325a677c34efc66ab9c7c7f634e8c42473fe5b038"
     },
     {
       "bytes": 349,
@@ -123,7 +123,7 @@
     {
       "bytes": 653,
       "path": "packages/claude/.claude-plugin/plugin.json",
-      "sha256": "d4c24b17d3d6442eed7bfb391c9f48149aa157a2c764f1a68da2c4d85f7d2669"
+      "sha256": "0dfcb643228abf9a9bb36da2833b590b67a60a667475abda1880557ddb8b4334"
     },
     {
       "bytes": 56,
@@ -136,9 +136,9 @@
       "sha256": "ba35aebc2edd764859926716938b94992b5c31df690ac3ce273e39015059b27b"
     },
     {
-      "bytes": 2172,
+      "bytes": 2774,
       "path": "packages/claude/CHANGELOG.md",
-      "sha256": "7e35f8def44a09ca09280eb4b75a1d368d5c66dd5daea2546d2877cdd2719496"
+      "sha256": "826dd48244e50dfd7296528298b3776928324ef252746a52b47d5cf728de0b23"
     },
     {
       "bytes": 2522,
@@ -146,9 +146,9 @@
       "sha256": "f8c0c6138df3413d68d1034c9afd1539a4edf5cc9bff87984f0f50aa834e99d7"
     },
     {
-      "bytes": 3953,
+      "bytes": 4408,
       "path": "packages/claude/INSTALL.md",
-      "sha256": "6ebd82d0a8a84d6e0f6413cae63235919cc98b9a252baa30fdb56a68babcc8d1"
+      "sha256": "b71a65aa169a06cf68e944ad0376ca1d969e6864a42fcf0d624c1691d6538195"
     },
     {
       "bytes": 1078,
@@ -158,17 +158,17 @@
     {
       "bytes": 131464,
       "path": "packages/claude/MANIFEST.json",
-      "sha256": "33a907cef949bbe744ff4016f1d58fa58c702ae367a12dd76a5123e24480ea8b"
+      "sha256": "1d9f0daec9f9ba82818f9d07c94d3340b33ed21112a76eacd44424aca3226035"
     },
     {
       "bytes": 3942,
       "path": "packages/claude/README.md",
-      "sha256": "29fbefb4f1be5ea52cbe30f58e55b7de3317f7337170c359eb3c8575a3572087"
+      "sha256": "54e4790ef9c9f9e600e7487bce6f0c03d1c28b8b5400881176afa62c68caaf94"
     },
     {
       "bytes": 900,
       "path": "packages/claude/SECURITY.md",
-      "sha256": "30ae6e42112418803b24762c55d767b2111344c297e2b3a9e7e4e65bc191a88f"
+      "sha256": "e9b72aa74d0fe78a5b52228d5af63f830f8d43cf8c8d6bfa3c4a9ba7b1fb90a7"
     },
     {
       "bytes": 1334,
@@ -178,12 +178,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 43773,
@@ -203,12 +203,12 @@
     {
       "bytes": 2770,
       "path": "packages/claude/docs/advanced-installation.md",
-      "sha256": "5c2d09eb2ea7164ee0a025caa7b9ae1588e65a7c0704d4e510a1aefc0ff05c79"
+      "sha256": "f3cd87f6495bcff01885f314948537c41276ef11d9c55edc2388e4e2e6ff37c7"
     },
     {
-      "bytes": 1912,
+      "bytes": 1926,
       "path": "packages/claude/docs/claude-code.md",
-      "sha256": "b4a1e737a517cdf278641bab1858b594709e8bcb4cae0323f81460fbc87a4fd9"
+      "sha256": "a5d2dcf971a5169ee8f607e86677566802bbb45b556facd353e2ad5635fe2a29"
     },
     {
       "bytes": 4752,
@@ -216,9 +216,9 @@
       "sha256": "aacb7475039a2312c55a59f90515fee0294918f52383f22d45c15d42652b5334"
     },
     {
-      "bytes": 3848,
+      "bytes": 3904,
       "path": "packages/claude/docs/skills.md",
-      "sha256": "5478a480c0fb3771846d332c45711e7bd4b1adcfc656be67be57bb48d57b757a"
+      "sha256": "c81953ff8902e8e0a2e1f859f3dc6dd9aff5cede808cb5550093004be29ab7e9"
     },
     {
       "bytes": 5949,
@@ -303,7 +303,7 @@
     {
       "bytes": 16246,
       "path": "packages/claude/skills/assess-design-reuse/MANIFEST.json",
-      "sha256": "c7ec144f954268afad25feb1491235882a25b809ea5f913e75f3b9d077ba29ae"
+      "sha256": "2157725c4a8ae1fbe60e54e2bcf30837a3a90404081c22b31ba67ea0884fe23e"
     },
     {
       "bytes": 4172,
@@ -313,12 +313,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/assess-design-reuse/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/assess-design-reuse/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -461,9 +461,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/assess-design-reuse/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -478,7 +478,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/assess-design-reuse/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -488,7 +488,7 @@
     {
       "bytes": 16245,
       "path": "packages/claude/skills/audit-design-surface/MANIFEST.json",
-      "sha256": "55348c9af59e9e57e9d2eb108721a9db9b4f2970ed9eb6ed027c176eec172a3a"
+      "sha256": "3a6e83d4cc1d9d1aa77e5c17aef066cab0c3f914cb9168a4a1972ff247f25275"
     },
     {
       "bytes": 5828,
@@ -498,12 +498,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/audit-design-surface/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/audit-design-surface/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -646,9 +646,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/audit-design-surface/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -663,7 +663,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/audit-design-surface/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -673,7 +673,7 @@
     {
       "bytes": 16246,
       "path": "packages/claude/skills/audit-design-system/MANIFEST.json",
-      "sha256": "fa17c095ee279c22a44b8585d4e0445f5ce60b96166278c5ab6b3a6c2fe4a393"
+      "sha256": "1135fe44efd9efcb620d82fc017b16ebc50440d18746b3b14ab7f6efd299de5d"
     },
     {
       "bytes": 5784,
@@ -683,12 +683,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/audit-design-system/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/audit-design-system/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -831,9 +831,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/audit-design-system/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -848,7 +848,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/audit-design-system/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -858,7 +858,7 @@
     {
       "bytes": 16252,
       "path": "packages/claude/skills/design-router/MANIFEST.json",
-      "sha256": "867c8cda9e27f8d08397cb046aad8b972c35774fd879a64a9ede6d928edada5f"
+      "sha256": "65f667fccdada7fbd787cefc417819b41470fc226aadf7f9efd6bc0b011aa37a"
     },
     {
       "bytes": 10585,
@@ -868,12 +868,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/design-router/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/design-router/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -1016,9 +1016,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/design-router/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -1033,7 +1033,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/design-router/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -1043,7 +1043,7 @@
     {
       "bytes": 16241,
       "path": "packages/claude/skills/develop-visual-direction/MANIFEST.json",
-      "sha256": "eb4d7dce0eac5b79835ceaab78a44d96ce7d060104365f498769669213c1fe9c"
+      "sha256": "bbe46e9ab7c039782d7718973cb446cae0a37659f6baaa53ae00c92d72e298fe"
     },
     {
       "bytes": 7482,
@@ -1053,12 +1053,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/develop-visual-direction/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/develop-visual-direction/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -1201,9 +1201,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/develop-visual-direction/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -1218,7 +1218,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/develop-visual-direction/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -1228,7 +1228,7 @@
     {
       "bytes": 16245,
       "path": "packages/claude/skills/evolve-design-system/MANIFEST.json",
-      "sha256": "404e5dbb397dfd7d0603501289a60371e79346e5d017e131df404623a54d8350"
+      "sha256": "64d80cb92c6750b2b7b343128619de4cfc0099b32f6e2d8d796eeaf96178ac7e"
     },
     {
       "bytes": 5578,
@@ -1238,12 +1238,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/evolve-design-system/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/evolve-design-system/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -1386,9 +1386,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/evolve-design-system/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -1403,7 +1403,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/evolve-design-system/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -1413,7 +1413,7 @@
     {
       "bytes": 16240,
       "path": "packages/claude/skills/explore-design-directions/MANIFEST.json",
-      "sha256": "050c224c4f6509ab7c08bcdb0f21d70366a16150ee59dfbb5051b38c4ef2dec5"
+      "sha256": "bc7528c0883246acbe07e04d9f09f0893d2808dfd5433f9bc80d1dc13c6b84f6"
     },
     {
       "bytes": 6151,
@@ -1423,12 +1423,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/explore-design-directions/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/explore-design-directions/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -1571,9 +1571,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/explore-design-directions/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -1588,7 +1588,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/explore-design-directions/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -1598,7 +1598,7 @@
     {
       "bytes": 16248,
       "path": "packages/claude/skills/frame-design-task/MANIFEST.json",
-      "sha256": "8f0560b38c16f35de136b7c4c03f7272a5c9d16aead65f667e838950521da9db"
+      "sha256": "d0482dafc09bd49656f651bd14f841a89692260b1b5720c788d230e275cdcdf1"
     },
     {
       "bytes": 5091,
@@ -1608,12 +1608,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/frame-design-task/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/frame-design-task/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -1756,9 +1756,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/frame-design-task/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -1773,7 +1773,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/frame-design-task/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -1783,7 +1783,7 @@
     {
       "bytes": 16240,
       "path": "packages/claude/skills/maintain-design-knowledge/MANIFEST.json",
-      "sha256": "ec2f5d4a384b4f28bf87495e621f79ffd54125ff81fe81d12f4267f4a2d9bbeb"
+      "sha256": "fa1ebc409ff14963391eec883d9fc26fbf7df56b92588f2c49595ef237aac5dd"
     },
     {
       "bytes": 4852,
@@ -1793,12 +1793,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/maintain-design-knowledge/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/maintain-design-knowledge/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -1941,9 +1941,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7011,
+      "bytes": 7921,
       "path": "packages/claude/skills/maintain-design-knowledge/related/verify-design-implementation.md",
-      "sha256": "9935bb6131dc0ef1211be081caff8450cdef239152ae853b8d6e6af08c04599d"
+      "sha256": "bb4cbef93d190c98e5c08416998b6b8d7b48868b65dbe8141632e0ac4f77711b"
     },
     {
       "bytes": 6897,
@@ -1958,7 +1958,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/maintain-design-knowledge/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -1968,7 +1968,7 @@
     {
       "bytes": 16238,
       "path": "packages/claude/skills/prototype-design-directions/MANIFEST.json",
-      "sha256": "0382b243841fffa5145d5f767a035419fd5300d062c99ee55422bf82e5033059"
+      "sha256": "e2a22368db873afc9560b7364feaf319b776ff26455b3c967555eacfebe7ce66"
     },
     {
       "bytes": 7166,
@@ -1978,12 +1978,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/prototype-design-directions/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/prototype-design-directions/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -2126,9 +2126,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/prototype-design-directions/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -2143,7 +2143,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/prototype-design-directions/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -2153,7 +2153,7 @@
     {
       "bytes": 16238,
       "path": "packages/claude/skills/publish-design-system-canon/MANIFEST.json",
-      "sha256": "31d7c25f21a194da142e493c1fc37c80615b4abb372b9a4697d25702be6b2ccf"
+      "sha256": "8ade82397fd1e3031ddfaa556fba4b52eae29885f45b0a1180f392a35d48a2b6"
     },
     {
       "bytes": 6851,
@@ -2163,12 +2163,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/publish-design-system-canon/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/publish-design-system-canon/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -2311,9 +2311,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/publish-design-system-canon/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -2328,7 +2328,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/publish-design-system-canon/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -2338,7 +2338,7 @@
     {
       "bytes": 16239,
       "path": "packages/claude/skills/reconstruct-design-context/MANIFEST.json",
-      "sha256": "b57992fdf537a6ba2ae5d9a94ddf8174a7874d9835d2ed6c372d51a0e8cd1734"
+      "sha256": "56181bf5c2453ca5b04eff255011d62f828de68bd3b8320dd48bc478805d549e"
     },
     {
       "bytes": 5655,
@@ -2348,12 +2348,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/reconstruct-design-context/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/reconstruct-design-context/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -2496,9 +2496,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/reconstruct-design-context/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -2513,7 +2513,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/reconstruct-design-context/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -2523,7 +2523,7 @@
     {
       "bytes": 16243,
       "path": "packages/claude/skills/record-design-decision/MANIFEST.json",
-      "sha256": "72847828c2336b151acba0b8f553d4964359d843329aaecc05dadab2fd6d350a"
+      "sha256": "bd5c7e0968f2042373d1ec7999f0bcc582ef88dfe6b70166983091886d7e3402"
     },
     {
       "bytes": 3527,
@@ -2533,12 +2533,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/record-design-decision/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/record-design-decision/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -2681,9 +2681,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/record-design-decision/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -2698,7 +2698,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/record-design-decision/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -2708,7 +2708,7 @@
     {
       "bytes": 16244,
       "path": "packages/claude/skills/shape-design-strategy/MANIFEST.json",
-      "sha256": "7b7e560af2c804d0048687fdcce59b3499a7fd135f152213def56d506772ce9b"
+      "sha256": "f02c59d491d9e7a9ac5fe4f1a4ca9e55be71a5c736b54fcfcbdccf438f717d2c"
     },
     {
       "bytes": 4613,
@@ -2718,12 +2718,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/shape-design-strategy/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/shape-design-strategy/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -2866,9 +2866,9 @@
       "sha256": "1a78fbe944725808baf63408e07c8d22b4b1aad44e0855cfb20f69f45dd7c610"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/shape-design-strategy/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6897,
@@ -2883,7 +2883,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/shape-design-strategy/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -2893,7 +2893,7 @@
     {
       "bytes": 16241,
       "path": "packages/claude/skills/validate-design-contract/MANIFEST.json",
-      "sha256": "9ae0a37e52364abd4c3e4e38a728f57e3fe89ee0e7d4967846aa76c5edb001ee"
+      "sha256": "946560b6946716d6bbe16b1ece700fab5ab6497ee2b99ae975b3d3e2929e140e"
     },
     {
       "bytes": 5405,
@@ -2903,12 +2903,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/validate-design-contract/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/validate-design-contract/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -3051,9 +3051,9 @@
       "sha256": "561e1602201169f41559f32d67b433e93b04fe385300356ea6e8d17950c685ab"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/validate-design-contract/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 6881,
@@ -3068,7 +3068,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/validate-design-contract/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -3078,22 +3078,22 @@
     {
       "bytes": 16237,
       "path": "packages/claude/skills/verify-design-implementation/MANIFEST.json",
-      "sha256": "ca43fd4e12d41ec2083f3e4c329a630724e9650c02abdb095ce9ef1577eb8a75"
+      "sha256": "6e45ad33b3f16d279327da413ed8529940e64f548f3dd709299b5856e248489c"
     },
     {
-      "bytes": 7015,
+      "bytes": 7925,
       "path": "packages/claude/skills/verify-design-implementation/SKILL.md",
-      "sha256": "0aae1e1bccd053f780faa00259b93ed4095d1c650d5df3ffdf9e14aba0ac6e3b"
+      "sha256": "8cce5f0f348afa6e3215455d35485af833d655dfeeb5eb4771ea52847cd7feb2"
     },
     {
       "bytes": 369,
       "path": "packages/claude/skills/verify-design-implementation/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/verify-design-implementation/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -3253,7 +3253,7 @@
     {
       "bytes": 20529,
       "path": "packages/claude/skills/verify-design-implementation/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 1078,
@@ -3263,7 +3263,7 @@
     {
       "bytes": 16184,
       "path": "packages/claude/skills/write-design-contract/MANIFEST.json",
-      "sha256": "0ed51441d8acc3ed62c4c4d845ff804d80500bfcd709841fa0401a87c2e45fe3"
+      "sha256": "9845d6ec04c4bd6a6e0aaf037f223dc249ad2ab5d88471d70312a0060ab34085"
     },
     {
       "bytes": 6877,
@@ -3273,12 +3273,12 @@
     {
       "bytes": 369,
       "path": "packages/claude/skills/write-design-contract/TARGET.json",
-      "sha256": "4e96f5154f31f9cff766e201be4047bfc16e43a82b15431e3a58cd37c58ac3cd"
+      "sha256": "a0e70d44cd6dbd637270f4f6799f2029680362375d8e3131ff64c3b8c5f65df0"
     },
     {
       "bytes": 6,
       "path": "packages/claude/skills/write-design-contract/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5949,
@@ -3431,24 +3431,24 @@
       "sha256": "cf15ebf86969bcdf7338544330498ad8351bbe91249f1ba3a6683700dfb9f9bd"
     },
     {
-      "bytes": 7028,
+      "bytes": 7938,
       "path": "packages/claude/skills/write-design-contract/related/verify-design-implementation.md",
-      "sha256": "3987e5f09ba4f1e6326e55ac9460df6e3b8a67378004cd93c56b2563490102fd"
+      "sha256": "c6b681d86db4bde0b0310983bd05a55cd95d625578afe0993ed77d2f176e9126"
     },
     {
       "bytes": 20529,
       "path": "packages/claude/skills/write-design-contract/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 13866,
       "path": "packages/claude/tests/test_repository.py",
-      "sha256": "2d47721c8cdd2935ac358b314b08e7aa2f866c027e89e2ad13badc04b3d489cb"
+      "sha256": "a7ebbc5779a84bc62375c667007848e479d07e7914c6208b508c80d2592a62a2"
     },
     {
       "bytes": 20529,
       "path": "packages/claude/verify.py",
-      "sha256": "f520f4fcdefca0894f24002182bc6707cf51a6271c32a69cdc931a8bf1fba704"
+      "sha256": "2fa19718a2b1371ca0d910537e4de462c0aaef907f0f89b3bd75e38cb6e1b800"
     },
     {
       "bytes": 377,
@@ -3458,7 +3458,7 @@
     {
       "bytes": 1739,
       "path": "packages/codex/.codex-plugin/plugin.json",
-      "sha256": "ba8a6b8fa0a1a8e0975703cb0087926c0b3c2a2ed21b4b1cc83f81628e57d14a"
+      "sha256": "5651b4718f6292d12044d5b1d5b0eb097d2718232cd2090698199f54f2730a43"
     },
     {
       "bytes": 1736,
@@ -3496,9 +3496,9 @@
       "sha256": "18ea4629255cf129baf8e826f34194e2b7e2616ac8acddec9fd9977f6ef6146b"
     },
     {
-      "bytes": 5333,
+      "bytes": 6064,
       "path": "packages/codex/CHANGELOG.md",
-      "sha256": "b9203410077ad98b0abcaf158e565d677301dfaad1c2f9dcbd71ef4b393b0650"
+      "sha256": "ed5abc531e6b66bd1b8527e778351adea2d9c4f1d6d4835e6e7420b082ed1d25"
     },
     {
       "bytes": 11,
@@ -3506,14 +3506,14 @@
       "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
     },
     {
-      "bytes": 3809,
+      "bytes": 3978,
       "path": "packages/codex/CONTRIBUTING.md",
-      "sha256": "e882431381b17e735e3557dc175cfdde333bbeac0c80aea6937c422ab60f9252"
+      "sha256": "2d223b8e3bcc477766f15cdb3b9aa987f7fa76a44a97166a644913f5e421a063"
     },
     {
       "bytes": 4932,
       "path": "packages/codex/INSTALL.md",
-      "sha256": "3d6af31dd280418c38264e09629db6f85b29d7603fbec4eaa48a1469c8f66c6f"
+      "sha256": "e9a810abab803d383f66180200458a7682053a9b5f066d72f68b77b3f8210e43"
     },
     {
       "bytes": 1078,
@@ -3523,32 +3523,32 @@
     {
       "bytes": 165594,
       "path": "packages/codex/MANIFEST.json",
-      "sha256": "40fbcdbc029c0a20ad635bf2b80bfdf98dfa9e67ab540ba6362b3e727e82b9c3"
+      "sha256": "e24d6244bfb564a3f4ba5932c37d8d9760b213385097a72f395e9d825c2d1c7a"
     },
     {
-      "bytes": 14494,
+      "bytes": 14601,
       "path": "packages/codex/README.md",
-      "sha256": "301d0a2a6d7e0d50cf00f14e2aaf8b18ff4dc1ba011bca3966d2025be996ab84"
+      "sha256": "e66e9e00d3bae3a876f408f06e576df124d8f1e41d18315ccb553568db7cb6a7"
     },
     {
       "bytes": 1444,
       "path": "packages/codex/SECURITY.md",
-      "sha256": "6f1f76f7bb61d516c284bd24432c0d7ef863b3fa4ed44af6998318b7010fa09b"
+      "sha256": "de30809da3d4fb97272193c97dbdb462eef0684e70ce84f38340998bbb300673"
     },
     {
       "bytes": 2024,
       "path": "packages/codex/SUPPORT.md",
-      "sha256": "559ceea2e63ab78cd2c398382bac8ec3e0b9f54a7dc3dec786aa5ca9acbfeefe"
+      "sha256": "f178d21802a7d99cbc05f8a80cec1e3b7d9c478e4003a6caf99e6b5c8be8a2c2"
     },
     {
       "bytes": 331,
       "path": "packages/codex/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 43773,
@@ -3566,14 +3566,14 @@
       "sha256": "26a3c8e717b9c3b1bca6e88a6942fcd12b4d860a68c8e0967e63ecffe680ded2"
     },
     {
-      "bytes": 9169,
+      "bytes": 9183,
       "path": "packages/codex/docs/advanced-installation.md",
-      "sha256": "4e14f36dacb7d0594f428a09bd6c81fc73dda6b2fe152b2c07dbdf3f04cf271b"
+      "sha256": "afb7d1ab3b0980cddffc88442dcb14868ae986b6f43c9e359aaf6a398fb4f218"
     },
     {
-      "bytes": 2609,
+      "bytes": 2591,
       "path": "packages/codex/docs/codex.md",
-      "sha256": "818effab8628050dc677537f05cac37024eb8d5ef3b696f2c2045e036078ba5d"
+      "sha256": "6d9e62503e0b9e6b08b43621066af8585f405263862c381dfa9f261a16e256ac"
     },
     {
       "bytes": 4240,
@@ -3586,19 +3586,19 @@
       "sha256": "41486ab83c3e3eef11d7761248370a9d22ac0998c3c2bdb705accade8f837baf"
     },
     {
-      "bytes": 2355,
+      "bytes": 2834,
       "path": "packages/codex/docs/release-notes.md",
-      "sha256": "e61a76c1511c6693a957dc893fbad6e0659478f9ea34e058cba590ab98704315"
+      "sha256": "190bff835220fb42977bfb669e526040137ec99a9ddd75a72a087b06fc7b3810"
     },
     {
-      "bytes": 4667,
+      "bytes": 4770,
       "path": "packages/codex/docs/skills.md",
-      "sha256": "316943bf57c1f429ae1d4b20b35215870a269af31b830f093f0e5e71543ceab7"
+      "sha256": "0822b3c6c35a65f56e319112beb0c337adb6a90df70d98772b2c08e5f5d57de0"
     },
     {
-      "bytes": 5776,
+      "bytes": 5891,
       "path": "packages/codex/docs/worked-example.md",
-      "sha256": "b61681f12e56984c1bad3bfce40fd67e92932e8a873c0e077f0846e239189e55"
+      "sha256": "572b8290367e074b1607b5ddcdcc2bb8f0ae7609091ca90b6ab58c02668e708f"
     },
     {
       "bytes": 5913,
@@ -3673,22 +3673,22 @@
     {
       "bytes": 16650,
       "path": "packages/codex/skills/assess-design-reuse/MANIFEST.json",
-      "sha256": "e31edb9811190d030ee1b676afac24f54a640e5fb3c7cfc84a9e8fa39c00a7a2"
+      "sha256": "2d5bd38b33c8a47422d1b91a5f57c29eba7008b42f3d878e8fc485225a5ed4cd"
     },
     {
-      "bytes": 4172,
+      "bytes": 4598,
       "path": "packages/codex/skills/assess-design-reuse/SKILL.md",
-      "sha256": "e867b4cb4bad88c5f82b08d9ebfd9caddfd46a1230eb9db4e1e13661052e46b9"
+      "sha256": "40340ef10936ecafae3023b6327c13b68b3f76cd7afe54fbdc10d056f4337dd3"
     },
     {
       "bytes": 331,
       "path": "packages/codex/skills/assess-design-reuse/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/assess-design-reuse/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -3806,14 +3806,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/assess-design-reuse/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/assess-design-reuse/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -3853,7 +3853,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/assess-design-reuse/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -3863,7 +3863,7 @@
     {
       "bytes": 16649,
       "path": "packages/codex/skills/audit-design-surface/MANIFEST.json",
-      "sha256": "0a035a2de5c8cfdc5a6d2a1f84682f2e746200a4786e2fe7ec9835f09f03ed7e"
+      "sha256": "cb80a752a34575db1fd588e95e6514a239dfd2409907fce438a4d53403ddae84"
     },
     {
       "bytes": 5828,
@@ -3873,12 +3873,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/audit-design-surface/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/audit-design-surface/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -3941,9 +3941,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/audit-design-surface/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5292,
@@ -3996,14 +3996,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/audit-design-surface/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/audit-design-surface/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -4043,7 +4043,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/audit-design-surface/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -4053,7 +4053,7 @@
     {
       "bytes": 16650,
       "path": "packages/codex/skills/audit-design-system/MANIFEST.json",
-      "sha256": "d5cd8836376e73a9f3a52f0ea843da169023efa270839ae865baa4ddf8c9a24b"
+      "sha256": "0a60e9f3133e95a6700ec3ae99676284919a245efb88f966d1a3199a9c7b4e8e"
     },
     {
       "bytes": 5285,
@@ -4063,12 +4063,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/audit-design-system/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/audit-design-system/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -4131,9 +4131,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/audit-design-system/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5828,
@@ -4186,14 +4186,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/audit-design-system/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/audit-design-system/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -4233,7 +4233,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/audit-design-system/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -4243,7 +4243,7 @@
     {
       "bytes": 16656,
       "path": "packages/codex/skills/design-router/MANIFEST.json",
-      "sha256": "fe7687850fa31ea3fc97479719d6a1700369d37f76261a0031f84342f180c2b1"
+      "sha256": "21284e8e67cf3818ebbfa0bef8be5ef00bb4b124a95bce176b6b18f4b6b639e8"
     },
     {
       "bytes": 10569,
@@ -4253,12 +4253,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/design-router/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/design-router/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -4321,9 +4321,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/design-router/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -4376,14 +4376,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/design-router/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/design-router/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -4423,7 +4423,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/design-router/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -4433,7 +4433,7 @@
     {
       "bytes": 16646,
       "path": "packages/codex/skills/design-service-journeys/MANIFEST.json",
-      "sha256": "45cf1ce12a5f244496aa5e6849b1811601222fa9e7f34a95ff14a41dc4180a73"
+      "sha256": "e8f4a2c1af5cf450085269a1c8d660f292ac9c69cab379c0663011440a00da62"
     },
     {
       "bytes": 5666,
@@ -4443,12 +4443,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/design-service-journeys/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/design-service-journeys/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -4511,9 +4511,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/design-service-journeys/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -4566,14 +4566,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/design-service-journeys/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/design-service-journeys/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -4613,7 +4613,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/design-service-journeys/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -4623,7 +4623,7 @@
     {
       "bytes": 16645,
       "path": "packages/codex/skills/develop-visual-direction/MANIFEST.json",
-      "sha256": "5d4b6492e2ab59b358ec8055ff984f1788df9ed89c0790356b4eb74f0f9287b3"
+      "sha256": "9f8e5ee25056f88e065dc62863f98904b77449cd435264b1baa4f6632df16a81"
     },
     {
       "bytes": 7482,
@@ -4633,12 +4633,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/develop-visual-direction/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/develop-visual-direction/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -4701,9 +4701,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/develop-visual-direction/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -4756,14 +4756,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/develop-visual-direction/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/develop-visual-direction/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -4803,7 +4803,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/develop-visual-direction/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -4813,7 +4813,7 @@
     {
       "bytes": 16645,
       "path": "packages/codex/skills/evaluate-design-outcomes/MANIFEST.json",
-      "sha256": "1ba4f9ade956a898192faa4f9c6e1b523e9db4019a291ff2d100c54ddcec5e83"
+      "sha256": "1f767fe34eb75c468a5a1e0d0873ae2473d88e684aa33f41624c43bd5eca3726"
     },
     {
       "bytes": 4588,
@@ -4823,12 +4823,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/evaluate-design-outcomes/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/evaluate-design-outcomes/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -4891,9 +4891,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/evaluate-design-outcomes/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -4946,14 +4946,14 @@
       "sha256": "ae7813eb047cdee185be45d76704d5b41b6fdad30648d3ae27016510d5f8d1f6"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/evaluate-design-outcomes/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/evaluate-design-outcomes/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -4993,7 +4993,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/evaluate-design-outcomes/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -5003,7 +5003,7 @@
     {
       "bytes": 16649,
       "path": "packages/codex/skills/evolve-design-system/MANIFEST.json",
-      "sha256": "e346defae1bf7952d2ee6b51af183f4cb7a847b62f3102ace6a5ceefd9aaf295"
+      "sha256": "9b347c8fb1dc6c7e42f053fb17e547d8364fb9619615d65f92125055df7a4d3b"
     },
     {
       "bytes": 5380,
@@ -5013,12 +5013,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/evolve-design-system/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/evolve-design-system/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -5081,9 +5081,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/evolve-design-system/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -5136,14 +5136,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/evolve-design-system/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/evolve-design-system/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -5183,7 +5183,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/evolve-design-system/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -5193,7 +5193,7 @@
     {
       "bytes": 16644,
       "path": "packages/codex/skills/explore-design-directions/MANIFEST.json",
-      "sha256": "beef35dcb69edb1bcd818d022e933c9debf42f743ca84ad008b6028762a73b91"
+      "sha256": "af9f9c4319cb632737c846fa349893238a0586ed5fb1a013fba883d62119f554"
     },
     {
       "bytes": 5716,
@@ -5203,12 +5203,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/explore-design-directions/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/explore-design-directions/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -5271,9 +5271,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4151,
+      "bytes": 4577,
       "path": "packages/codex/skills/explore-design-directions/related/assess-design-reuse.md",
-      "sha256": "20cc933da8422d7d8698ab0f2da830c37b1b06544000aed0a98a85e9904a6511"
+      "sha256": "96f10ba5448796be2f0ec0d18de5b05518e0fbe722d245637eff230e2ae72e2a"
     },
     {
       "bytes": 5839,
@@ -5326,14 +5326,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/explore-design-directions/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/explore-design-directions/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -5373,7 +5373,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/explore-design-directions/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -5383,7 +5383,7 @@
     {
       "bytes": 16642,
       "path": "packages/codex/skills/facilitate-design-decisions/MANIFEST.json",
-      "sha256": "eafff3eb07d531b40b7325df585edb2e8efa23da45a5e5e0f641e0fce59b7f64"
+      "sha256": "d4b0ad01c382c05b60547a7d8f42b3fc87f94f59404ddd4813ec22032a724d34"
     },
     {
       "bytes": 6007,
@@ -5393,12 +5393,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/facilitate-design-decisions/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/facilitate-design-decisions/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -5461,9 +5461,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/facilitate-design-decisions/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -5516,14 +5516,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/facilitate-design-decisions/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/facilitate-design-decisions/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -5563,7 +5563,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/facilitate-design-decisions/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -5573,7 +5573,7 @@
     {
       "bytes": 16652,
       "path": "packages/codex/skills/frame-design-task/MANIFEST.json",
-      "sha256": "084f0d35675792a62e08b8a8b070615c89d6a904d53e46278cbfc7ff01d51544"
+      "sha256": "6688ce820e489b766b68c582f836d03e543a66797665225d5a667b4b4bf322c5"
     },
     {
       "bytes": 5091,
@@ -5583,12 +5583,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/frame-design-task/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/frame-design-task/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -5651,9 +5651,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/frame-design-task/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -5706,14 +5706,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/frame-design-task/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/frame-design-task/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -5753,7 +5753,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/frame-design-task/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -5763,7 +5763,7 @@
     {
       "bytes": 16647,
       "path": "packages/codex/skills/investigate-user-needs/MANIFEST.json",
-      "sha256": "894b772852ca1afa13fee8da8037fbf8675b1899c6a0ee3c8d302a5bdc23a79f"
+      "sha256": "9d4788894afad5eb7ab06d85d5c1cbdd00834171dfa5956effb195c0ba4de14b"
     },
     {
       "bytes": 6565,
@@ -5773,12 +5773,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/investigate-user-needs/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/investigate-user-needs/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -5841,9 +5841,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/investigate-user-needs/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -5896,14 +5896,14 @@
       "sha256": "8f796abeeb0de027ddd38ca3719393d103df09bf316375a76cd9eb8a2eb9cc53"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/investigate-user-needs/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/investigate-user-needs/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -5943,7 +5943,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/investigate-user-needs/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -5953,22 +5953,22 @@
     {
       "bytes": 16644,
       "path": "packages/codex/skills/maintain-design-knowledge/MANIFEST.json",
-      "sha256": "afdc7303240a2fb13d6ba99da90d0b08492de6cca3032801431fb34a3e75ae35"
+      "sha256": "46a78aed716344eb247cfa9e8aa0fa29b5dd7db38e14d054121def5acdf34ffb"
     },
     {
-      "bytes": 4852,
+      "bytes": 5689,
       "path": "packages/codex/skills/maintain-design-knowledge/SKILL.md",
-      "sha256": "ec79a242e921c3242c797eae183ae20f069b17d52cd42964e0a551127f0cbaa1"
+      "sha256": "4ea4113730a3994fa0203ea19ea993ce2c7081f37332b8d6995859659588068e"
     },
     {
       "bytes": 331,
       "path": "packages/codex/skills/maintain-design-knowledge/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/maintain-design-knowledge/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -6031,9 +6031,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4151,
+      "bytes": 4577,
       "path": "packages/codex/skills/maintain-design-knowledge/related/assess-design-reuse.md",
-      "sha256": "90524da59e9470cdcad175bcf646c75b5bd2b716bb4ba54b180bfe72fd17d4d0"
+      "sha256": "8db1580a443968961e3cf5a8ed70acfbce0563eb4f2ad89eb7567f880aa2ca18"
     },
     {
       "bytes": 5822,
@@ -6091,9 +6091,9 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 7165,
+      "bytes": 8552,
       "path": "packages/codex/skills/maintain-design-knowledge/related/prototype-design-directions.md",
-      "sha256": "5c46bc24b4148d21c59f593d251041e2d5663b8ab6841ba29fb3ec4236e90cce"
+      "sha256": "27f2b04d96b985d7eaddc603c439489965bb1728be7e188bae0c48e6d38e6c0f"
     },
     {
       "bytes": 7082,
@@ -6133,7 +6133,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/maintain-design-knowledge/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -6143,22 +6143,22 @@
     {
       "bytes": 16642,
       "path": "packages/codex/skills/prototype-design-directions/MANIFEST.json",
-      "sha256": "cfdcad9545e621db75af5d16993777748a299bfd2acd1206d0487b221bf499cd"
+      "sha256": "ada0d9762a2bf5247b7affdf327263f62c5c3639596ec29b48a79552bd998978"
     },
     {
-      "bytes": 7166,
+      "bytes": 8553,
       "path": "packages/codex/skills/prototype-design-directions/SKILL.md",
-      "sha256": "a754d95c9d09c2387407ddccfb0fead624d4d56720c26f4e6f636704ca4514eb"
+      "sha256": "a57aa50c23a3d6a71b1b5f6170fda646efb6f11130f938c1da4034be249ac643"
     },
     {
       "bytes": 331,
       "path": "packages/codex/skills/prototype-design-directions/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/prototype-design-directions/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -6221,9 +6221,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/prototype-design-directions/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -6281,9 +6281,9 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/prototype-design-directions/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
       "bytes": 7082,
@@ -6323,7 +6323,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/prototype-design-directions/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -6333,7 +6333,7 @@
     {
       "bytes": 16642,
       "path": "packages/codex/skills/publish-design-system-canon/MANIFEST.json",
-      "sha256": "34bf0ccf852d0b61a365eac27c46f20e5bd88b23755bd096cd487818340d406d"
+      "sha256": "790e8986bac1d9ba60a3a71b0fc11bededcf22382fd45bedcd60f7f9338851e2"
     },
     {
       "bytes": 7064,
@@ -6343,12 +6343,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/publish-design-system-canon/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/publish-design-system-canon/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -6411,9 +6411,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/publish-design-system-canon/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -6471,14 +6471,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/publish-design-system-canon/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/publish-design-system-canon/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 5667,
@@ -6513,7 +6513,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/publish-design-system-canon/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -6523,7 +6523,7 @@
     {
       "bytes": 16643,
       "path": "packages/codex/skills/reconstruct-design-context/MANIFEST.json",
-      "sha256": "1d9eb16682f4b5bd627ef25574171ea48d960432cac85598f17a948a7290942d"
+      "sha256": "f931c0c5e86b544adf8493d44a2ff82673aa2ee7fd545b3b03d20a6977d98170"
     },
     {
       "bytes": 5655,
@@ -6533,12 +6533,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/reconstruct-design-context/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/reconstruct-design-context/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -6601,9 +6601,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/reconstruct-design-context/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -6661,14 +6661,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/reconstruct-design-context/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/reconstruct-design-context/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -6703,7 +6703,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/reconstruct-design-context/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -6713,7 +6713,7 @@
     {
       "bytes": 16647,
       "path": "packages/codex/skills/record-design-decision/MANIFEST.json",
-      "sha256": "7ff1b0ddf783188b0fc7937d3d2d3b5c01bb9a54dd276e3de88c93643b484eef"
+      "sha256": "83aa58e74abcb9d13b9b219a92cbccab8bf11108ec26407466015b47b8e739b5"
     },
     {
       "bytes": 5363,
@@ -6723,12 +6723,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/record-design-decision/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/record-design-decision/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -6791,9 +6791,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/record-design-decision/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -6851,14 +6851,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/record-design-decision/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/record-design-decision/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -6893,7 +6893,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/record-design-decision/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -6903,7 +6903,7 @@
     {
       "bytes": 16648,
       "path": "packages/codex/skills/shape-design-strategy/MANIFEST.json",
-      "sha256": "b41c1d2a7253850027efa521e7a08722604f833362a401d963a94b42008fe1b6"
+      "sha256": "dc4c0dac315da4ca9e5f6dc08a25fccde34b9de6fd7d0888e0d8e74acffbe0d0"
     },
     {
       "bytes": 4796,
@@ -6913,12 +6913,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/shape-design-strategy/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/shape-design-strategy/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -6981,9 +6981,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/shape-design-strategy/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -7041,14 +7041,14 @@
       "sha256": "8800e89f014383804affed07dea0f0c19ec4e6394a6abfc0402285bbecaa6aa0"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/shape-design-strategy/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/shape-design-strategy/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -7083,7 +7083,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/shape-design-strategy/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -7093,7 +7093,7 @@
     {
       "bytes": 16645,
       "path": "packages/codex/skills/validate-design-contract/MANIFEST.json",
-      "sha256": "3e207e41dc6fa64ed4b90e01134063dc7cc6dedcfb3c3095789a5c328bba6b33"
+      "sha256": "fa540133bd4713ee9693d2c7e13f7bbbefae0f10fa08fc432800030022e0195e"
     },
     {
       "bytes": 6403,
@@ -7103,12 +7103,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/validate-design-contract/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/validate-design-contract/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -7171,9 +7171,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/validate-design-contract/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -7231,14 +7231,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/validate-design-contract/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/validate-design-contract/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -7273,7 +7273,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/validate-design-contract/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -7283,7 +7283,7 @@
     {
       "bytes": 16641,
       "path": "packages/codex/skills/verify-design-implementation/MANIFEST.json",
-      "sha256": "f0f4bb07c8e4bfff8f7815acca83d8b168c5abaef4995e064a3c03e4bd02180b"
+      "sha256": "dabb54b2e5f2ec65c462b02ea5c61089128a8c3ac9fe3a451378423f10be4efe"
     },
     {
       "bytes": 6600,
@@ -7293,12 +7293,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/verify-design-implementation/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/verify-design-implementation/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -7361,9 +7361,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/verify-design-implementation/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -7421,14 +7421,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/verify-design-implementation/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/verify-design-implementation/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -7463,7 +7463,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/verify-design-implementation/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 1078,
@@ -7473,7 +7473,7 @@
     {
       "bytes": 16648,
       "path": "packages/codex/skills/write-design-contract/MANIFEST.json",
-      "sha256": "75d9f483c569a618f0a6f7ebd929de22cea657844380d58f572cf22f663c794b"
+      "sha256": "53c65be2bec5acdca7fa43e341687caf1fa0ae6a4f1bafb18a2f7740473490b3"
     },
     {
       "bytes": 10606,
@@ -7483,12 +7483,12 @@
     {
       "bytes": 331,
       "path": "packages/codex/skills/write-design-contract/TARGET.json",
-      "sha256": "f03ed663bef0d59bdb86a67f06e343d209a861314115e4027249be05ba47394e"
+      "sha256": "fa6453b35690f7ca13e4783c6d2f1aa1e33233b652d9bf0a369b2d32d7adbc6a"
     },
     {
       "bytes": 6,
       "path": "packages/codex/skills/write-design-contract/VERSION",
-      "sha256": "1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9"
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6"
     },
     {
       "bytes": 5913,
@@ -7551,9 +7551,9 @@
       "sha256": "61b558e5beed0d85599cc4c9a44a4cf7ecb4f162f31b6f4c18762118f8b10831"
     },
     {
-      "bytes": 4168,
+      "bytes": 4594,
       "path": "packages/codex/skills/write-design-contract/related/assess-design-reuse.md",
-      "sha256": "6c1438a2e3d852ebeaf4c4b6448a96aedfde48b07fa7c628a6673869d3a25506"
+      "sha256": "afccc759ef345b7fa701667a3c4233b4f7ee17b1e337e8d4bf492d219cf90da5"
     },
     {
       "bytes": 5839,
@@ -7611,14 +7611,14 @@
       "sha256": "d76877d3c862eade7cf373918fd2773cf21bdd7abc9119ffbc4166bf3076f2ef"
     },
     {
-      "bytes": 4861,
+      "bytes": 5701,
       "path": "packages/codex/skills/write-design-contract/related/maintain-design-knowledge.md",
-      "sha256": "bca7b73142b343803e2e4bc0212437a284a922a7bfa2af6fddaf214c0d171198"
+      "sha256": "99f8ab40d42860c2c1589f9ac2d5c57b754d395c875d3c28938fc985174e82b7"
     },
     {
-      "bytes": 7182,
+      "bytes": 8569,
       "path": "packages/codex/skills/write-design-contract/related/prototype-design-directions.md",
-      "sha256": "b88a8105335aa08afb3b432c15032451d1df35b7e26beb70d5fe3ec054b98368"
+      "sha256": "59f3a6873d23e238155b4b9caa706c827ead9a88df155da3858e8360fb51f138"
     },
     {
       "bytes": 7082,
@@ -7653,7 +7653,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/skills/write-design-contract/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 11881,
@@ -7663,7 +7663,7 @@
     {
       "bytes": 19283,
       "path": "packages/codex/verify.py",
-      "sha256": "86eba164087d3055a6be3269ea42f1e274dd28943a05b149fba7c9e4313574c7"
+      "sha256": "af2cbfde4e8a6dd79b444d61727b2c556f0b8e409b4ecee9cf6a72966d5bd612"
     },
     {
       "bytes": 8161,
@@ -7678,16 +7678,16 @@
   ],
   "packages": {
     "claude": {
-      "clientTarget": "claude-0.2.0",
+      "clientTarget": "claude-0.2.1",
       "path": "packages/claude",
-      "sourceDigest": "c139b25c6d83f8e85a8773c8066e2018da2e99f1583621abf2ca3eea39b5039f"
+      "sourceDigest": "38fb49c675a558072e50bd38268c51ff1036c9deb42671f509668929175b8fe8"
     },
     "codex": {
-      "clientTarget": "codex-0.2.0",
+      "clientTarget": "codex-0.2.1",
       "path": "packages/codex",
-      "sourceDigest": "7f2ac8c66ad7c17343f81478c355748067024c8102797e401f5959ed895942a1"
+      "sourceDigest": "d426c8cc08eaa265f02950b3fde30b9a8f46a70e7c04f7fb40351069a50bb69f"
     }
   },
   "schema": "das-repository-v1",
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

@@ -33,6 +33,16 @@ Reuse the current Task Frame, Design Read, audits, reuse assessment, protected b
 
 If the direction is not selected, keep materially different variants comparable. Use the same product facts, content, constraints, and evaluation conditions. If a direction is already approved, prototype only the unresolved behavior. Do not reopen settled decisions.
 
+## Choose where to start an interaction
+
+When comparing interactions, vary what the person can do or what their action changes. Let them try each route from comparable conditions.
+
+Start just before the action that could change the design decision. If discovery matters, give the person the goal and let them choose how to start. Keep the proposed interface cues. Keep the facilitator’s hints and preferred route out of the participant’s view. If the question is recovery, start from the mistake when that saves unrelated setup.
+
+If a benefit depends on how someone acts, allow a plausible path that could erase it. Derive the visible result from their input, including earlier work and corrections. Follow each route through the outcome the person needs. Make the relevant state easy to replay.
+
+For example, travelers can type trip dates or import an itinerary. To test discovery, give them the itinerary and an empty form. To test correction, open the imported trip with one wrong date. Let them save in either case. Check the saved dates and any details they entered before importing. If they overlook import, try a different placement. If import erases earlier work, try filling only empty fields.
+
 ## Required evidence
 
 Show the relevant entry, primary flow, key states, permissions, failure or recovery, accessibility behavior, and responsive condition.
@@ -50,6 +60,8 @@ For each artifact record:
 - what the artifact demonstrates and does not demonstrate;
 - accessibility, state, responsive, localization, and RTL limitations;
 - comparison findings, recommendation, and trade-offs.
+
+When recommending a direction, show what the designer could observe that would favor a specific change. Separate what the prototype lets someone do from what you saw someone do.
 
 Use available design or prototyping tools when authorized. Disposable sandbox prototype code is allowed when it is the smallest useful interaction evidence. Keep that code isolated, record its limitations and revision, and mark it forbidden for production reuse. Do not write production frontend code merely to make a prototype.
 

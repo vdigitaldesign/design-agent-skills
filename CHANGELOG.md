@@ -2,6 +2,18 @@
 
 [Overview](README.md) · [Install](INSTALL.md) · [Update or roll back](docs/update.md)
 
+## 0.2.1
+
+**Codex** updates three of its 21 skills.
+
+- [Prototype a direction](docs/skills.md#prototype-design-directions) from the moment someone chooses how to start or needs to recover from a mistake.
+- [Assess reuse](docs/skills.md#assess-design-reuse) by checking what someone expects just before an action has different effects in two contexts.
+- [Save a design lesson](docs/skills.md#maintain-design-knowledge) with the condition that could change the recommendation.
+
+**Claude Code** updates one of its 17 skills. [Verify an implementation](docs/skills.md#verify-design-implementation) against the approved behavior. When a recording hides part of the result, the review identifies what you can confirm and what you still need to see.
+
+Seven package guides now keep related instructions together on narrow screens. Skill names and installation routes stay the same. [Replace the complete package or restore 0.2.0](docs/update.md#moving-between-020-and-021).
+
 ## 0.2.0
 
 **21 skills in Codex · 17 in Claude Code**

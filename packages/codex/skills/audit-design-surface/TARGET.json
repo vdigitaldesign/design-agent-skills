@@ -1,8 +1,8 @@
 {
   "client": "codex",
-  "id": "codex-0.2.0",
+  "id": "codex-0.2.1",
   "schema": "das-client-target-v1",
-  "selectedSourceMapSHA256": "07b3691c46f7e75d336cc833e38b0698b1148151a17b84c46e70f65f2decd872",
-  "sourceDigest": "7f2ac8c66ad7c17343f81478c355748067024c8102797e401f5959ed895942a1",
+  "selectedSourceMapSHA256": "23be9a43991e272dbea407c2dbf156a3c912a08a35db2b7919189bb783106e66",
+  "sourceDigest": "d426c8cc08eaa265f02950b3fde30b9a8f46a70e7c04f7fb40351069a50bb69f",
   "sourceMapAlgorithm": "sorted path + NUL + sourceSHA256 + LF"
 }
